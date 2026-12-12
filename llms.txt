@@ -1,0 +1,11 @@
+# Teoría del riesgo
+
+> La matemática de las pérdidas aleatorias: utilidad esperada y seguro óptimo, principios de prima, modelos individual y colectivo con Panjer y la transformada rápida de Fourier, tarificación con GLM, credibilidad y *bonus-malus*, reservas estocásticas, reaseguro y solvencia, teoría de la ruina de Cramér-Lundberg, valores extremos y catástrofes, valor en riesgo, medidas coherentes y agregación del capital de solvencia.
+
+Curso visual e interactivo de Alexander A. Ramírez M., con licencia CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es). Sitio: https://aaramirez.github.io/mate-teoria-del-riesgo/
+
+Cada página tiene su versión en Markdown (el mismo nombre con .md). El curso entero en un solo archivo: https://aaramirez.github.io/mate-teoria-del-riesgo/curso-completo.md
+
+## Tabla de contenido
+
+- [Tabla de contenido](https://aaramirez.github.io/mate-teoria-del-riesgo/temario.md)
