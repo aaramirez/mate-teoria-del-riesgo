@@ -30,10 +30,10 @@ Del criterio del valor esperado a la utilidad esperada, y cómo se construye una
 
 **Laboratorios**
 
-- Elige entre pares de loterías y mira construirse tu función de utilidad punto por punto
 - San Petersburgo: juega miles de partidas y mira cómo el promedio no se estabiliza
-- Jensen en una curva: mueve la lotería y mira la cuerda quedar bajo la utilidad cóncava y el equivalente cierto por debajo de la media
 - La paradoja de Allais: elige entre dos pares de loterías y mira si tus elecciones violan el axioma de independencia
+- Elige entre pares de loterías y mira construirse tu función de utilidad punto por punto
+- Jensen en una curva: mueve la lotería y mira la cuerda quedar bajo la utilidad cóncava y el equivalente cierto por debajo de la media
 
 **Prácticas**
 
@@ -53,10 +53,10 @@ Las funciones de utilidad clásicas, la medida de Arrow-Pratt y por qué el dedu
 
 **Laboratorios**
 
-- Mueve la aversión al riesgo y el tamaño de la pérdida y mira la prima máxima separarse de la pérdida esperada
-- Compara un seguro proporcional y uno con deducible de igual prima y mira cuál deja más utilidad
 - Familias de utilidad lado a lado: compara la exponencial, la logarítmica y la de potencia y su aversión absoluta según la riqueza
+- Mueve la aversión al riesgo y el tamaño de la pérdida y mira la prima máxima separarse de la pérdida esperada
 - Zona de negociación: mueve la riqueza y la aversión del asegurador y mira el intervalo entre su prima mínima y la máxima del asegurado
+- Compara un seguro proporcional y uno con deducible de igual prima y mira cuál deja más utilidad
 
 **Prácticas**
 
@@ -77,10 +77,10 @@ Prima pura, recargo de seguridad y las reglas que convierten una distribución d
 
 **Laboratorios**
 
+- Recargo de seguridad: mueve el recargo y mira, en una cartera simulada con semilla, la frecuencia con que la prima no alcanza
+- Transformada de Esscher: mueve h y mira la distribución reponderada inclinarse hacia la cola
 - Elige una distribución de pérdida y compara las primas de cada principio en una sola gráfica
 - Propiedades a prueba: elige un principio y una propiedad y mira el contraejemplo cuando no la cumple
-- Transformada de Esscher: mueve h y mira la distribución reponderada inclinarse hacia la cola
-- Recargo de seguridad: mueve el recargo y mira, en una cartera simulada con semilla, la frecuencia con que la prima no alcanza
 
 **Prácticas**
 
@@ -105,10 +105,10 @@ La suma de las pérdidas de n pólizas independientes: convoluciones, funciones 
 
 **Laboratorios**
 
-- Convoluciona paso a paso las pérdidas de diez pólizas y mira la distribución agregada tomar forma
-- Compara la distribución exacta con la normal y mira dónde falla: en la cola derecha
 - El átomo en cero: mueve la probabilidad de siniestro y la severidad y mira la media y la varianza de la pérdida de una póliza
+- Convoluciona paso a paso las pérdidas de diez pólizas y mira la distribución agregada tomar forma
 - Generatrices de probabilidades: multiplica las de las pólizas y mira el polinomio de la suma y sus coeficientes
+- Compara la distribución exacta con la normal y mira dónde falla: en la cola derecha
 
 **Prácticas**
 
@@ -130,10 +130,10 @@ Las familias para modelar el monto de un siniestro y cómo cambian con deducible
 **Laboratorios**
 
 - Superpone las colas de varias familias en escala logarítmica y mira cuál decae más lento
-- Mueve el deducible y mira la distribución del pago y su exceso medio
-- Ajuste por máxima verosimilitud: ajusta cuatro familias a la misma muestra y compáralas en gráficos cuantil-cuantil
 - Momentos que no existen: con una Pareto de α cercano a 2, mira la varianza muestral saltar sin estabilizarse en repeticiones con semilla
+- Mueve el deducible y mira la distribución del pago y su exceso medio
 - Límite y coaseguro: agrega un tope y un porcentaje y mira la pérdida por pago y por siniestro
+- Ajuste por máxima verosimilitud: ajusta cuatro familias a la misma muestra y compáralas en gráficos cuantil-cuantil
 
 **Prácticas**
 
@@ -153,8 +153,8 @@ Poisson, binomial y binomial negativa, la clase (a, b, 0) y la mezcla que explic
 
 **Laboratorios**
 
-- Mezcla Poisson con parámetros distintos y mira aparecer la binomial negativa
 - La clase (a, b, 0): mueve a y b y mira qué distribución resulta y cuándo deja de ser válida
+- Mezcla Poisson con parámetros distintos y mira aparecer la binomial negativa
 - Sobredispersión: compara la media y la varianza de una cartera heterogénea y mira la Poisson quedarse corta
 - Modificación en cero: sube la probabilidad en cero y mira reescalarse las demás
 
@@ -179,11 +179,11 @@ Sumas aleatorias de siniestros: Poisson compuesta, binomial negativa compuesta, 
 
 **Laboratorios**
 
-- Panjer en vivo: mueve λ y la severidad y mira construirse la distribución agregada
-- Compara la exacta con la normal y la gamma trasladada en el percentil que elijas
 - Suma aleatoria: simula con semilla N y luego los montos y compara la media y la varianza de S con las fórmulas
 - Cierre de la Poisson compuesta: suma dos carteras y mira que el resultado es otra Poisson compuesta con la severidad mezclada
+- Panjer en vivo: mueve λ y la severidad y mira construirse la distribución agregada
 - FFT frente a Panjer: mueve el tamaño de la malla y el relleno con ceros y mira la masa de la cola volver al inicio por aliasing hasta que las dos distribuciones coinciden
+- Compara la exacta con la normal y la gamma trasladada en el percentil que elijas
 
 **Prácticas**
 
@@ -210,10 +210,10 @@ Frecuencia con Poisson y severidad con gamma, la exposición como *offset* y la 
 
 **Laboratorios**
 
-- Tarifa multiplicativa: activa variables tarifarias (edad, zona, potencia) y mira cambiar las relatividades y la prima de cinco perfiles
 - Con y sin *offset*: ajusta la frecuencia ignorando la exposición y mira el sesgo en las pólizas de pocos meses
-- Equilibrio de la cartera: compara la suma de las frecuencias ajustadas con los siniestros observados con enlace canónico y con otro enlace
 - Tweedie: mueve el parámetro de potencia entre 1 y 2 y mira la masa en cero y la cola del costo por póliza
+- Tarifa multiplicativa: activa variables tarifarias (edad, zona, potencia) y mira cambiar las relatividades y la prima de cinco perfiles
+- Equilibrio de la cartera: compara la suma de las frecuencias ajustadas con los siniestros observados con enlace canónico y con otro enlace
 - Devianza: agrega y quita variables y mira moverse la devianza y el AIC
 
 **Prácticas**
@@ -237,8 +237,8 @@ Cuánto pesa la experiencia propia frente a la de la cartera: fluctuación limit
 **Laboratorios**
 
 - Factor de credibilidad: mueve los años de experiencia y la varianza entre grupos y mira cuánto pesa la experiencia propia en la prima
-- Bayes y Bühlmann lado a lado: con Poisson-gamma, mira coincidir la prima bayesiana y la de credibilidad; cambia la previa a una no conjugada y mira separarse
 - Fluctuación limitada: mueve la precisión y el nivel de confianza y mira cuántos siniestros exige la credibilidad completa
+- Bayes y Bühlmann lado a lado: con Poisson-gamma, mira coincidir la prima bayesiana y la de credibilidad; cambia la previa a una no conjugada y mira separarse
 - *Bonus-malus*: diseña las reglas de subida y bajada de nivel y mira la cartera converger a la distribución estacionaria
 - Hambre de bonificación: elige el monto de un siniestro pequeño y mira si al asegurado le conviene declararlo según su nivel
 
@@ -293,9 +293,9 @@ Contratos proporcionales y no proporcionales, su efecto en la distribución rete
 **Laboratorios**
 
 - Elige el contrato y la retención y mira cómo se corta la distribución de lo retenido y lo cedido
-- Cuota parte frente a exceso de pérdida con la misma prima: compara las varianzas retenidas
 - Excedente: fija el pleno y mira la proporción cedida de cada póliza según su suma asegurada
 - *Stop loss*: mueve la prioridad y mira la prima de reaseguro y la varianza retenida en una misma gráfica
+- Cuota parte frente a exceso de pérdida con la misma prima: compara las varianzas retenidas
 
 **Prácticas**
 
@@ -315,8 +315,8 @@ La probabilidad de que el capital alcance en un período y cómo fijar plenos ó
 
 **Laboratorios**
 
-- Mueve el capital inicial y la retención y mira la probabilidad de insolvencia en la superficie que forman
 - Insuficiencia en un período: mueve capital y prima y mira la parte de la cola de la pérdida que supera ambos
+- Mueve el capital inicial y la retención y mira la probabilidad de insolvencia en la superficie que forman
 - Plenos de De Finetti: mueve el recargo y la varianza de cada línea y mira la retención óptima de cada una
 - Capital o reaseguro: compara el costo de bajar la probabilidad de insolvencia con capital propio y con reaseguro
 
@@ -341,9 +341,9 @@ El proceso de excedente, el coeficiente de ajuste y la desigualdad de Lundberg.
 **Laboratorios**
 
 - Trayectorias del excedente: mueve el capital inicial y el recargo y mira cuántas se arruinan
-- Compara la probabilidad de ruina simulada con la cota de Lundberg
-- El coeficiente de ajuste: mira la raíz de la ecuación de Lundberg como cruce de dos curvas y muévela con el recargo
 - Condición de beneficio neto: baja el recargo a cero y mira todas las trayectorias arruinarse tarde o temprano
+- El coeficiente de ajuste: mira la raíz de la ecuación de Lundberg como cruce de dos curvas y muévela con el recargo
+- Compara la probabilidad de ruina simulada con la cota de Lundberg
 - Déficit en la ruina: mira la distribución de cuánto queda bajo cero en el momento de la ruina
 
 **Prácticas**
@@ -365,8 +365,8 @@ Cuando no existe el coeficiente de ajuste: distribuciones subexponenciales y su 
 **Laboratorios**
 
 - Mismo recargo y misma media, severidad exponencial o Pareto: mira cómo decae la ruina con el capital en escala logarítmica
-- Suma de siniestros Pareto: mira la fracción de la suma que aporta el mayor
 - Contraejemplo: intenta calcular el coeficiente de ajuste con una Pareto y mira la generatriz de momentos crecer sin límite
+- Suma de siniestros Pareto: mira la fracción de la suma que aporta el mayor
 - Cola integrada: mueve el capital y compara la aproximación subexponencial con la ruina simulada
 
 **Prácticas**
@@ -391,8 +391,8 @@ Las leyes límite de los máximos y sus dominios de atracción.
 
 **Laboratorios**
 
-- Toma máximos de bloques de una distribución que elijas y mira su histograma normalizado acercarse a una GEV
 - Normalizar el máximo: mueve las constantes de centrado y escala y mira cuándo la distribución del máximo deja de degenerarse
+- Toma máximos de bloques de una distribución que elijas y mira su histograma normalizado acercarse a una GEV
 - Un solo parámetro: mueve ξ en la GEV y mira pasar de Weibull a Gumbel y a Fréchet
 - Juego de dominios: elige una distribución, predice su dominio de atracción y compruébalo con su cola
 
@@ -415,8 +415,8 @@ Máximos por bloques, excesos sobre un umbral y la Pareto generalizada.
 **Laboratorios**
 
 - Mueve el umbral sobre unos datos de siniestros y mira el ajuste de la Pareto generalizada y la estabilidad de sus parámetros
-- El gráfico de Hill: busca la meseta
 - Gráfico de exceso medio: busca el umbral desde el cual la línea se vuelve recta
+- El gráfico de Hill: busca la meseta
 - Nivel de retorno: elige el período y mira el nivel de siniestro y su banda de confianza crecer
 
 **Prácticas**
@@ -469,8 +469,8 @@ El VaR como cuantil, sus tres métodos de cálculo y la pérdida máxima como al
 **Laboratorios**
 
 - Mueve el nivel de confianza sobre una distribución de pérdidas y mira el VaR y la cola que deja fuera
-- Una cartera con colas pesadas: compara el VaR normal, el histórico y el de Monte Carlo
 - Delta-normal paso a paso: pesos, volatilidades y correlaciones se combinan en la varianza de la cartera y en el VaR
+- Una cartera con colas pesadas: compara el VaR normal, el histórico y el de Monte Carlo
 - Pérdida máxima frente a VaR: míralas sobre la misma distribución y cómo cambian con el horizonte
 
 **Prácticas**
@@ -493,11 +493,11 @@ Los axiomas de Artzner y coautores, por qué el VaR no los cumple y qué medidas
 
 **Laboratorios**
 
-- Dos bonos con riesgo de impago: mira el VaR de la cartera superar la suma de los VaR individuales
-- Elige una función de distorsión y mira qué peso da a cada parte de la cola
-- *Expected shortfall*: mueve el nivel y mira el promedio de la cola por encima del VaR
 - Axiomas a prueba: elige una medida de riesgo y comprueba con carteras de ejemplo cuál de los cuatro axiomas cumple
+- Dos bonos con riesgo de impago: mira el VaR de la cartera superar la suma de los VaR individuales
+- *Expected shortfall*: mueve el nivel y mira el promedio de la cola por encima del VaR
 - Escenarios generalizados: agrega escenarios y mira la medida como el peor valor esperado entre ellos
+- Elige una función de distorsión y mira qué peso da a cada parte de la cola
 
 **Prácticas**
 

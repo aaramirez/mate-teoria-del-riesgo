@@ -62,6 +62,12 @@ Cada uno dice algo que un supervisor o un actuario puede defender. M: si una pos
 
 De M y T sale que $\rho(c)=\rho(0)+c$, y de H, $\rho(0)=0$; así $\rho(c)=c$ para una pérdida segura.
 
+> **Laboratorio interactivo: Axiomas a prueba: elige una medida de riesgo y comprueba con carteras de ejemplo cuál de los cuatro axiomas cumple**
+>
+> Antes de pulsar «Comprobar», marca qué axiomas crees que cumple la medida elegida. El laboratorio evalúa cada condición con el par de carteras que escojas, sobre 20 estados igual de probables, y con 2 000 pares al azar con semilla para buscar un contraejemplo. Que un par pase no demuestra nada; que uno falle, sí refuta. ¿Qué medidas fallan la monotonía, la propiedad que parecía más obvia?
+>
+> Se usa en la página: https://aaramirez.github.io/mate-teoria-del-riesgo/19-medidas-coherentes.html#19-lab-1
+
 | medida | M | T | H | S |
 |---|---|---|---|---|
 | valor esperado $E[L]$ | sí | sí | sí | sí |
@@ -85,12 +91,6 @@ El valor esperado es coherente y aun así no sirve como capital: no cobra nada p
 
 ∎
 
-> **Laboratorio interactivo: Axiomas a prueba: elige una medida de riesgo y comprueba con carteras de ejemplo cuál de los cuatro axiomas cumple**
->
-> Antes de pulsar «Comprobar», marca qué axiomas crees que cumple la medida elegida. El laboratorio evalúa cada condición con el par de carteras que escojas, sobre 20 estados igual de probables, y con 2 000 pares al azar con semilla para buscar un contraejemplo. Que un par pase no demuestra nada; que uno falle, sí refuta. ¿Qué medida falla por monotonía y cuál solo por subaditividad?
->
-> Se usa en la página: https://aaramirez.github.io/mate-teoria-del-riesgo/19-medidas-coherentes.html#19-lab-1
-
 ## Un contraejemplo: el VaR no es subaditivo
 
 Recordemos la definición: $\operatorname{VaR}_p(L)=\inf\{x:P(L\le x)\ge p\}$, el menor monto que la pérdida no supera con probabilidad al menos $p$.
@@ -113,11 +113,11 @@ El VaR mira un solo punto de la distribución y es ciego a lo que hay más allá
 
 > **Laboratorio interactivo: Dos bonos con riesgo de impago: mira el VaR de la cartera superar la suma de los VaR individuales**
 >
-> Mueve la probabilidad de impago, el nivel y la dependencia entre los dos bonos. Antes de revelar, apuesta: ¿el VaR de los dos bonos juntos será mayor que la suma de los VaR de cada uno? La gráfica dibuja la función de distribución de un bono y la de la suma, con la línea del nivel; donde la línea las corta está el VaR. ¿En qué franja de probabilidad falla la subaditividad para un nivel dado?
+> Mueve la probabilidad de impago, el nivel y la dependencia entre los dos bonos. Antes de revelar, apuesta: ¿el VaR de los dos bonos juntos será mayor que la suma de los VaR de cada uno? La gráfica dibuja la función de distribución de un bono y, tras la apuesta, la de la suma, con la línea del nivel; donde la línea las corta está el VaR. ¿En qué franja de probabilidad falla la subaditividad para un nivel dado?
 >
 > Se usa en la página: https://aaramirez.github.io/mate-teoria-del-riesgo/19-medidas-coherentes.html#19-lab-2
 
-Cuando las pérdidas son normales, o en general elípticas, el VaR sí es subaditivo para $p>0{,}5$: lo demuestra el [cap. 20](https://aaramirez.github.io/mate-teoria-del-riesgo/20-agregacion-del-capital.html). El problema aparece con saltos, colas muy pesadas o dependencias raras, que es justo lo que abunda en seguros y crédito.
+Cuando las pérdidas son conjuntamente normales, o en general elípticas, el VaR sí es subaditivo para $p>0{,}5$: lo demuestra el [cap. 20](https://aaramirez.github.io/mate-teoria-del-riesgo/20-agregacion-del-capital.html). El problema aparece con saltos, colas muy pesadas o dependencias raras, que es justo lo que abunda en seguros y crédito.
 
 ## *Expected shortfall* y TVaR como medidas coherentes (demostración)
 
@@ -135,7 +135,7 @@ Se llama también **TVaR** (*tail value at risk*) o **CVaR** (*conditional value
 
 La pieza que lo demuestra todo es un problema de mínimo.
 
-**Teorema 19.9** (Rockafellar y Uryasev). Sea $q=\operatorname{VaR}_p(L)$ y, para $c\in\mathbb R$, $g_L(c)=c+\dfrac{E[(L-c)_+]}{1-p}$. Entonces
+**Teorema 19.9** (Rockafellar y Uryasev). Sea $0<p<1$, $q=\operatorname{VaR}_p(L)$ y, para $c\in\mathbb R$, $g_L(c)=c+\dfrac{E[(L-c)_+]}{1-p}$. Entonces
 
 $$
 \operatorname{ES}_p(L)=\min_{c\in\mathbb R}g_L(c),\tag{19.3}
@@ -157,7 +157,7 @@ $\blacksquare$
 
 ∎
 
-**Corolario 19.10** (la fórmula con átomos). Con $q=\operatorname{VaR}_p(L)$,
+**Corolario 19.10** (la fórmula con átomos). Para $0<p<1$, con $q=\operatorname{VaR}_p(L)$,
 
 $$
 \operatorname{ES}_p(L)=q+\frac{E[(L-q)_+]}{1-p}=\frac{E\bigl[L\,\mathbf 1\{L>q\}\bigr]+q\,\bigl(P(L\le q)-p\bigr)}{1-p}.\tag{19.4}
@@ -173,7 +173,7 @@ El término $q\,(P(L\le q)-p)$ es la parte del salto que cae dentro de la cola: 
 
 **Teorema 19.11** (el ES es coherente). Para cada $p\in[0,1)$, $\operatorname{ES}_p$ cumple M, T, H y S sobre las pérdidas integrables.
 
-**Demostración · [Teorema 19.11](https://aaramirez.github.io/mate-teoria-del-riesgo/19-medidas-coherentes.html#tr19-es-coherente).** Con [(19.3)](https://aaramirez.github.io/mate-teoria-del-riesgo/19-medidas-coherentes.html#eq:tr19-ru). **S:** sean $c_i=\operatorname{VaR}_p(L_i)$. Como $(a+b)_+\le a_++b_+$,
+**Demostración · [Teorema 19.11](https://aaramirez.github.io/mate-teoria-del-riesgo/19-medidas-coherentes.html#tr19-es-coherente).** Si $p=0$, $\operatorname{ES}_0(L)=\int_0^1\operatorname{VaR}_u(L)\,du=E[L]$, que es lineal y monótona: cumple los cuatro. Para $0<p<1$ se usa [(19.3)](https://aaramirez.github.io/mate-teoria-del-riesgo/19-medidas-coherentes.html#eq:tr19-ru). **S:** sean $c_i=\operatorname{VaR}_p(L_i)$. Como $(a+b)_+\le a_++b_+$,
 
 $$
 (L_1+L_2-c_1-c_2)_+\le(L_1-c_1)_++(L_2-c_2)_+,
@@ -263,7 +263,7 @@ plt.show()
 
 **Qué observar:** que el ES de la suma nunca supera la suma de los ES (aquí queda 60,88 por debajo) y que el VaR sí puede superarla (100 contra 0), mientras que $E[L\mid L\ge\text{VaR}]$ de un crédito solo vale 2, muy lejos del ES.
 
-En los mercados, el Comité de Basilea propuso en 2013 pasar del VaR al ES para el riesgo de mercado; el marco vigente pide el ES al 97,5 % a una cola para los modelos internos (MAR33). El seguro europeo, en cambio, se calibra con VaR al 99,5 % ([cap. 20](https://aaramirez.github.io/mate-teoria-del-riesgo/20-agregacion-del-capital.html)).
+En los mercados, el Comité de Basilea propuso en mayo de 2012 pasar del VaR al ES para el riesgo de mercado (en 2013 publicó un segundo documento consultivo); el marco vigente pide el ES al 97,5 % a una cola para los modelos internos (MAR33). El seguro europeo, en cambio, se calibra con VaR al 99,5 % ([cap. 20](https://aaramirez.github.io/mate-teoria-del-riesgo/20-agregacion-del-capital.html)).
 
 ## Teorema de representación: el máximo sobre escenarios generalizados
 
@@ -299,7 +299,7 @@ $$
 
 Tomando el mínimo en $c$, $E[ZL]\le\operatorname{ES}_p(L)$.
 
-**Se alcanza.** Con $q=\operatorname{VaR}_p(L)$, sea $Z=\frac{1}{1-p}$ donde $L>q$, $Z=\kappa$ donde $L=q$ y $Z=0$ donde $L<q$, con $\kappa=\frac{P(L\le q)-p}{(1-p)\,P(L=q)}$ (y $\kappa=0$ si $P(L=q)=0$, en cuyo caso $P(L\le q)=p$). Se tiene $0\le\kappa\le\frac1{1-p}$, porque $P(L<q)\le p\le P(L\le q)$. Además $E[Z]=\bigl(P(L>q)+P(L\le q)-p\bigr)/(1-p)=1$, y $E[ZL]$ es el miembro derecho de [(19.4)](https://aaramirez.github.io/mate-teoria-del-riesgo/19-medidas-coherentes.html#eq:tr19-atomo). $\blacksquare$
+**Se alcanza.** Si $p=0$, $Z\le1$ y $E[Z]=1$ obligan a $Z=1$, y $E[ZL]=E[L]=\operatorname{ES}_0(L)$. Si $0<p<1$, con $q=\operatorname{VaR}_p(L)$, sea $Z=\frac{1}{1-p}$ donde $L>q$, $Z=\kappa$ donde $L=q$ y $Z=0$ donde $L<q$, con $\kappa=\frac{P(L\le q)-p}{(1-p)\,P(L=q)}$ (y $\kappa=0$ si $P(L=q)=0$, en cuyo caso $P(L\le q)=p$). Se tiene $0\le\kappa\le\frac1{1-p}$, porque $P(L<q)\le p\le P(L\le q)$. Además $E[Z]=\bigl(P(L>q)+P(L\le q)-p\bigr)/(1-p)=1$, y $E[ZL]$ es el miembro derecho de [(19.4)](https://aaramirez.github.io/mate-teoria-del-riesgo/19-medidas-coherentes.html#eq:tr19-atomo). $\blacksquare$
 
 ∎
 
@@ -309,7 +309,7 @@ Es otra demostración de la subaditividad, porque el ES es un máximo de funcion
 
 > **Laboratorio interactivo: Escenarios generalizados: agrega escenarios y mira la medida como el peor valor esperado entre ellos**
 >
-> Hay cinco estados del año, con la pérdida de dos carteras. Mueve los pesos para construir un escenario y agrégalo: la medida es el máximo de las esperanzas. Antes de agregar el escenario «estrés», apuesta si cambiará la medida. Comprueba que $\rho(A+B)\le\rho(A)+\rho(B)$ con cualquier lista y que el botón del ES calcula exactamente el peor escenario con densidad acotada.
+> Hay cinco estados del año, con la pérdida de dos carteras. Mueve los pesos para construir un escenario y agrégalo: la medida es el máximo de las esperanzas. Antes de agregar el escenario «estrés», apuesta qué medidas subirán: la de A, la de B o la de las dos juntas. Comprueba que $\rho(A+B)\le\rho(A)+\rho(B)$ con cualquier lista y que el botón del ES calcula exactamente el peor escenario con densidad acotada.
 >
 > Se usa en la página: https://aaramirez.github.io/mate-teoria-del-riesgo/19-medidas-coherentes.html#19-lab-4
 
@@ -319,7 +319,7 @@ Con dos estados, una posición es un punto del plano y el conjunto de aceptació
 
 *Diagrama: **El riesgo como distancia diagonal.** El punto $(35;25)$ necesita 32,5 de capital: ahí toca la frontera del primer escenario.* ([ver el diagrama](https://aaramirez.github.io/mate-teoria-del-riesgo/19-medidas-coherentes.html#19-diagrama-2))
 
-Las curvas de nivel de $\rho$ son copias de la frontera desplazadas sobre la diagonal. La región aceptable del VaR, en cambio, no es convexa: es una unión de semiplanos, y mezclar dos posiciones aceptables puede sacarlas de la región.
+Las curvas de nivel de $\rho$ son copias de la frontera desplazadas sobre la diagonal. La región aceptable del VaR, en cambio, puede no ser convexa. Es la unión de las regiones $\{L: L(\omega_i)\le0 \text{ para todo } i\in A\}$ sobre los conjuntos de estados $A$ con $P(A)\ge p$: cada una es convexa, pero la unión no tiene por qué serlo, y entonces mezclar dos posiciones aceptables puede sacarlas de la región.
 
 Cuando $\rho$ depende solo de la distribución de $L$ (es **invariante en ley**, *law invariant*), se puede escribir con los cuantiles.
 
@@ -337,7 +337,7 @@ Con $g(s)=s$ se obtiene $E[L]$. Una $g$ por encima de la identidad infla la prob
 
 **Teorema 19.15** (distorsión cóncava es coherente). Si $g$ es cóncava y continua en 0, $\rho_g$ es coherente sobre las pérdidas $L\ge0$ con $\rho_g(L)<\infty$, y es una mezcla de ES.
 
-**Demostración · [Teorema 19.15](https://aaramirez.github.io/mate-teoria-del-riesgo/19-medidas-coherentes.html#tr19-distorsion-coherente).** **Un ES es una distorsión.** Sea $t\in(0,1]$, $p=1-t$ y $q=\operatorname{VaR}_p(L)$. Para $x<q$, $P(L>x)\ge t$, y para $x\ge q$, $P(L>x)\le t$. Entonces
+**Demostración · [Teorema 19.15](https://aaramirez.github.io/mate-teoria-del-riesgo/19-medidas-coherentes.html#tr19-distorsion-coherente).** **Un ES es una distorsión.** Sea $t\in(0,1]$ y $p=1-t$. Si $t=1$, $\int_0^\infty P(L>x)\,dx=E[L]=\operatorname{ES}_0(L)$. Si $t<1$, sea $q=\operatorname{VaR}_p(L)$. Para $x<q$, $P(L>x)\ge t$, y para $x\ge q$, $P(L>x)\le t$. Entonces
 
 $$
 \int_0^\infty\min\Bigl(\frac{P(L>x)}{t},1\Bigr)dx=q+\frac1t\int_q^\infty P(L>x)\,dx=q+\frac{E[(L-q)_+]}{t}=\operatorname{ES}_{p}(L).
@@ -361,7 +361,7 @@ Las medidas espectrales son además **aditivas para riesgos comonótonos** (*com
 
 ## Riesgo en mercados incompletos (la completitud del mercado está en Finanzas cuantitativas)
 
-Si un riesgo pudiera copiarse exactamente comprando activos, su precio sería el costo de la copia y no habría nada que discutir. Un seguro no se puede copiar: el número de choques no cotiza. El mercado es **incompleto** (*incomplete market*), y hay muchas distribuciones compatibles con la ausencia de arbitraje, no una.
+Si un riesgo pudiera copiarse exactamente comprando activos, su precio sería el costo de la copia y no habría nada que discutir. Un seguro no se puede copiar: el número de choques no cotiza. El mercado es **incompleto** (*incomplete market*), y hay muchas distribuciones compatibles con la ausencia de **arbitraje** (*arbitrage*: ganar sin riesgo y sin poner dinero), no una.
 
 **Ejemplo 19.16** (una acción y un pago de seguro). Una acción vale hoy 100 y mañana 120, 100 u 80, sin interés. Un contrato paga 0, 30 o 10 en esos tres estados. Las probabilidades que hacen de la acción un juego justo son $q=(q;\,1-2q;\,q)$ con $0\le q\le\frac12$, y el precio del contrato bajo cada una es $30(1-2q)+10q=30-50q$: cualquier valor entre 5 y 30. El precio 30 se logra guardando 30 en efectivo, que cubre los tres estados; el 5 es lo más caro que se puede armar sin pagar nunca más que el contrato: vender en corto un cuarto de acción (25) y guardar 30 en efectivo cuesta 5 y deja $0$, $5$ y $10$.
 
@@ -476,6 +476,7 @@ Una medida de riesgo coherente es monótona, invariante por traslación, homogé
 - [Rockafellar y Uryasev, Conditional value-at-risk for general loss distributions](https://sites.math.washington.edu/~rtr/papers/rtr179-CVaR1.pdf) · el mínimo que define el ES, en el caso general
 - [Wang, Premium calculation by transforming the layer premium density](https://www.casact.org/library/astin/vol26no1/71.pdf) · la transformada de riesgos proporcionales aplicada a primas
 - [Basilea, MAR33: modelos internos](https://www.bis.org/committees/bcbs/basel-framework/81333/chapter.pdf) · el ES al 97,5 % en el marco de riesgo de mercado
-- [Basilea, documento consultivo de 2013](https://www.bis.org/publ/bcbs265.htm) · la propuesta de pasar del VaR al ES
+- [Basilea, documento consultivo de 2012](https://www.bis.org/publ/bcbs219.htm) · la propuesta de pasar del VaR al ES
+- [Basilea, segundo documento consultivo, de 2013](https://www.bis.org/publ/bcbs265.htm) · la versión siguiente de la propuesta
 - [Medida de riesgo coherente (Wikipedia)](https://en.wikipedia.org/wiki/Coherent_risk_measure) · resumen de los axiomas y ejemplos, en inglés
 - [Riesgo financiero (temario)](https://aaramirez.github.io/mate-riesgo-financiero/temario.html) · VaR a fondo, cópulas y asignación de capital

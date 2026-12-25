@@ -15,7 +15,7 @@ licencia: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es)
 
 El material de Matemática está en proceso de curado: puede tener errores.
 
-El curso ha medido riesgos uno por uno: siniestros, reaseguro, ruina, extremos, y en los capítulos [18](https://aaramirez.github.io/mate-teoria-del-riesgo/18-valor-en-riesgo.html) y [19](https://aaramirez.github.io/mate-teoria-del-riesgo/19-medidas-coherentes.html), las medidas que los resumen: el VaR y el **ES** (*expected shortfall*, la pérdida media más allá del cuantil). Queda la pregunta que un consejo de administración hace primero: ¿cuánto capital necesita **toda** la compañía? Sumar el capital de cada riesgo supone que todos salen mal a la vez. Restar por diversificación exige saber cómo dependen entre sí.
+El curso ha medido riesgos uno por uno: siniestros, reaseguro, ruina, extremos, y en los capítulos [18](https://aaramirez.github.io/mate-teoria-del-riesgo/18-valor-en-riesgo.html) y [19](https://aaramirez.github.io/mate-teoria-del-riesgo/19-medidas-coherentes.html), las medidas que los resumen: el **VaR** (*value at risk*, valor en riesgo: un cuantil de la pérdida) y el **ES** (*expected shortfall*, la pérdida media más allá del cuantil). Queda la pregunta que un consejo de administración hace primero: ¿cuánto capital necesita **toda** la compañía? Sumar el capital de cada riesgo supone que todos salen mal a la vez. Restar por diversificación exige saber cómo dependen entre sí.
 
 > **Imagínalo así.** Una familia con un fondo para emergencias no aparta dinero suficiente para pagar en el mismo mes una avería del auto, una operación y el techo nuevo, porque rara vez coinciden. Pero si una tormenta puede romper el techo y el auto a la vez, la cuenta cambia. Cuánto se ahorra depende de qué tan juntas vienen las malas noticias.
 
@@ -77,7 +77,7 @@ Dentro de cada módulo se repite la idea con submódulos (por ejemplo, en mercad
 
 > **Laboratorio interactivo: Matriz de correlación: mueve las correlaciones entre módulos y mira el SCR total y el beneficio de diversificación**
 >
-> Hay un deslizador por cada par de módulos. Empiezan en la matriz del anexo IV, que da 134 722. ¿Qué correlación, subida en 0,25, encarece más el capital? Antes de moverla, apuesta. La lectura marca el valor propio menor: si se vuelve negativo, la matriz deja de ser posible.
+> Hay un deslizador por cada par de módulos. Empiezan en la matriz del anexo IV, que da 134 722. ¿Qué correlación, subida en 0,25, encarece más el capital? Antes de mover nada, elige tu apuesta y pulsa «Comprobar». La lectura marca el valor propio menor: si se vuelve negativo, la matriz deja de ser posible.
 >
 > Se usa en la página: https://aaramirez.github.io/mate-teoria-del-riesgo/20-agregacion-del-capital.html#20-lab-1
 
@@ -115,11 +115,11 @@ Dos consecuencias. La primera: con pérdidas elípticas el VaR **sí** es subadi
 
 *Diagrama: **Los capitales como vectores.** El ángulo entre dos módulos es el arco coseno de su correlación.* ([ver el diagrama](https://aaramirez.github.io/mate-teoria-del-riesgo/20-agregacion-del-capital.html#20-diagrama-6))
 
-Fuera de la familia no hay garantía. Con dos bonos de 100 con probabilidad de impago 0,004 (y midiendo el VaR sin restar la media), cada uno tiene $\operatorname{VaR}_{0,995}=0$ y la suma, 100: con dos capitales nulos, cualquier matriz da 0. Y la correlación lineal no basta para describir la dependencia: dos pérdidas lognormales comonótonas (suben juntas siempre) con dispersiones distintas tienen correlación lineal menor que 1, aunque su capital es exactamente la suma (ejercicio 6).
+Fuera de la familia no hay garantía. Con dos bonos de 100 independientes, cada uno con probabilidad de impago 0,004 (y midiendo el VaR sin restar la media), cada uno tiene $\operatorname{VaR}_{0,995}=0$ y la suma, 100: con dos capitales nulos, cualquier matriz da 0. Y la correlación lineal no basta para describir la dependencia: dos pérdidas lognormales comonótonas (suben juntas siempre) con dispersiones distintas tienen correlación lineal menor que 1, aunque su capital es exactamente la suma (ejercicio 6).
 
 > **Laboratorio interactivo: Fórmula frente a simulación: con riesgos de colas pesadas, compara la raíz cuadrática con el cuantil 99,5 % simulado de la suma**
 >
-> Cada módulo se simula con su capital: normal, $t$ multivariante, lognormal (unida con una cópula normal o con una $t$) o Pareto en no vida. Antes de simular, apuesta si la fórmula queda por encima o por debajo. El laboratorio corre 40 000 años con semilla y dibuja la suma, la fórmula y el cuantil simulado. ¿Con qué marginales coinciden, salvo el azar de la simulación?
+> Cada módulo se simula con su capital: normal, $t$ multivariante, lognormal (unida con una cópula normal o con una $t$, las dos calibradas a la correlación lineal de la matriz) o Pareto en no vida. Antes de simular, apuesta si la fórmula queda por encima o por debajo. El laboratorio corre 40 000 años con semilla y dibuja la suma, la fórmula y el cuantil simulado, con su error estándar. ¿En qué casos se queda corta la fórmula por más que el error de la simulación?
 >
 > Se usa en la página: https://aaramirez.github.io/mate-teoria-del-riesgo/20-agregacion-del-capital.html#20-lab-2
 
@@ -159,7 +159,7 @@ Con $\rho=-0{,}9$ entre los tres, $\mathbf 1^\top R\,\mathbf 1=3-6\cdot0{,}9=-2{
 
 > **Laboratorio interactivo: Matriz imposible: elige correlaciones y mira cuándo deja de ser semidefinida positiva y el SCR pierde sentido**
 >
-> Arrastra el punto (o usa los deslizadores) para fijar $\rho_{12}$ y $\rho_{13}$, y elige $\rho_{23}$. Antes de revelar, apuesta si la matriz es posible. La región verde es la de las matrices válidas; la lectura da los valores propios, $s^\top Rs$ y el SCR. ¿Qué pasa con la región cuando $\rho_{23}$ se acerca a 1?
+> Arrastra el punto (o usa los deslizadores) para fijar $\rho_{12}$ y $\rho_{13}$, y elige $\rho_{23}$. Antes de revelar, apuesta si la matriz es posible; para apostar de nuevo con la región oculta, pulsa «Nueva apuesta». La región verde es la de las matrices válidas; la lectura da los valores propios, $s^\top Rs$ y el SCR. ¿Qué pasa con la región cuando $\rho_{23}$ se acerca a 1?
 >
 > Se usa en la página: https://aaramirez.github.io/mate-teoria-del-riesgo/20-agregacion-del-capital.html#20-lab-3
 
@@ -172,6 +172,28 @@ La Directiva permite sustituir la fórmula estándar, entera o en parte, por un 
 *Diagrama: **Un modelo interno.** De los factores de riesgo al cuantil, con validación.* ([ver el diagrama](https://aaramirez.github.io/mate-teoria-del-riesgo/20-agregacion-del-capital.html#20-diagrama-8))
 
 La parte difícil no es el cuantil sino la dependencia: con marginales y una **cópula** (*copula*, la función que une las distribuciones marginales en una conjunta) se arma la distribución de todos los riesgos. Las cópulas se estudian en [Matemática del riesgo financiero](https://aaramirez.github.io/mate-riesgo-financiero/temario.html).
+
+## Dependencia en las colas y reparto del capital entre líneas de negocio: las cópulas y la asignación de Euler están en Matemática del riesgo financiero
+
+**Definición 20.9** (dependencia en la cola superior). Para $U$ y $V$ los niveles (cuantiles) de dos riesgos, el coeficiente de **dependencia en la cola superior** (*upper tail dependence*) es $\lambda_U=\lim_{u\to1}P(V>u\mid U>u)$, cuando existe.
+
+Con cópula gaussiana y correlación menor que 1, $\lambda_U=0$: en el límite extremo los riesgos se comportan como independientes. Con cópula $t$ de $\nu$ grados de libertad,
+
+$$
+\lambda_U=2\,t_{\nu+1}\Bigl(-\sqrt{\tfrac{(\nu+1)(1-\rho)}{1+\rho}}\Bigr),\tag{20.6}
+$$
+
+donde $t_{\nu+1}$ es la función de distribución de la $t$. Aquí $\rho$ es el parámetro de la cópula, que no es la correlación lineal de las pérdidas. Con $\nu=4$, $\lambda_U$ vale 0,14 si $\rho=0{,}25$ y 0,25 si $\rho=0{,}5$: aun con $\rho=0$ es positivo. Como la fórmula estándar solo usa correlaciones, no distingue una cópula de la otra. Eso no dice cuál de las dos pide más capital: el coeficiente describe el límite $u\to1$, no un cuantil concreto como el del 99,5 %.
+
+*Diagrama: **La misma correlación lineal, distintas colas.** Dos lognormales con $\sigma=0{,}5$ y correlación lineal 0,5: con la cópula $t$ hay más puntos donde los dos riesgos están a la vez en su peor 10 %.* ([ver el diagrama](https://aaramirez.github.io/mate-teoria-del-riesgo/20-agregacion-del-capital.html#20-diagrama-9))
+
+> **Laboratorio interactivo: Dependencia en la cola: con la misma correlación lineal, mira cómo cambia el cuantil 99,5 % de la suma**
+>
+> Dos riesgos, el de no vida y el de mercado, con marginales lognormales de la misma $\sigma$. El laboratorio calibra la cópula gaussiana y la $t$ para que las dos tengan la correlación lineal que elijas y calcula el cuantil por integración numérica, sin azar. Apuesta cuál pide más capital con $\sigma=0{,}5$; después mira la esquina superior de cada nube, sube $\sigma$ hasta 1,5 y apuesta otra vez. ¿Qué pasa al subir los grados de libertad?
+>
+> Se usa en la página: https://aaramirez.github.io/mate-teoria-del-riesgo/20-agregacion-del-capital.html#20-lab-4
+
+Con correlación lineal 0,25 y $\nu=4$, la integración da $112\,346$ (normal) y $118\,708$ ($t$) con $\sigma=0{,}5$; $115\,074$ y $116\,208$ con $\sigma=1$; y $125\,096$ y $119\,896$ con $\sigma=1{,}5$. Con marginales poco asimétricas pide más la $t$; con muy asimétricas, el orden se invierte. Influye que igualar la correlación lineal mueve los dos parámetros en sentidos opuestos: con $\sigma=1{,}5$, la normal necesita 0,506 y la $t$, 0,188.
 
 ### Práctica (en la terminal): NumPy: la fórmula estándar contra una simulación con marginales lognormales
 
@@ -193,7 +215,7 @@ python scr_modulos.py
 # SCR de la fórmula estándar contra el cuantil 99,5 % de una simulación
 import numpy as np
 import matplotlib.pyplot as plt
-from scipy import stats
+from scipy import optimize, stats
 from tr import SCR_MOD, CORR, MODULOS
 
 rng = np.random.default_rng(2026)
@@ -204,34 +226,55 @@ malla_t = np.sinh(np.linspace(-9, 9, 20_001))               # tabla t -> normal,
 malla_z = np.where(malla_t < 0, stats.norm.ppf(stats.t.cdf(malla_t, gl)),
                    stats.norm.isf(stats.t.sf(malla_t, gl)))
 
+def corr_t(r, sigma):
+    """Correlación lineal de dos lognormales unidas con una cópula t de parámetro r (integral, sin azar)."""
+    w = np.linspace(-9, 9, 801)
+    t, dt = np.sinh(w), np.cosh(w) * (w[1] - w[0])
+    otra = r * t[:, None] + np.sqrt((gl + t[:, None]**2) * (1 - r * r) / (gl + 1)) * t    # la segunda t, dada la primera
+    g = lambda x: np.exp(sigma * np.interp(x, malla_t, malla_z)) - np.exp(sigma**2 / 2)
+    cov = (stats.t.pdf(t, gl) * dt * g(t)) @ g(otra) @ (stats.t.pdf(t, gl + 1) * dt)
+    return cov / (np.exp(sigma**2) * np.expm1(sigma**2))
+
+def matriz(sigma, copula):
+    """Matriz de la cópula para que la correlación lineal de las pérdidas sea CORR."""
+    if copula == "normal":
+        Rz = np.log1p(CORR * np.expm1(sigma**2)) / sigma**2
+    else:                                  # se busca el parámetro r de cada correlación: 0; 0,25 y 0,5
+        r = {c: optimize.brentq(lambda x: corr_t(x, sigma) - c, -0.9, 0.99) for c in (0, 0.25, 0.5)}
+        Rz = np.vectorize(lambda c: r.get(c, 1.0))(CORR)
+    np.fill_diagonal(Rz, 1)
+    return Rz
+
 def simula(sigma, copula):
     """Pérdidas lognormales: cada módulo solo tiene capital SCR_MOD[i] y la correlación lineal es CORR."""
     z995 = 2.5758293035489004
     escala = SCR_MOD / (np.exp(sigma * z995) - np.exp(sigma**2 / 2))     # e^mu
-    # correlación de las normales que da la correlación lineal CORR entre las lognormales
-    Rz = np.log1p(CORR * (np.exp(sigma**2) - 1)) / sigma**2
-    np.fill_diagonal(Rz, 1)
+    Rz = matriz(sigma, copula)
+    if np.linalg.eigvalsh(Rz)[0] < 0:
+        raise ValueError(f"con sigma = {sigma} no hay cópula {copula} con esas correlaciones")
     Z = rng.standard_normal((N, 5)) @ np.linalg.cholesky(Rz).T
-    if copula == "t":                      # mismo Z, dividido por un factor común: colas que caen juntas
+    if copula == "t":                      # un factor común para todos: colas que caen juntas
         T = Z / np.sqrt(rng.chisquare(gl, N) / gl)[:, None]
         Z = np.interp(T, malla_t, malla_z)     # pasa de t a normal (mismo cuantil), por tabla
     L = escala * (np.exp(sigma * Z) - np.exp(sigma**2 / 2))   # pérdida inesperada (media 0)
     return L
 
-def capital(L):
-    return np.quantile(L, p)
+def capital(S):
+    """Cuantil p simulado y su error estándar (cuánto cambiaría con otra semilla)."""
+    e = np.sqrt(p * (1 - p) / N)
+    abajo, q, arriba = np.quantile(S, [p - e, p, p + e])
+    return q, (arriba - abajo) / 2
 
 print(f"fórmula estándar: {formula:,.0f}; suma de módulos: {SCR_MOD.sum():,.0f}")
-print(f"{'sigma':>5} {'cópula':>8} {'capital simulado':>17} {'fórmula / simulado':>19} {'corr. lineal mercado-no vida':>29}")
+print(f"{'sigma':>5} {'cópula':>7} {'capital simulado':>17} {'error':>6} {'fórmula / simulado':>19} {'corr. muestral mercado-no vida':>30}")
 sigmas = (0.1, 0.5, 1.0, 1.5)
 res = {}
 for copula in ("normal", "t"):
     for s in sigmas:
         L = simula(s, copula)
-        S = L.sum(axis=1)
-        res[copula, s] = capital(S)
+        res[copula, s], error = capital(L.sum(axis=1))
         corr = np.corrcoef(L[:, 0], L[:, 4])[0, 1]
-        print(f"{s:5.2f} {copula:>8} {res[copula, s]:17,.0f} {formula / res[copula, s]:19.3f} {corr:29.3f}")
+        print(f"{s:5.2f} {copula:>7} {res[copula, s]:17,.0f} {error:6,.0f} {formula / res[copula, s]:19.3f} {corr:30.3f}")
     print("   capital de cada módulo por separado (sigma 1,5):", np.round(np.quantile(L, p, axis=0), -2))
 
 for copula in ("normal", "t"):
@@ -244,31 +287,11 @@ plt.savefig("scr_simulado.png", dpi=120)
 plt.show()
 ```
 
-1. Con la semilla 2026, el guion imprime 131 372; 122 549; 127 312 y 138 998 con la cópula normal y $\sigma=0{,}1$; 0,5; 1; 1,5, y 143 054; 135 366; 140 592 y 153 874 con la cópula $t$.
+1. Con la semilla 2026, el guion imprime 131 372; 122 549; 127 312 y 138 998 con la cópula normal y $\sigma=0{,}1$; 0,5; 1; 1,5, y 143 269; 132 777; 129 913 y 134 847 con la cópula $t$. El error estándar va de unos 460 a 1 340.
 2. Cada módulo por separado reproduce su capital (mercado cerca de 60 000, no vida cerca de 90 000): lo único que cambia es la forma de unirlos.
-3. Con $\sigma$ grande, la cópula $t$ cambia también la correlación lineal de las pérdidas (última columna); el laboratorio de la sección siguiente la mantiene fija.
+3. La cópula $t$ necesita otro parámetro para dar la misma correlación lineal: lo busca `corr_t`. Las matrices salen semidefinidas positivas en los ocho casos; con $\sigma=1{,}6$, la de la cópula normal ya no lo sería. La correlación muestral de la última columna oscila por el azar, más con colas pesadas.
 
-**Qué observar:** cuándo la fórmula subestima el capital (cociente menor que 1): con la cópula $t$ en los cuatro casos, hasta un 12 %, y con la cópula normal solo con la asimetría más fuerte, $\sigma=1{,}5$, por un 3 %. Con $\sigma$ intermedia, la fórmula pide de más.
-
-## Dependencia en las colas y reparto del capital entre líneas de negocio: las cópulas y la asignación de Euler están en Matemática del riesgo financiero
-
-**Definición 20.9** (dependencia en la cola superior). Para $U$ y $V$ los niveles (cuantiles) de dos riesgos, el coeficiente de **dependencia en la cola superior** (*upper tail dependence*) es $\lambda_U=\lim_{u\to1}P(V>u\mid U>u)$, cuando existe.
-
-Con cópula gaussiana y correlación menor que 1, $\lambda_U=0$: en el límite extremo los riesgos se comportan como independientes. Con cópula $t$ de $\nu$ grados de libertad,
-
-$$
-\lambda_U=2\,t_{\nu+1}\Bigl(-\sqrt{\tfrac{(\nu+1)(1-\rho)}{1+\rho}}\Bigr),\tag{20.6}
-$$
-
-donde $t_{\nu+1}$ es la función de distribución de la $t$. Con $\nu=4$, vale 0,14 si $\rho=0{,}25$ y 0,25 si $\rho=0{,}5$: aun con correlación cero es positivo. Como la fórmula estándar solo usa correlaciones, no distingue una cópula de la otra. Eso no significa que la $t$ pida siempre más capital: en el laboratorio de abajo, con lognormales muy asimétricas ($\sigma=1$) y la misma correlación lineal, el orden se invierte por poco. El coeficiente describe el límite, no un cuantil concreto.
-
-*Diagrama: **La misma correlación, distintas colas.** Con la cópula $t$ hay más puntos donde los dos riesgos están a la vez en su peor 10 %.* ([ver el diagrama](https://aaramirez.github.io/mate-teoria-del-riesgo/20-agregacion-del-capital.html#20-diagrama-9))
-
-> **Laboratorio interactivo: Dependencia en la cola: con la misma correlación lineal, mira cómo cambia el cuantil 99,5 % de la suma**
->
-> Dos riesgos, el de no vida y el de mercado, con las mismas marginales lognormales. El laboratorio calibra la cópula gaussiana y la $t$ para que las dos tengan la correlación lineal que elijas. Apuesta cuál pide más capital y por cuánto; después mira la esquina superior de cada nube. ¿Qué pasa al subir los grados de libertad?
->
-> Se usa en la página: https://aaramirez.github.io/mate-teoria-del-riesgo/20-agregacion-del-capital.html#20-lab-4
+**Qué observar:** la fórmula estándar pide 134 722. Se queda corta, por más que el error, con la cópula $t$ y $\sigma=0{,}1$ (un 6 %) y con la cópula normal y $\sigma=1{,}5$ (un 3 %). Con $t$ y $\sigma=1{,}5$ empata (cociente 0,999), y en los otros casos pide de más, hasta un 10 %. Con la misma correlación lineal, la $t$ pide más capital que la normal con $\sigma=0{,}1$; 0,5 y 1 (con 1, por poco), y menos con 1,5.
 
 **Reparto del capital.** El SCR es de la compañía, pero cada línea quiere saber cuánto «consume». La **asignación de Euler** reparte $\operatorname{SCR}$ en partes $c_i=s_i(Rs)_i/\operatorname{SCR}$, que suman el total porque la raíz es homogénea de grado 1. Para la mutual: mercado 41 753, contraparte 9 186, vida 2 505, salud 6 124 y no vida 75 155. Vida pide 10 000 solo y 2 505 dentro del conjunto. La teoría de la asignación (y por qué esa regla y no otra) está en [Matemática del riesgo financiero](https://aaramirez.github.io/mate-riesgo-financiero/temario.html).
 
@@ -371,7 +394,7 @@ El SCR es el VaR al 99,5 % a un año de la pérdida no esperada de fondos propio
 
 *Estas preguntas no se responden en el capítulo: búscalas por tu cuenta.*
 
-1. ¿Qué es el margen de riesgo de las provisiones técnicas y qué tasa de costo de capital usa?
+1. ¿Qué es el margen de riesgo de las provisiones técnicas y cómo se calcula?
    Pista: busca «Solvency II risk margin cost of capital».
 2. ¿Cómo se calcula el riesgo de acciones con su «ajuste simétrico»?
    Pista: busca «Solvency II symmetric adjustment equity».

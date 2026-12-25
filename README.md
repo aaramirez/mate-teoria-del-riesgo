@@ -4,7 +4,7 @@ La matemática de las pérdidas aleatorias: utilidad esperada y seguro óptimo, 
 
 **Ver en línea:** https://aaramirez.github.io/mate-teoria-del-riesgo/
 
-Este repositorio solo tiene el sitio generado. Curso completo: 20 capítulos con laboratorios interactivos, diagramas y prácticas.
+Este repositorio solo tiene el sitio generado. Curso completo: 20 capítulos con laboratorios interactivos, diagramas y prácticas. Los datos de las prácticas están en [`datos/`](datos/).
 
 | # | Capítulo |
 |---|---|
