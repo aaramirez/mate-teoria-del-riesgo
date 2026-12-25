@@ -1,0 +1,793 @@
+<!doctype html>
+<html lang="es">
+<head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KX76XF8R');</script>
+<!-- End Google Tag Manager -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Modelo individual · Teoría del riesgo · Teoría del riesgo</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="La matemática de las pérdidas aleatorias: utilidad esperada y seguro óptimo, principios de prima, modelos individual y colectivo con Panjer y la transformada rápida de Fourier, tarificación con GLM, credibilidad y *bonus-malus*, reservas estocásticas, reaseguro y solvencia, teoría de la ruina de Cramér-Lundberg, valores extremos y catástrofes, valor en riesgo, medidas coherentes y agregación del capital de solvencia.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=JetBrains+Mono:wght@400;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400;1,8..60,600&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.11/katex.min.css" integrity="sha384-nB0miv6/jRmo5UMMR1wu3Gz6NLsoTkbqJghGIsx//Rlm+ZU03BU6SQNC66uf4l5+" crossorigin="anonymous" referrerpolicy="no-referrer">
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.11/katex.min.js" integrity="sha384-7zkQWkzuo3B5mTepMUcHkMB5jZaolc2xDwL6VFqjFALcbeS9Ggm/Yr2r3Dy4lfFg" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KX76XF8R"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<div class="wrap" data-page="modelo-individual">
+<header class="topbar"><a class="brand" href="index.html">Teoría del <b>riesgo</b></a><span class="eyebrow">Curso visual e interactivo · Matemática</span><a class="al-sitio" href="https://aaramirez.github.io/">← Todos los cursos</a></header>
+<div class="layout">
+<nav class="toc" id="toc" aria-label="Ruta de aprendizaje"></nav>
+<main>
+<header class="page-head"><span class="num">CAPÍTULO 04 DE 20</span><h1>Teoría individual del riesgo</h1><p class="lede">Treinta conductores asegurados, cada uno con su probabilidad de morir en el año y su suma: la pérdida del grupo tiene media 19 000 y desviación 22 930, no pasa nada el 42 % de los años, y la aproximación normal dice que 72 344 alcanza el 99 % de las veces cuando en realidad hacen falta 90 000. El capítulo modela la pérdida de cada póliza como un átomo en cero más una severidad, calcula el total exacto por convolución y por generatrices, y mide cuánto se equivoca el teorema central del límite en la cola. Los datos son ficticios.</p><p class="descargas"><a href="04-modelo-individual.md" download>Descargar en Markdown (.md)</a><a href="curso-completo.md" download>El curso completo (.md)</a></p></header>
+<p class="aviso-curado" role="note">El material de Matemática está en proceso de curado: puede tener errores.</p>
+<section><div class="prose"><p>El <a href="03-principios-de-prima.html">cap. 3</a> puso precio a una pérdida de la que se conocía la distribución. Este capítulo construye esa distribución desde abajo: <b>póliza por póliza</b>. Es el <b>modelo individual del riesgo</b> (<i>individual risk model</i>): el total del año es la suma de <span class="math">n</span> pérdidas independientes, una por contrato,</p><div class="math-display" id="eq:tr04-suma">S=X_1+X_2+\dots+X_n.\tag{4.1}</div><p>El <a href="07-modelo-colectivo.html">cap. 7</a> cambiará la pregunta: en vez de contar pólizas, contará siniestros.</p></div><div class="enunciado enunciado-observacion" id="tr04-caso"><p class="enunciado-t"><b>Observación 4.1</b> <span class="nombre">(el caso de Mutual Ejemplo)</span></p><p><b>Mutual Ejemplo</b> es una mutual pequeña (ficticia) de 500 vehículos; <b>Belisario Montilla</b> es su actuario. Además del seguro de auto, ofrece un <b>seguro de vida de grupo</b> a 30 conductores de sus socios: 15 con probabilidad de muerte en el año <span class="math">q=0{,}02</span> y suma asegurada 10 000; 10 con <span class="math">q=0{,}03</span> y 20 000; y 5 con <span class="math">q=0{,}05</span> y 40 000.</p></div><div class="analogia"><b>Imagínalo así</b><p>Una caja de cerillas donde cada una prende con cierta probabilidad. Para saber cuánto calor saldrá no basta con contar cerillas: hay que saber cuáles prenden y cuánto calienta cada una. El promedio es fácil (se suma cerilla por cerilla), pero la forma de todo lo que puede pasar exige combinar las posibilidades, y con treinta son muchas.</p></div></section>
+<section><h2>La variable de pérdida individual: mezcla de un átomo en cero y una severidad</h2><div class="prose"><p>La mayoría de las pólizas no tiene siniestro en el año: la pérdida es exactamente cero, con probabilidad positiva. Si lo tiene, el monto es una variable aleatoria. Esa mezcla se escribe</p><div class="math-display" id="eq:tr04-ib">X=I\cdot B,\tag{4.2}</div><p>donde <span class="math">I\sim</span> Bernoulli(<span class="math">q</span>) vale 1 si hay siniestro, y <span class="math">B&gt;0</span> es la <b>severidad</b> (<i>severity</i>), independiente de <span class="math">I</span>.</p></div><div class="enunciado enunciado-definicion" id="tr04-mixta"><p class="enunciado-t"><b>Definición 4.2</b> <span class="nombre">(variable mixta)</span></p><p>Una variable es <b>mixta</b> (<i>mixed</i>) si su función de distribución tiene a la vez saltos (<b>átomos</b>, <i>atoms</i>, puntos con probabilidad positiva) y partes continuas.</p></div><div class="enunciado enunciado-proposicion" id="tr04-mezcla"><p class="enunciado-t"><b>Proposición 4.3</b> <span class="nombre">(distribución de la pérdida de una póliza)</span></p><p>La pérdida <span class="math">X=IB</span> tiene un átomo en 0 de masa <span class="math">1-q</span> y distribución</p><div class="math-display" id="eq:tr04-F">F_X(x)=1-q+q\,F_B(x),\tag{4.3}</div><p>para <span class="math">x\ge0</span>, y <span class="math">F_X(x)=0</span> si <span class="math">x&lt;0</span>.</p></div><details class="demostracion"><summary>Demostración · <a class="ref" href="#tr04-mezcla">Proposición 4.3</a></summary><p>Para <span class="math">x\ge0</span>, condicionando en <span class="math">I</span>: <span class="math">P(X\le x)=P(I=0)\cdot 1+P(I=1)\,P(B\le x)=(1-q)+qF_B(x)</span>, porque <span class="math">B</span> es independiente de <span class="math">I</span>. Para <span class="math">x&lt;0</span>, <span class="math">X\ge0</span> siempre. <span class="math">\blacksquare</span></p><p class="qed" aria-hidden="true">∎</p></details><div class="enunciado enunciado-ejemplo" id="tr04-ej-auto"><p class="enunciado-t"><b>Ejemplo 4.4</b> <span class="nombre">(una póliza de auto como mezcla)</span></p><p>En una póliza de auto de la mutual, con <span class="math">q=0{,}10</span> (a lo sumo un siniestro al año, una simplificación) y <span class="math">B</span> gamma de forma 2 y escala 750: <span class="math">F_X(0)=0{,}9</span>, y la distribución sube de 0,9 a 1 siguiendo la gamma. En el seguro de vida de grupo, <span class="math">B</span> es una constante (la suma asegurada) y <span class="math">X</span> toma solo dos valores.</p></div><figure class="fig fig-grafica" id="04-diagrama-1"><div class="lienzo"><svg viewBox="0 0 720 300" role="img" aria-label="Función de distribución de la pérdida de una póliza de auto: salta a 0,9 en cero, que es la probabilidad de no tener siniestro, y después sube de forma continua hasta 1 siguiendo la gamma del monto.">
+<path d="M60.0 250.0 L690.0 250.0" style="stroke:var(--grid);stroke-width:0.8;fill:none"/>
+<text x="54.0" y="254.0" class="t t-s t-m" text-anchor="end">0,00</text>
+<path d="M60.0 195.2 L690.0 195.2" style="stroke:var(--grid);stroke-width:0.8;fill:none"/>
+<text x="54.0" y="199.2" class="t t-s t-m" text-anchor="end">0,25</text>
+<path d="M60.0 140.5 L690.0 140.5" style="stroke:var(--grid);stroke-width:0.8;fill:none"/>
+<text x="54.0" y="144.5" class="t t-s t-m" text-anchor="end">0,50</text>
+<path d="M60.0 85.7 L690.0 85.7" style="stroke:var(--grid);stroke-width:0.8;fill:none"/>
+<text x="54.0" y="89.7" class="t t-s t-m" text-anchor="end">0,75</text>
+<path d="M60.0 52.9 L690.0 52.9" style="stroke:var(--grid);stroke-width:0.8;fill:none"/>
+<text x="54.0" y="56.9" class="t t-s t-m" text-anchor="end">0,90</text>
+<path d="M60.0 31.0 L690.0 31.0" style="stroke:var(--grid);stroke-width:0.8;fill:none"/>
+<text x="54.0" y="35.0" class="t t-s t-m" text-anchor="end">1,00</text>
+<path d="M104.0 20.0 L104.0 250.0" style="stroke:var(--grid);stroke-width:0.8;fill:none"/>
+<text x="104.0" y="266.0" class="t t-s t-m" text-anchor="middle">0</text>
+<path d="M250.5 20.0 L250.5 250.0" style="stroke:var(--grid);stroke-width:0.8;fill:none"/>
+<text x="250.5" y="266.0" class="t t-s t-m" text-anchor="middle">2000</text>
+<path d="M397.0 20.0 L397.0 250.0" style="stroke:var(--grid);stroke-width:0.8;fill:none"/>
+<text x="397.0" y="266.0" class="t t-s t-m" text-anchor="middle">4000</text>
+<path d="M543.5 20.0 L543.5 250.0" style="stroke:var(--grid);stroke-width:0.8;fill:none"/>
+<text x="543.5" y="266.0" class="t t-s t-m" text-anchor="middle">6000</text>
+<path d="M690.0 20.0 L690.0 250.0" style="stroke:var(--grid);stroke-width:0.8;fill:none"/>
+<text x="690.0" y="266.0" class="t t-s t-m" text-anchor="middle">8000</text>
+<path d="M60.0 250.0 L690.0 250.0" style="stroke:var(--muted);stroke-width:1.2;fill:none"/>
+<path d="M60.0 20.0 L60.0 250.0" style="stroke:var(--muted);stroke-width:1.2;fill:none"/>
+<text x="375.0" y="282.0" class="t t-s t-m" text-anchor="middle">pérdida x (dólares)</text>
+<text x="60.0" y="12.0" class="t t-s t-m" text-anchor="start">P(X ≤ x)</text>
+<path d="M60.0 250.0 L104.0 250.0" style="stroke:var(--accent);stroke-width:3;fill:none"/>
+<path d="M104.0 250.0 L104.0 52.9" style="stroke:var(--warm);stroke-width:3;fill:none;stroke-dasharray:5 4"/>
+<path d="M104.0 52.9 L107.6 52.8 L111.3 52.7 L114.9 52.5 L118.6 52.2 L122.3 51.9 L125.9 51.5 L129.6 51.1 L133.3 50.7 L136.9 50.2 L140.6 49.7 L144.2 49.2 L147.9 48.7 L151.6 48.1 L155.2 47.6 L158.9 47.1 L162.6 46.5 L166.2 46.0 L169.9 45.5 L173.5 44.9 L177.2 44.4 L180.9 43.9 L184.5 43.4 L188.2 42.9 L191.9 42.5 L195.5 42.0 L199.2 41.5 L202.8 41.1 L206.5 40.7 L210.2 40.2 L213.8 39.8 L217.5 39.5 L221.2 39.1 L224.8 38.7 L228.5 38.4 L232.2 38.0 L235.8 37.7 L239.5 37.4 L243.1 37.1 L246.8 36.8 L250.5 36.5 L254.1 36.3 L257.8 36.0 L261.5 35.8 L265.1 35.5 L268.8 35.3 L272.4 35.1 L276.1 34.9 L279.8 34.7 L283.4 34.5 L287.1 34.3 L290.8 34.2 L294.4 34.0 L298.1 33.9 L301.7 33.7 L305.4 33.6 L309.1 33.4 L312.7 33.3 L316.4 33.2 L320.1 33.1 L323.7 33.0 L327.4 32.9 L331.0 32.8 L334.7 32.7 L338.4 32.6 L342.0 32.5 L345.7 32.4 L349.4 32.3 L353.0 32.3 L356.7 32.2 L360.3 32.1 L364.0 32.1 L367.7 32.0 L371.3 31.9 L375.0 31.9 L378.7 31.8 L382.3 31.8 L386.0 31.7 L389.7 31.7 L393.3 31.7 L397.0 31.6 L400.6 31.6 L404.3 31.6 L408.0 31.5 L411.6 31.5 L415.3 31.5 L419.0 31.4 L422.6 31.4 L426.3 31.4 L429.9 31.4 L433.6 31.3 L437.3 31.3 L440.9 31.3 L444.6 31.3 L448.3 31.3 L451.9 31.2 L455.6 31.2 L459.2 31.2 L462.9 31.2 L466.6 31.2 L470.2 31.2 L473.9 31.2 L477.6 31.1 L481.2 31.1 L484.9 31.1 L488.5 31.1 L492.2 31.1 L495.9 31.1 L499.5 31.1 L503.2 31.1 L506.9 31.1 L510.5 31.1 L514.2 31.1 L517.8 31.1 L521.5 31.0 L525.2 31.0 L528.8 31.0 L532.5 31.0 L536.2 31.0 L539.8 31.0 L543.5 31.0 L547.2 31.0 L550.8 31.0 L554.5 31.0 L558.1 31.0 L561.8 31.0 L565.5 31.0 L569.1 31.0 L572.8 31.0 L576.5 31.0 L580.1 31.0 L583.8 31.0 L587.4 31.0 L591.1 31.0 L594.8 31.0 L598.4 31.0 L602.1 31.0 L605.8 31.0 L609.4 31.0 L613.1 31.0 L616.7 31.0 L620.4 31.0 L624.1 31.0 L627.7 31.0 L631.4 31.0 L635.1 31.0 L638.7 31.0 L642.4 31.0 L646.0 31.0 L649.7 31.0 L653.4 31.0 L657.0 31.0 L660.7 31.0 L664.4 31.0 L668.0 31.0 L671.7 31.0 L675.3 31.0 L679.0 31.0 L682.7 31.0 L686.3 31.0 L690.0 31.0" style="stroke:var(--accent);stroke-width:3;fill:none"/>
+<circle cx="104.0" cy="52.9" r="5.5" style="fill:var(--accent);stroke:var(--card);stroke-width:1.5"/>
+<circle cx="104.0" cy="250.0" r="5" style="fill:var(--card);stroke:var(--accent);stroke-width:2"/>
+<text x="116.0" y="151.4" class="t t-s t-b" text-anchor="start" style="fill:var(--warm)">átomo en 0: salto de 0,9</text>
+<text x="116.0" y="167.4" class="t t-s t-m" text-anchor="start">(el año sin siniestro)</text>
+<text x="360.3" y="82.9" class="t t-s t-b" text-anchor="start" style="fill:var(--accent)">parte continua: 0,1 × gamma(2; 750)</text>
+</svg></div><figcaption><b>La distribución de una póliza de auto.</b> El salto de 0,9 en cero es el átomo: nueve de cada diez años no se paga nada. Arriba del salto, la función sube de forma continua: es la parte <span class="math">0{,}1\cdot F_B</span>.</figcaption></figure><figure class="fig fig-flujo" id="04-diagrama-2"><div class="lienzo"><svg viewBox="0 0 720 230" role="img" aria-label="Descomposición de la pérdida de una póliza: una moneda I con probabilidad q decide si hay siniestro; si lo hay, se sortea el monto B; la pérdida X es I por B.">
+<defs><marker id="tr04-2-m0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--muted)"/></marker></defs>
+<rect x="8.0" y="75.0" width="150.0" height="70.0" rx="8" style="fill:var(--accent-soft);stroke:var(--accent);stroke-width:1.3"/>
+<text x="83.0" y="106.0" class="t t-s t-b" text-anchor="middle">¿hay siniestro?</text>
+<text x="83.0" y="122.0" class="t t-s" text-anchor="middle">I ~ Bernoulli(q)</text>
+<path d="M158.0 95.0 L215.0 45.0" style="stroke:var(--muted);stroke-width:1.8;fill:none" marker-end="url(#tr04-2-m0)"/>
+<path d="M158.0 125.0 L215.0 185.0" style="stroke:var(--muted);stroke-width:1.8;fill:none" marker-end="url(#tr04-2-m0)"/>
+<text x="166.0" y="58.0" class="t t-s t-b" text-anchor="middle">I = 0</text>
+<text x="166.0" y="175.0" class="t t-s t-b" text-anchor="middle">I = 1</text>
+<text x="150.0" y="28.0" class="t t-s t-m" text-anchor="middle">prob. 1 − q</text>
+<text x="160.0" y="215.0" class="t t-s t-m" text-anchor="middle">prob. q</text>
+<rect x="220.0" y="20.0" width="190.0" height="60.0" rx="8" style="fill:var(--card);stroke:var(--line);stroke-width:1.3"/>
+<text x="315.0" y="46.0" class="t t-s t-b" text-anchor="middle">X = 0</text>
+<text x="315.0" y="62.0" class="t t-s" text-anchor="middle">no se paga nada</text>
+<rect x="220.0" y="155.0" width="190.0" height="60.0" rx="8" style="fill:var(--warm-soft);stroke:var(--warm);stroke-width:1.3"/>
+<text x="315.0" y="181.0" class="t t-s t-b" text-anchor="middle">Sortear el monto B</text>
+<text x="315.0" y="197.0" class="t t-s" text-anchor="middle">B con su distribución</text>
+<path d="M410.0 50.0 L470.0 95.0" style="stroke:var(--muted);stroke-width:1.8;fill:none" marker-end="url(#tr04-2-m0)"/>
+<path d="M410.0 185.0 L470.0 140.0" style="stroke:var(--muted);stroke-width:1.8;fill:none" marker-end="url(#tr04-2-m0)"/>
+<rect x="475.0" y="75.0" width="237.0" height="90.0" rx="8" style="fill:var(--good-soft);stroke:var(--good);stroke-width:1.3"/>
+<text x="593.5" y="100.0" class="t t-s t-b" text-anchor="middle">Pérdida de la póliza</text>
+<text x="593.5" y="116.0" class="t t-s" text-anchor="middle">X = I · B</text>
+<text x="593.5" y="132.0" class="t t-s" text-anchor="middle">mezcla de átomo en 0</text>
+<text x="593.5" y="148.0" class="t t-s" text-anchor="middle">y la ley de B</text>
+</svg></div><figcaption><b>Cómo se genera la pérdida.</b> Primero una moneda cargada decide si hay siniestro; solo si lo hay se sortea el monto. El producto <span class="math">I\cdot B</span> resume los dos pasos.</figcaption></figure></section>
+<section><h2>Media, varianza, sesgo, generatriz de momentos y de probabilidades</h2><div class="enunciado enunciado-teorema" id="tr04-momentos"><p class="enunciado-t"><b>Teorema 4.5</b> <span class="nombre">(momentos de la mezcla)</span></p><p>Con <span class="math">X=IB</span> como arriba y <span class="math">E[B^3]&lt;\infty</span>:</p><ol class="steps"><li><span><span class="math">E[X^k]=q\,E[B^k]</span> para <span class="math">k=1,2,3</span>.</span></li><li><span><span class="math">E[X]=q\,E[B]</span>.</span></li><li><span><span class="math">\operatorname{Var}X=q\operatorname{Var}B+q(1-q)\,E[B]^2</span>.</span></li><li><span><span class="math">\mu_3(X)=qE[B^3]-3q^2E[B]E[B^2]+2q^3E[B]^3</span>, y el <b>coeficiente de sesgo</b> (<i>skewness</i>) es <span class="math">\gamma=\mu_3/(\operatorname{Var}X)^{3/2}</span>.</span></li></ol></div><details class="demostracion"><summary>Demostración · <a class="ref" href="#tr04-momentos">Teorema 4.5</a></summary><p>(1) <span class="math">X^k=I^kB^k=IB^k</span> porque <span class="math">I</span> vale 0 o 1; por independencia <span class="math">E[IB^k]=qE[B^k]</span>. (2) es (1) con <span class="math">k=1</span>. (3) <span class="math">\operatorname{Var}X=qE[B^2]-q^2E[B]^2=q\bigl(E[B^2]-E[B]^2\bigr)+(q-q^2)E[B]^2</span>. (4) <span class="math">\mu_3=E[X^3]-3E[X]E[X^2]+2E[X]^3</span>; se reemplazan los momentos de (1). <span class="math">\blacksquare</span></p><p class="qed" aria-hidden="true">∎</p></details><div class="prose"><p>La fórmula (3) separa dos fuentes de incertidumbre: cuánto varía el monto <b>si</b> ocurre (<span class="math">q\operatorname{Var}B</span>) y el no saber <b>si</b> va a ocurrir (<span class="math">q(1-q)E[B]^2</span>). Para la póliza de auto, <span class="math">E[X]=150</span>, <span class="math">\operatorname{Var}X=315\,000</span> y la desviación es <span class="math">561{,}25</span>: casi cuatro veces la media. El sesgo es <span class="math">4{,}91</span>, una cola muy larga a la derecha.</p></div><div class="lab" id="04-lab-1"><div class="lab-title"><span class="tag">Laboratorio</span><h3>El átomo en cero: mueve la probabilidad de siniestro y la severidad y mira la media y la varianza de la pérdida de una póliza</h3></div><p class="hint">Con los deslizadores de q, del monto medio y de la forma de la gamma, el laboratorio dibuja la función de distribución (con el salto en cero y una simulación de 10 000 pólizas) y separa la varianza en sus dos partes. ¿Para qué q la varianza que viene de no saber si habrá siniestro es máxima? ¿Cuándo domina la del monto? ¿Qué pasa con el sesgo al bajar q?</p><style>
+[id="04-lab-1"] canvas{display:block;width:100%;max-width:760px;margin:0 auto}[id="04-lab-1"] .tr4g{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:8px}
+</style>
+<div class="ctls">
+  <label class="ctl">probabilidad de siniestro q<output id="tr4a-q-o"></output><input id="tr4a-q" type="range" min="0" max="1" step="0.01" value="0.1"></label>
+  <label class="ctl">monto medio E[B]<output id="tr4a-m-o"></output><input id="tr4a-m" type="range" min="500" max="5000" step="100" value="1500"></label>
+  <label class="ctl">forma de la gamma de B (1 = exponencial)<output id="tr4a-k-o"></output><input id="tr4a-k" type="range" min="1" max="8" step="1" value="2"></label>
+</div>
+<div class="btns"><button type="button" class="primary" id="tr4a-sem">Otra semilla</button></div>
+<div class="tr4g"><canvas id="tr4a-c1" role="img" aria-label="Función de distribución de la pérdida de una póliza: salto en cero y curva continua."></canvas><canvas id="tr4a-c2" role="img" aria-label="Varianza de la pérdida separada en la parte que viene del monto y la que viene de no saber si habrá siniestro, según q."></canvas></div>
+<div class="legend"><span><i style="background:var(--accent)"></i>exacta</span><span><i style="background:var(--c-tra)"></i>10 000 pólizas simuladas</span><span><i style="background:var(--good)"></i>q·Var B</span><span><i style="background:var(--warm)"></i>q(1−q)·E[B]²</span></div>
+<div class="readout texto" id="tr4a-out" aria-live="polite"></div></div><div class="prose"><h3>Generatrices</h3></div><div class="enunciado enunciado-definicion" id="tr04-gen"><p class="enunciado-t"><b>Definición 4.6</b> <span class="nombre">(generatrices)</span></p><p>La <b>generatriz de momentos</b> (<i>moment generating function</i>) de <span class="math">X</span> es <span class="math">M_X(r)=E[e^{rX}]</span>, donde exista. Si <span class="math">X</span> toma valores enteros no negativos, su <b>generatriz de probabilidades</b> (<i>probability generating function</i>) es <span class="math">P_X(z)=E[z^X]=\sum_kp_kz^k</span>.</p></div><div class="enunciado enunciado-proposicion" id="tr04-genx"><p class="enunciado-t"><b>Proposición 4.7</b> <span class="nombre">(generatrices de la mezcla y de la suma)</span></p><p>(a) <span class="math">M_X(r)=1-q+qM_B(r)</span> y, si <span class="math">B</span> es entera, <span class="math">P_X(z)=1-q+qP_B(z)</span>. (b) Si <span class="math">X</span> e <span class="math">Y</span> son independientes, <span class="math">M_{X+Y}=M_XM_Y</span> y <span class="math">P_{X+Y}=P_XP_Y</span>.</p></div><details class="demostracion"><summary>Demostración · <a class="ref" href="#tr04-genx">Proposición 4.7</a></summary><p>(a) Condicionando en <span class="math">I</span>: <span class="math">E[e^{rIB}]=(1-q)e^0+qE[e^{rB}]</span>; con <span class="math">z^X</span>, igual. (b) <span class="math">E[e^{r(X+Y)}]=E[e^{rX}e^{rY}]=E[e^{rX}]E[e^{rY}]</span> por independencia; con <span class="math">z^{X+Y}</span>, igual. <span class="math">\blacksquare</span></p><p class="qed" aria-hidden="true">∎</p></details><div class="prose"><p>El <b>logaritmo</b> de <span class="math">M_X</span>, la <b>generatriz de cumulantes</b> (<i>cumulant generating function</i>), convierte productos en sumas: sus tres primeras derivadas en 0 son la media, la varianza y el tercer momento central. Por eso <b>la media, la varianza y el tercer momento central de una suma de independientes son las sumas</b>:</p><div class="math-display" id="eq:tr04-aditivos">\begin{gathered}E[S]=\sum_iq_iE[B_i],\\ \operatorname{Var}S=\sum_i\operatorname{Var}X_i,\qquad\mu_3(S)=\sum_i\mu_3(X_i).\end{gathered}\tag{4.4}</div><p>En el grupo de 30 conductores, por cada asegurado de una clase (15 de 10 000 con <span class="math">q=0{,}02</span>, 10 de 20 000 con <span class="math">q=0{,}03</span> y 5 de 40 000 con <span class="math">q=0{,}05</span>):</p><div class="tbl"><table><thead><tr><th>Suma</th><th><span class="math">E[X]</span></th><th><span class="math">\operatorname{Var}X</span></th><th><span class="math">\mu_3(X)</span></th></tr></thead><tbody><tr><td>10 000</td><td>200</td><td><span class="math">1{,}96\cdot10^6</span></td><td><span class="math">1{,}88\cdot10^{10}</span></td></tr><tr><td>20 000</td><td>600</td><td><span class="math">11{,}64\cdot10^6</span></td><td><span class="math">2{,}19\cdot10^{11}</span></td></tr><tr><td>40 000</td><td>2 000</td><td><span class="math">76\cdot10^6</span></td><td><span class="math">2{,}74\cdot10^{12}</span></td></tr></tbody></table></div><p>De ahí <span class="math">E[S]=19\,000</span>, <span class="math">\operatorname{Var}S=525{,}8\cdot10^6</span>, desviación <span class="math">22\,930{,}33</span> y sesgo <span class="math">1{,}34</span>. Los 5 conductores de 40 000 son el 17 % del grupo y ponen el 72 % de la varianza: la cola la deciden unas pocas pólizas grandes.</p></div><figure class="fig fig-esquema" id="04-diagrama-3"><div class="lienzo"><svg viewBox="0 0 720 330" role="img" aria-label="Las generatrices de probabilidades de dos pólizas se multiplican: 0,98 más 0,02 z por 0,97 más 0,03 z al cuadrado da un polinomio cuyos coeficientes son las probabilidades de cada total, en unidades de 10 000.">
+<rect x="20.0" y="20.0" width="200.0" height="62.0" rx="8" style="fill:var(--accent-soft);stroke:var(--accent);stroke-width:1.3"/>
+<text x="120.0" y="47.0" class="t t-s t-b" text-anchor="middle">Póliza A</text>
+<text x="120.0" y="63.0" class="t t-s" text-anchor="middle">0,98 + 0,02 z</text>
+<text x="245.0" y="57.0" class="t t-b" text-anchor="middle">×</text>
+<rect x="270.0" y="20.0" width="200.0" height="62.0" rx="8" style="fill:var(--warm-soft);stroke:var(--warm);stroke-width:1.3"/>
+<text x="370.0" y="47.0" class="t t-s t-b" text-anchor="middle">Póliza B</text>
+<text x="370.0" y="63.0" class="t t-s" text-anchor="middle">0,97 + 0,03 z²</text>
+<text x="495.0" y="57.0" class="t t-b" text-anchor="middle">=</text>
+<rect x="520.0" y="20.0" width="180.0" height="62.0" rx="8" style="fill:var(--good-soft);stroke:var(--good);stroke-width:1.3"/>
+<text x="610.0" y="47.0" class="t t-s t-b" text-anchor="middle">Suma A + B</text>
+<text x="610.0" y="63.0" class="t t-s" text-anchor="middle">polinomio grado 3</text>
+<text x="30.0" y="133.0" class="t t-s t-b" text-anchor="start">z⁰: total 0</text>
+<text x="290.0" y="133.0" class="t t-s" text-anchor="middle">0,98 × 0,97</text>
+<rect x="380.0" y="115.0" width="322.2" height="26.0" rx="4" style="fill:var(--good-soft);stroke:var(--good);stroke-width:1.2"/>
+<text x="388.0" y="133.0" class="t t-s t-b" text-anchor="start">0,9506</text>
+<text x="30.0" y="173.0" class="t t-s t-b" text-anchor="start">z¹: total 10 000</text>
+<text x="290.0" y="173.0" class="t t-s" text-anchor="middle">0,02 × 0,97</text>
+<rect x="380.0" y="155.0" width="8.5" height="26.0" rx="4" style="fill:var(--good-soft);stroke:var(--good);stroke-width:1.2"/>
+<text x="396.5" y="173.0" class="t t-s t-b" text-anchor="start">0,0194</text>
+<text x="30.0" y="213.0" class="t t-s t-b" text-anchor="start">z²: total 20 000</text>
+<text x="290.0" y="213.0" class="t t-s" text-anchor="middle">0,98 × 0,03</text>
+<rect x="380.0" y="195.0" width="11.9" height="26.0" rx="4" style="fill:var(--good-soft);stroke:var(--good);stroke-width:1.2"/>
+<text x="399.9" y="213.0" class="t t-s t-b" text-anchor="start">0,0294</text>
+<text x="30.0" y="253.0" class="t t-s t-b" text-anchor="start">z³: total 30 000</text>
+<text x="290.0" y="253.0" class="t t-s" text-anchor="middle">0,02 × 0,03</text>
+<rect x="380.0" y="235.0" width="2.2" height="26.0" rx="4" style="fill:var(--good-soft);stroke:var(--good);stroke-width:1.2"/>
+<text x="390.2" y="253.0" class="t t-s t-b" text-anchor="start">0,0006</text>
+<text x="360.0" y="300.0" class="t t-s t-m" text-anchor="middle">cada coeficiente es P(total = esa potencia × 10 000); la suma de los cuatro es 1</text>
+</svg></div><figcaption><b>Multiplicar generatrices.</b> Con dos pólizas, <span class="math">(0{,}98+0{,}02z)(0{,}97+0{,}03z^2)</span>, en unidades de 10 000. Cada coeficiente del producto es la probabilidad de un total: la multiplicación de polinomios hace las combinaciones por nosotros.</figcaption></figure></section>
+<section><h2>Suma de variables discretas, continuas y mixtas: convoluciones</h2><div class="prose"><p>Las generatrices dicen <i>qué</i> es la suma; la <b>convolución</b> (<i>convolution</i>) dice cómo calcular sus probabilidades.</p></div><div class="enunciado enunciado-proposicion" id="tr04-conv"><p class="enunciado-t"><b>Proposición 4.8</b> <span class="nombre">(convolución)</span></p><p>Si <span class="math">X</span> e <span class="math">Y</span> son independientes, la distribución de <span class="math">S=X+Y</span> es la <b>convolución</b> <span class="math">F_X*F_Y</span>:</p><div class="math-display" id="eq:tr04-conv">F_S(s)=\int F_X(s-y)\,dF_Y(y).\tag{4.5}</div><p>Para discretas en los enteros, <span class="math">p_S(s)=\sum_yp_X(s-y)\,p_Y(y)</span>; para densidades, <span class="math">f_S(s)=\int f_X(s-y)\,f_Y(y)\,dy</span>.</p></div><details class="demostracion"><summary>Demostración · <a class="ref" href="#tr04-conv">Proposición 4.8</a></summary><p>Condicionando en <span class="math">Y=y</span>, por independencia <span class="math">P(X+y\le s\mid Y=y)=F_X(s-y)</span>; integrando contra la distribución de <span class="math">Y</span> sale <a class="ref" href="#eq:tr04-conv">(4.5)</a>. El caso discreto es la misma cuenta con sumas, y el continuo, derivando. <span class="math">\blacksquare</span></p><p class="qed" aria-hidden="true">∎</p></details><figure class="fig fig-esquema" id="04-diagrama-4"><div class="lienzo"><svg viewBox="0 0 720 320" role="img" aria-label="Convolución como tabla: las filas son los montos de la póliza A y las columnas los de la póliza B; cada celda suma los dos montos y multiplica las probabilidades; se suman las celdas con el mismo total, que caen en diagonales.">
+<text x="225.0" y="40.0" class="t t-s t-b" text-anchor="middle">B = 0</text>
+<text x="225.0" y="56.0" class="t t-s t-m" text-anchor="middle">prob. 0,6</text>
+<text x="335.0" y="40.0" class="t t-s t-b" text-anchor="middle">B = 1</text>
+<text x="335.0" y="56.0" class="t t-s t-m" text-anchor="middle">prob. 0,3</text>
+<text x="445.0" y="40.0" class="t t-s t-b" text-anchor="middle">B = 2</text>
+<text x="445.0" y="56.0" class="t t-s t-m" text-anchor="middle">prob. 0,1</text>
+<text x="110.0" y="98.0" class="t t-s t-b" text-anchor="middle">A = 0</text>
+<text x="110.0" y="114.0" class="t t-s t-m" text-anchor="middle">prob. 0,7</text>
+<rect x="175.0" y="70.0" width="100.0" height="52.0" rx="6" style="fill:var(--good-soft);stroke:var(--line);stroke-width:1.2"/>
+<text x="225.0" y="92.0" class="t t-s t-b" text-anchor="middle">total 0</text>
+<text x="225.0" y="110.0" class="t t-s" text-anchor="middle">0,42</text>
+<rect x="285.0" y="70.0" width="100.0" height="52.0" rx="6" style="fill:var(--accent-soft);stroke:var(--line);stroke-width:1.2"/>
+<text x="335.0" y="92.0" class="t t-s t-b" text-anchor="middle">total 1</text>
+<text x="335.0" y="110.0" class="t t-s" text-anchor="middle">0,21</text>
+<rect x="395.0" y="70.0" width="100.0" height="52.0" rx="6" style="fill:var(--warm-soft);stroke:var(--line);stroke-width:1.2"/>
+<text x="445.0" y="92.0" class="t t-s t-b" text-anchor="middle">total 2</text>
+<text x="445.0" y="110.0" class="t t-s" text-anchor="middle">0,07</text>
+<text x="110.0" y="158.0" class="t t-s t-b" text-anchor="middle">A = 1</text>
+<text x="110.0" y="174.0" class="t t-s t-m" text-anchor="middle">prob. 0,2</text>
+<rect x="175.0" y="130.0" width="100.0" height="52.0" rx="6" style="fill:var(--accent-soft);stroke:var(--line);stroke-width:1.2"/>
+<text x="225.0" y="152.0" class="t t-s t-b" text-anchor="middle">total 1</text>
+<text x="225.0" y="170.0" class="t t-s" text-anchor="middle">0,12</text>
+<rect x="285.0" y="130.0" width="100.0" height="52.0" rx="6" style="fill:var(--warm-soft);stroke:var(--line);stroke-width:1.2"/>
+<text x="335.0" y="152.0" class="t t-s t-b" text-anchor="middle">total 2</text>
+<text x="335.0" y="170.0" class="t t-s" text-anchor="middle">0,06</text>
+<rect x="395.0" y="130.0" width="100.0" height="52.0" rx="6" style="fill:var(--c-tra-s);stroke:var(--line);stroke-width:1.2"/>
+<text x="445.0" y="152.0" class="t t-s t-b" text-anchor="middle">total 3</text>
+<text x="445.0" y="170.0" class="t t-s" text-anchor="middle">0,02</text>
+<text x="110.0" y="218.0" class="t t-s t-b" text-anchor="middle">A = 2</text>
+<text x="110.0" y="234.0" class="t t-s t-m" text-anchor="middle">prob. 0,1</text>
+<rect x="175.0" y="190.0" width="100.0" height="52.0" rx="6" style="fill:var(--warm-soft);stroke:var(--line);stroke-width:1.2"/>
+<text x="225.0" y="212.0" class="t t-s t-b" text-anchor="middle">total 2</text>
+<text x="225.0" y="230.0" class="t t-s" text-anchor="middle">0,06</text>
+<rect x="285.0" y="190.0" width="100.0" height="52.0" rx="6" style="fill:var(--c-tra-s);stroke:var(--line);stroke-width:1.2"/>
+<text x="335.0" y="212.0" class="t t-s t-b" text-anchor="middle">total 3</text>
+<text x="335.0" y="230.0" class="t t-s" text-anchor="middle">0,03</text>
+<rect x="395.0" y="190.0" width="100.0" height="52.0" rx="6" style="fill:var(--c-apl-s);stroke:var(--line);stroke-width:1.2"/>
+<text x="445.0" y="212.0" class="t t-s t-b" text-anchor="middle">total 4</text>
+<text x="445.0" y="230.0" class="t t-s" text-anchor="middle">0,01</text>
+<text x="360.0" y="272.0" class="t t-s t-m" text-anchor="middle">se suman las celdas del mismo color (mismo total):</text>
+<rect x="115.0" y="282.0" width="90.0" height="30.0" rx="6" style="fill:var(--good-soft);stroke:var(--line);stroke-width:1.2"/>
+<text x="160.0" y="301.0" class="t t-s t-b" text-anchor="middle">P(0) = 0,42</text>
+<rect x="215.0" y="282.0" width="90.0" height="30.0" rx="6" style="fill:var(--accent-soft);stroke:var(--line);stroke-width:1.2"/>
+<text x="260.0" y="301.0" class="t t-s t-b" text-anchor="middle">P(1) = 0,33</text>
+<rect x="315.0" y="282.0" width="90.0" height="30.0" rx="6" style="fill:var(--warm-soft);stroke:var(--line);stroke-width:1.2"/>
+<text x="360.0" y="301.0" class="t t-s t-b" text-anchor="middle">P(2) = 0,19</text>
+<rect x="415.0" y="282.0" width="90.0" height="30.0" rx="6" style="fill:var(--c-tra-s);stroke:var(--line);stroke-width:1.2"/>
+<text x="460.0" y="301.0" class="t t-s t-b" text-anchor="middle">P(3) = 0,05</text>
+<rect x="515.0" y="282.0" width="90.0" height="30.0" rx="6" style="fill:var(--c-apl-s);stroke:var(--line);stroke-width:1.2"/>
+<text x="560.0" y="301.0" class="t t-s t-b" text-anchor="middle">P(4) = 0,01</text>
+</svg></div><figcaption><b>La convolución como tabla de sumas.</b> Cada celda combina un valor de <span class="math">A</span> con uno de <span class="math">B</span>: el total se suma y las probabilidades se multiplican. Las celdas con el mismo total caen en diagonales y sus probabilidades se suman.</figcaption></figure><div class="prose"><p>En las variables <b>mixtas</b> hay que llevar el átomo y la parte continua juntos. Para dos pólizas de auto:</p></div><div class="enunciado enunciado-ejemplo" id="tr04-dos-autos"><p class="enunciado-t"><b>Ejemplo 4.9</b> <span class="nombre">(dos pólizas de auto)</span></p><p>Con <span class="math">p=0{,}9</span> de no tener siniestro y <span class="math">q=0{,}1</span>, la suma tiene tres casos: ningún siniestro, uno o dos. Entonces</p><div class="math-display" id="eq:tr04-dos">F_S(x)=0{,}81+0{,}18\,F_1(x)+0{,}01\,F_2(x),\tag{4.6}</div><p>donde <span class="math">F_1</span> es la gamma(2; 750) y <span class="math">F_2=F_1*F_1</span> es la gamma de forma 4 y escala 750 (la suma de gammas de igual escala suma las formas). En <span class="math">x=0</span>, <span class="math">0{,}81</span>; en <span class="math">x=1\,500</span>, <span class="math">0{,}9183</span>; en <span class="math">x=3\,000</span>, <span class="math">0{,}9792</span>.</p></div><div class="prose"><p>En general, con <span class="math">n</span> pólizas iguales, <span class="math">F_S=\sum_k\binom nkq^k(1-q)^{n-k}F_B^{*k}</span>: se mezcla según cuántas tienen siniestro. Con pólizas distintas se convoluciona una por una, y el costo crece con el número de valores posibles.</p></div><div class="lab" id="04-lab-2"><div class="lab-title"><span class="tag">Laboratorio</span><h3>Convoluciona paso a paso las pérdidas de diez pólizas y mira la distribución agregada tomar forma</h3></div><p class="hint">Con «Añadir la póliza siguiente» entra una póliza cada vez: a la izquierda sus dos barras, a la derecha el total, con la distribución anterior en tono suave. El deslizador multiplica las probabilidades q. Antes de añadir la primera de 40 000, apuesta dónde aparecerá la masa nueva. ¿Cuánto vale P(S = 0) con las diez? ¿Por qué E[S] es la suma de las q·b aunque la forma cambie?</p><style>
+[id="04-lab-2"] canvas{display:block;width:100%;max-width:760px;margin:0 auto}[id="04-lab-2"] .tr4g{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:8px}
+</style>
+<div class="ctls"><label class="ctl">multiplica las probabilidades q por<output id="tr4b-f-o"></output><input id="tr4b-f" type="range" min="1" max="10" step="1" value="1"></label></div>
+<div class="btns"><button type="button" class="primary" id="tr4b-mas">Añadir la póliza siguiente</button><button type="button" id="tr4b-todas">Añadir las diez</button><button type="button" id="tr4b-ini">Reiniciar</button></div>
+<div class="tr4g"><canvas id="tr4b-c1" role="img" aria-label="Las dos barras de la póliza que se va a convolucionar."></canvas><canvas id="tr4b-c2" role="img" aria-label="Distribución del total acumulado de las pólizas ya sumadas, con la distribución anterior en tono suave."></canvas></div>
+<div class="readout texto" id="tr4b-out" aria-live="polite"></div></div></section>
+<section><h2>La distribución del monto agregado del modelo individual</h2><div class="prose"><p>Aplicando la convolución <span class="math">n</span> veces, o multiplicando las <span class="math">n</span> generatrices, sale la distribución de <span class="math">S</span>:</p><div class="math-display" id="eq:tr04-prod">P_S(z)=\prod_{i=1}^n\bigl(1-q_i+q_i\,z^{b_i}\bigr),\tag{4.7}</div><p>donde <span class="math">b_i</span> es la suma asegurada en unidades de un <b>monto base</b> (aquí 10 000). Expandido el producto, el coeficiente de <span class="math">z^s</span> es <span class="math">P(S=s\cdot10\,000)</span>. En el grupo hay 30 factores y, en principio, <span class="math">2^{30}\approx10^9</span> combinaciones de quién muere; pero solo importa el total, que toma a lo más 56 valores (<span class="math">0,\dots,550\,000</span>), y por eso se calcula en un instante.</p></div><figure class="fig fig-flujo" id="04-diagrama-5"><div class="lienzo"><svg viewBox="0 0 720 260" role="img" aria-label="Diagrama de flujo del cálculo exacto: empezar con la distribución concentrada en 0, convolucionar una póliza por vez mientras queden pólizas, y al final leer las probabilidades, cuantiles y la prima.">
+<defs><marker id="tr04-5-m0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--muted)"/></marker></defs>
+<rect x="10.0" y="100.0" width="150.0" height="66.0" rx="8" style="fill:var(--accent-soft);stroke:var(--accent);stroke-width:1.3"/>
+<text x="85.0" y="121.0" class="t t-s t-b" text-anchor="middle">Empezar</text>
+<text x="85.0" y="137.0" class="t t-s" text-anchor="middle">g = [1]</text>
+<text x="85.0" y="153.0" class="t t-s" text-anchor="middle">(S = 0 seguro)</text>
+<path d="M160.0 133.0 L196.0 133.0" style="stroke:var(--muted);stroke-width:1.8;fill:none" marker-end="url(#tr04-5-m0)"/>
+<path d="M285 78 L370 133 L285 188 L200 133 Z" style="stroke:var(--warm);stroke-width:1.4;fill:var(--warm-soft)"/>
+<text x="285.0" y="129.0" class="t t-s t-b" text-anchor="middle">¿quedan</text>
+<text x="285.0" y="145.0" class="t t-s t-b" text-anchor="middle">pólizas?</text>
+<path d="M370.0 133.0 L420.0 133.0" style="stroke:var(--muted);stroke-width:1.8;fill:none" marker-end="url(#tr04-5-m0)"/>
+<text x="392.0" y="123.0" class="t t-s t-b" text-anchor="middle">sí</text>
+<rect x="424.0" y="100.0" width="150.0" height="66.0" rx="8" style="fill:var(--good-soft);stroke:var(--good);stroke-width:1.3"/>
+<text x="499.0" y="121.0" class="t t-s t-b" text-anchor="middle">Convolucionar</text>
+<text x="499.0" y="137.0" class="t t-s" text-anchor="middle">g ← g ∗ póliza</text>
+<text x="499.0" y="153.0" class="t t-s" text-anchor="middle">(un paso)</text>
+<path d="M499 100 L499 40 L285 40 L285 78" style="stroke:var(--muted);stroke-width:1.8;fill:none" marker-end="url(#tr04-5-m0)"/>
+<path d="M285.0 188.0 L285.0 220.0" style="stroke:var(--muted);stroke-width:1.8;fill:none" marker-end="url(#tr04-5-m0)"/>
+<text x="302.0" y="204.0" class="t t-s t-b" text-anchor="middle">no</text>
+<rect x="170.0" y="222.0" width="230.0" height="34.0" rx="8" style="fill:var(--card);stroke:var(--line);stroke-width:1.3"/>
+<text x="285.0" y="243.0" class="t t-s t-b" text-anchor="middle">g: distribución de S</text>
+<path d="M400.0 239.0 L455.0 239.0" style="stroke:var(--muted);stroke-width:1.8;fill:none" marker-end="url(#tr04-5-m0)"/>
+<rect x="460.0" y="215.0" width="250.0" height="42.0" rx="8" style="fill:var(--warm-soft);stroke:var(--warm);stroke-width:1.3"/>
+<text x="585.0" y="240.0" class="t t-s t-b" text-anchor="middle">cuantiles, prima y recargo</text>
+</svg></div><figcaption><b>El cálculo exacto.</b> Se empieza con la masa concentrada en cero y se convoluciona una póliza por paso. El costo es del orden de <span class="math">n</span> veces el número de valores del total: aquí, <span class="math">30\times56</span>.</figcaption></figure><div class="prose"><p>El resultado para el grupo:</p><div class="tbl"><table><thead><tr><th>Total</th><th>0</th><th>10 000</th><th>20 000</th><th>40 000</th><th>90 000</th></tr></thead><tbody><tr><td>Probabilidad</td><td>0,4214</td><td>0,1290</td><td>0,1488</td><td>0,1348</td><td>0,0052</td></tr></tbody></table></div><p>No pasa nada el 42,1 % de los años. El total más probable después de cero es 20 000 (una muerte de 20 000 o dos de 10 000), y 40 000 pesa más que 30 000 porque una sola póliza de 40 000 lo produce.</p></div><figure class="fig fig-grafica" id="04-diagrama-6"><div class="lienzo"><svg viewBox="0 0 720 420" role="img" aria-label="Distribución del total pagado por el grupo de seguro de vida al agregar pólizas: con 1 póliza hay dos barras, con 10 una distribución muy sesgada, con 20 más repartida y con las 30 todavía sesgada a la derecha.">
+<path d="M55.0 170.0 L345.0 170.0" style="stroke:var(--grid);stroke-width:0.8;fill:none"/>
+<text x="49.0" y="174.0" class="t t-s t-m" text-anchor="end">0,00</text>
+<path d="M55.0 100.0 L345.0 100.0" style="stroke:var(--grid);stroke-width:0.8;fill:none"/>
+<text x="49.0" y="104.0" class="t t-s t-m" text-anchor="end">0,50</text>
+<path d="M55.0 30.0 L345.0 30.0" style="stroke:var(--grid);stroke-width:0.8;fill:none"/>
+<text x="49.0" y="34.0" class="t t-s t-m" text-anchor="end">1,00</text>
+<path d="M68.2 30.0 L68.2 170.0" style="stroke:var(--grid);stroke-width:0.8;fill:none"/>
+<text x="68.2" y="186.0" class="t t-s t-m" text-anchor="middle">0</text>
+<path d="M156.1 30.0 L156.1 170.0" style="stroke:var(--grid);stroke-width:0.8;fill:none"/>
+<text x="156.1" y="186.0" class="t t-s t-m" text-anchor="middle">40 mil</text>
+<path d="M243.9 30.0 L243.9 170.0" style="stroke:var(--grid);stroke-width:0.8;fill:none"/>
+<text x="243.9" y="186.0" class="t t-s t-m" text-anchor="middle">80 mil</text>
+<path d="M331.8 30.0 L331.8 170.0" style="stroke:var(--grid);stroke-width:0.8;fill:none"/>
+<text x="331.8" y="186.0" class="t t-s t-m" text-anchor="middle">120 mil</text>
+<path d="M55.0 170.0 L345.0 170.0" style="stroke:var(--muted);stroke-width:1.2;fill:none"/>
+<path d="M55.0 30.0 L55.0 170.0" style="stroke:var(--muted);stroke-width:1.2;fill:none"/>
+<rect x="61.2" y="32.8" width="14.0" height="137.2" rx="1" style="fill:var(--accent);stroke:none;stroke-width:0"/>
+<rect x="83.2" y="167.2" width="14.0" height="2.8" rx="1" style="fill:var(--accent);stroke:none;stroke-width:0"/>
+<text x="200.0" y="20.0" class="t t-s t-b" text-anchor="middle">1 póliza</text>
+<path d="M415.0 170.0 L705.0 170.0" style="stroke:var(--grid);stroke-width:0.8;fill:none"/>
+<text x="409.0" y="174.0" class="t t-s t-m" text-anchor="end">0,00</text>
+<path d="M415.0 100.0 L705.0 100.0" style="stroke:var(--grid);stroke-width:0.8;fill:none"/>
+<text x="409.0" y="104.0" class="t t-s t-m" text-anchor="end">0,42</text>
+<path d="M415.0 30.0 L705.0 30.0" style="stroke:var(--grid);stroke-width:0.8;fill:none"/>
+<text x="409.0" y="34.0" class="t t-s t-m" text-anchor="end">0,85</text>
+<path d="M428.2 30.0 L428.2 170.0" style="stroke:var(--grid);stroke-width:0.8;fill:none"/>
+<text x="428.2" y="186.0" class="t t-s t-m" text-anchor="middle">0</text>
+<path d="M516.1 30.0 L516.1 170.0" style="stroke:var(--grid);stroke-width:0.8;fill:none"/>
+<text x="516.1" y="186.0" class="t t-s t-m" text-anchor="middle">40 mil</text>
+<path d="M603.9 30.0 L603.9 170.0" style="stroke:var(--grid);stroke-width:0.8;fill:none"/>
+<text x="603.9" y="186.0" class="t t-s t-m" text-anchor="middle">80 mil</text>
+<path d="M691.8 30.0 L691.8 170.0" style="stroke:var(--grid);stroke-width:0.8;fill:none"/>
+<text x="691.8" y="186.0" class="t t-s t-m" text-anchor="middle">120 mil</text>
+<path d="M415.0 170.0 L705.0 170.0" style="stroke:var(--muted);stroke-width:1.2;fill:none"/>
+<path d="M415.0 30.0 L415.0 170.0" style="stroke:var(--muted);stroke-width:1.2;fill:none"/>
+<rect x="421.2" y="35.4" width="14.0" height="134.6" rx="1" style="fill:var(--accent);stroke:none;stroke-width:0"/>
+<rect x="443.2" y="142.5" width="14.0" height="27.5" rx="1" style="fill:var(--accent);stroke:none;stroke-width:0"/>
+<rect x="465.1" y="167.5" width="14.0" height="2.5" rx="1" style="fill:var(--accent);stroke:none;stroke-width:0"/>
+<rect x="487.1" y="169.9" width="14.0" height="0.1" rx="1" style="fill:var(--accent);stroke:none;stroke-width:0"/>
+<rect x="509.1" y="170.0" width="14.0" height="0.0" rx="1" style="fill:var(--accent);stroke:none;stroke-width:0"/>
+<rect x="531.0" y="170.0" width="14.0" height="0.0" rx="1" style="fill:var(--accent);stroke:none;stroke-width:0"/>
+<rect x="553.0" y="170.0" width="14.0" height="0.0" rx="1" style="fill:var(--accent);stroke:none;stroke-width:0"/>
+<rect x="575.0" y="170.0" width="14.0" height="0.0" rx="1" style="fill:var(--accent);stroke:none;stroke-width:0"/>
+<rect x="596.9" y="170.0" width="14.0" height="0.0" rx="1" style="fill:var(--accent);stroke:none;stroke-width:0"/>
+<rect x="618.9" y="170.0" width="14.0" height="0.0" rx="1" style="fill:var(--accent);stroke:none;stroke-width:0"/>
+<rect x="640.9" y="170.0" width="14.0" height="0.0" rx="1" style="fill:var(--accent);stroke:none;stroke-width:0"/>
+<text x="560.0" y="20.0" class="t t-s t-b" text-anchor="middle">10 pólizas</text>
+<path d="M55.0 365.0 L345.0 365.0" style="stroke:var(--grid);stroke-width:0.8;fill:none"/>
+<text x="49.0" y="369.0" class="t t-s t-m" text-anchor="end">0,00</text>
+<path d="M55.0 295.0 L345.0 295.0" style="stroke:var(--grid);stroke-width:0.8;fill:none"/>
+<text x="49.0" y="299.0" class="t t-s t-m" text-anchor="end">0,33</text>
+<path d="M55.0 225.0 L345.0 225.0" style="stroke:var(--grid);stroke-width:0.8;fill:none"/>
+<text x="49.0" y="229.0" class="t t-s t-m" text-anchor="end">0,65</text>
+<path d="M68.2 225.0 L68.2 365.0" style="stroke:var(--grid);stroke-width:0.8;fill:none"/>
+<text x="68.2" y="381.0" class="t t-s t-m" text-anchor="middle">0</text>
+<path d="M156.1 225.0 L156.1 365.0" style="stroke:var(--grid);stroke-width:0.8;fill:none"/>
+<text x="156.1" y="381.0" class="t t-s t-m" text-anchor="middle">40 mil</text>
+<path d="M243.9 225.0 L243.9 365.0" style="stroke:var(--grid);stroke-width:0.8;fill:none"/>
+<text x="243.9" y="381.0" class="t t-s t-m" text-anchor="middle">80 mil</text>
+<path d="M331.8 225.0 L331.8 365.0" style="stroke:var(--grid);stroke-width:0.8;fill:none"/>
+<text x="331.8" y="381.0" class="t t-s t-m" text-anchor="middle">120 mil</text>
+<path d="M55.0 365.0 L345.0 365.0" style="stroke:var(--muted);stroke-width:1.2;fill:none"/>
+<path d="M55.0 225.0 L55.0 365.0" style="stroke:var(--muted);stroke-width:1.2;fill:none"/>
+<rect x="61.2" y="228.4" width="14.0" height="136.6" rx="1" style="fill:var(--accent);stroke:none;stroke-width:0"/>
+<rect x="83.2" y="323.2" width="14.0" height="41.8" rx="1" style="fill:var(--accent);stroke:none;stroke-width:0"/>
+<rect x="105.1" y="337.9" width="14.0" height="27.1" rx="1" style="fill:var(--accent);stroke:none;stroke-width:0"/>
+<rect x="127.1" y="358.0" width="14.0" height="7.0" rx="1" style="fill:var(--accent);stroke:none;stroke-width:0"/>
+<rect x="149.1" y="362.7" width="14.0" height="2.3" rx="1" style="fill:var(--accent);stroke:none;stroke-width:0"/>
+<rect x="171.0" y="364.5" width="14.0" height="0.5" rx="1" style="fill:var(--accent);stroke:none;stroke-width:0"/>
+<rect x="193.0" y="364.9" width="14.0" height="0.1" rx="1" style="fill:var(--accent);stroke:none;stroke-width:0"/>
+<rect x="215.0" y="365.0" width="14.0" height="0.0" rx="1" style="fill:var(--accent);stroke:none;stroke-width:0"/>
+<rect x="236.9" y="365.0" width="14.0" height="0.0" rx="1" style="fill:var(--accent);stroke:none;stroke-width:0"/>
+<rect x="258.9" y="365.0" width="14.0" height="0.0" rx="1" style="fill:var(--accent);stroke:none;stroke-width:0"/>
+<rect x="280.9" y="365.0" width="14.0" height="0.0" rx="1" style="fill:var(--accent);stroke:none;stroke-width:0"/>
+<rect x="302.8" y="365.0" width="14.0" height="0.0" rx="1" style="fill:var(--accent);stroke:none;stroke-width:0"/>
+<rect x="324.8" y="365.0" width="14.0" height="0.0" rx="1" style="fill:var(--accent);stroke:none;stroke-width:0"/>
+<text x="200.0" y="215.0" class="t t-s t-b" text-anchor="middle">20 pólizas</text>
+<path d="M415.0 365.0 L705.0 365.0" style="stroke:var(--grid);stroke-width:0.8;fill:none"/>
+<text x="409.0" y="369.0" class="t t-s t-m" text-anchor="end">0,00</text>
+<path d="M415.0 295.0 L705.0 295.0" style="stroke:var(--grid);stroke-width:0.8;fill:none"/>
+<text x="409.0" y="299.0" class="t t-s t-m" text-anchor="end">0,33</text>
+<path d="M415.0 225.0 L705.0 225.0" style="stroke:var(--grid);stroke-width:0.8;fill:none"/>
+<text x="409.0" y="229.0" class="t t-s t-m" text-anchor="end">0,65</text>
+<path d="M428.2 225.0 L428.2 365.0" style="stroke:var(--grid);stroke-width:0.8;fill:none"/>
+<text x="428.2" y="381.0" class="t t-s t-m" text-anchor="middle">0</text>
+<path d="M516.1 225.0 L516.1 365.0" style="stroke:var(--grid);stroke-width:0.8;fill:none"/>
+<text x="516.1" y="381.0" class="t t-s t-m" text-anchor="middle">40 mil</text>
+<path d="M603.9 225.0 L603.9 365.0" style="stroke:var(--grid);stroke-width:0.8;fill:none"/>
+<text x="603.9" y="381.0" class="t t-s t-m" text-anchor="middle">80 mil</text>
+<path d="M691.8 225.0 L691.8 365.0" style="stroke:var(--grid);stroke-width:0.8;fill:none"/>
+<text x="691.8" y="381.0" class="t t-s t-m" text-anchor="middle">120 mil</text>
+<path d="M415.0 365.0 L705.0 365.0" style="stroke:var(--muted);stroke-width:1.2;fill:none"/>
+<path d="M415.0 225.0 L415.0 365.0" style="stroke:var(--muted);stroke-width:1.2;fill:none"/>
+<rect x="421.2" y="274.2" width="14.0" height="90.8" rx="1" style="fill:var(--accent);stroke:none;stroke-width:0"/>
+<rect x="443.2" y="337.2" width="14.0" height="27.8" rx="1" style="fill:var(--accent);stroke:none;stroke-width:0"/>
+<rect x="465.1" y="333.0" width="14.0" height="32.0" rx="1" style="fill:var(--accent);stroke:none;stroke-width:0"/>
+<rect x="487.1" y="356.1" width="14.0" height="8.9" rx="1" style="fill:var(--accent);stroke:none;stroke-width:0"/>
+<rect x="509.1" y="336.0" width="14.0" height="29.0" rx="1" style="fill:var(--accent);stroke:none;stroke-width:0"/>
+<rect x="531.0" y="356.4" width="14.0" height="8.6" rx="1" style="fill:var(--accent);stroke:none;stroke-width:0"/>
+<rect x="553.0" y="356.1" width="14.0" height="8.9" rx="1" style="fill:var(--accent);stroke:none;stroke-width:0"/>
+<rect x="575.0" y="362.5" width="14.0" height="2.5" rx="1" style="fill:var(--accent);stroke:none;stroke-width:0"/>
+<rect x="596.9" y="361.1" width="14.0" height="3.9" rx="1" style="fill:var(--accent);stroke:none;stroke-width:0"/>
+<rect x="618.9" y="363.9" width="14.0" height="1.1" rx="1" style="fill:var(--accent);stroke:none;stroke-width:0"/>
+<rect x="640.9" y="364.0" width="14.0" height="1.0" rx="1" style="fill:var(--accent);stroke:none;stroke-width:0"/>
+<rect x="662.8" y="364.7" width="14.0" height="0.3" rx="1" style="fill:var(--accent);stroke:none;stroke-width:0"/>
+<rect x="684.8" y="364.7" width="14.0" height="0.3" rx="1" style="fill:var(--accent);stroke:none;stroke-width:0"/>
+<text x="560.0" y="215.0" class="t t-s t-b" text-anchor="middle">30 pólizas</text>
+<text x="360.0" y="412.0" class="t t-s t-m" text-anchor="middle">eje horizontal: total pagado en el año (dólares); eje vertical: probabilidad</text>
+</svg></div><figcaption><b>Cómo toma forma.</b> Con 1 póliza hay dos barras; con 10, casi todo está en cero; con 20 y 30 la masa se reparte, pero la forma sigue pegada a la izquierda y con cola a la derecha: el sesgo de 1,34 se ve.</figcaption></figure><div class="lab" id="04-lab-3"><div class="lab-title"><span class="tag">Laboratorio</span><h3>Generatrices de probabilidades: multiplica las de las pólizas y mira el polinomio de la suma y sus coeficientes</h3></div><p class="hint">Elige de 1 a 6 pólizas (probabilidad y monto de cada una), apuesta qué total será el más probable y pulsa «Multiplicar las generatrices». Se muestra el producto de los factores, el polinomio expandido y las comprobaciones G(1) = 1, G′(1) = E[S] y la varianza. El botón «Grupo de dos pólizas del libro» repone el ejemplo del diagrama 3.</p><style>
+[id="04-lab-3"] canvas{display:block;width:100%;max-width:760px;margin:0 auto}[id="04-lab-3"] .tr4g{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:8px}
+[id="04-lab-3"] .tr4c-pr{font-family:var(--f-mono);font-size:.86rem;overflow-x:auto;white-space:nowrap;padding:8px 0}[id="04-lab-3"] .tr4c-row{display:flex;gap:8px;flex-wrap:wrap}[id="04-lab-3"] .tr4c-row label{flex:1 1 90px}
+</style>
+<div class="ctls"><label class="ctl">número de pólizas<output id="tr4c-n-o"></output><input id="tr4c-n" type="range" min="1" max="6" step="1" value="2"></label></div>
+<div class="opciones" id="tr4c-pol"></div>
+<div class="btns"><button type="button" class="primary" id="tr4c-go">Multiplicar las generatrices</button><button type="button" id="tr4c-gr">Grupo de dos pólizas del libro</button></div>
+<div class="tr4c-pr" id="tr4c-fac"></div>
+<canvas id="tr4c-c" role="img" aria-label="Barras con los coeficientes del polinomio producto, es decir, las probabilidades de cada total."></canvas>
+<div class="readout texto" id="tr4c-out" aria-live="polite">Apuesta antes: con dos pólizas, ¿cuál es el coeficiente de z a la 3?</div></div></section>
+<section><h2>El teorema central del límite aplicado y el margen de error de la aproximación</h2><div class="prose"><p>Si las pólizas son muchas, independientes y ninguna domina, la suma tipificada se acerca a una normal: es el <b>teorema central del límite</b> (TCL, <i>central limit theorem</i>; ver <a href="https://aaramirez.github.io/mate-probabilidades-avanzadas/08-teorema-central-del-limite.html" target="_blank" rel="noopener">Probabilidades avanzadas</a>). Para sumas de variables distintas, la condición suficiente de Lyapunov es que</p><div class="math-display" id="eq:tr04-lyap">L_n=\frac{\sum_{i=1}^nE\bigl|X_i-\mu_i\bigr|^3}{\Bigl(\sum_{i=1}^n\sigma_i^2\Bigr)^{3/2}}\longrightarrow0.\tag{4.8}</div><p>El teorema no dice cuán grande debe ser <span class="math">n</span>. Lo acota la desigualdad de <b>Berry-Esseen</b>, que se enuncia sin demostración.</p></div><div class="enunciado enunciado-teorema" id="tr04-be"><p class="enunciado-t"><b>Teorema 4.10</b> <span class="nombre">(Berry-Esseen)</span></p><p>Si <span class="math">X_1,\dots,X_n</span> son independientes con <span class="math">\sigma_i^2&gt;0</span> y tercer momento absoluto finito, y <span class="math">Z</span> es la suma tipificada, entonces <span class="math">\sup_x\bigl|P(Z\le x)-\Phi(x)\bigr|\le C_0\,L_n</span>, con <span class="math">C_0\le0{,}5600</span> (Shevtsova, 2010, para sumandos no idénticos).</p></div><div class="prose"><p>Para el grupo, cada pérdida tiene <span class="math">E|X-\mu|^3=q(1-q)\bigl(q^2+(1-q)^2\bigr)b^3</span>, así que <span class="math">L_{30}=1{,}346</span> y la cota es <span class="math">0{,}754</span>: casi no dice nada. La distancia real entre la distribución exacta y la normal es <span class="math">0{,}218</span> (con <b>corrección de continuidad</b>, <i>continuity correction</i>, que compara en el punto medio entre dos totales posibles, <span class="math">0{,}151</span>).</p></div><figure class="fig fig-comparacion" id="04-diagrama-7"><div class="lienzo"><svg viewBox="0 0 720 320" role="img" aria-label="Distribución exacta del total del grupo, en barras, contra la densidad normal de la misma media y desviación: la normal pone masa en valores negativos y no tiene el pico en cero.">
+<path d="M55.0 270.0 L695.0 270.0" style="stroke:var(--grid);stroke-width:0.8;fill:none"/>
+<text x="49.0" y="274.0" class="t t-s t-m" text-anchor="end">0,0</text>
+<path d="M55.0 214.4 L695.0 214.4" style="stroke:var(--grid);stroke-width:0.8;fill:none"/>
+<text x="49.0" y="218.4" class="t t-s t-m" text-anchor="end">0,1</text>
+<path d="M55.0 158.9 L695.0 158.9" style="stroke:var(--grid);stroke-width:0.8;fill:none"/>
+<text x="49.0" y="162.9" class="t t-s t-m" text-anchor="end">0,2</text>
+<path d="M55.0 103.3 L695.0 103.3" style="stroke:var(--grid);stroke-width:0.8;fill:none"/>
+<text x="49.0" y="107.3" class="t t-s t-m" text-anchor="end">0,3</text>
+<path d="M55.0 47.8 L695.0 47.8" style="stroke:var(--grid);stroke-width:0.8;fill:none"/>
+<text x="49.0" y="51.8" class="t t-s t-m" text-anchor="end">0,4</text>
+<path d="M108.3 20.0 L108.3 270.0" style="stroke:var(--grid);stroke-width:0.8;fill:none"/>
+<text x="108.3" y="286.0" class="t t-s t-m" text-anchor="middle">−40 mil</text>
+<path d="M250.6 20.0 L250.6 270.0" style="stroke:var(--grid);stroke-width:0.8;fill:none"/>
+<text x="250.6" y="286.0" class="t t-s t-m" text-anchor="middle">0</text>
+<path d="M392.8 20.0 L392.8 270.0" style="stroke:var(--grid);stroke-width:0.8;fill:none"/>
+<text x="392.8" y="286.0" class="t t-s t-m" text-anchor="middle">40 mil</text>
+<path d="M535.0 20.0 L535.0 270.0" style="stroke:var(--grid);stroke-width:0.8;fill:none"/>
+<text x="535.0" y="286.0" class="t t-s t-m" text-anchor="middle">80 mil</text>
+<path d="M677.2 20.0 L677.2 270.0" style="stroke:var(--grid);stroke-width:0.8;fill:none"/>
+<text x="677.2" y="286.0" class="t t-s t-m" text-anchor="middle">120 mil</text>
+<path d="M55.0 270.0 L695.0 270.0" style="stroke:var(--muted);stroke-width:1.2;fill:none"/>
+<path d="M55.0 20.0 L55.0 270.0" style="stroke:var(--muted);stroke-width:1.2;fill:none"/>
+<text x="375.0" y="302.0" class="t t-s t-m" text-anchor="middle">total anual S (dólares)</text>
+<text x="55.0" y="12.0" class="t t-s t-m" text-anchor="start">probabilidad</text>
+<rect x="239.6" y="35.9" width="22.0" height="234.1" style="fill:var(--accent);stroke:none;stroke-width:0"/>
+<rect x="275.1" y="198.3" width="22.0" height="71.7" style="fill:var(--accent);stroke:none;stroke-width:0"/>
+<rect x="310.7" y="187.4" width="22.0" height="82.6" style="fill:var(--accent);stroke:none;stroke-width:0"/>
+<rect x="346.2" y="246.9" width="22.0" height="23.1" style="fill:var(--accent);stroke:none;stroke-width:0"/>
+<rect x="381.8" y="195.1" width="22.0" height="74.9" style="fill:var(--accent);stroke:none;stroke-width:0"/>
+<rect x="417.3" y="247.8" width="22.0" height="22.2" style="fill:var(--accent);stroke:none;stroke-width:0"/>
+<rect x="452.9" y="247.0" width="22.0" height="23.0" style="fill:var(--accent);stroke:none;stroke-width:0"/>
+<rect x="488.4" y="263.6" width="22.0" height="6.4" style="fill:var(--accent);stroke:none;stroke-width:0"/>
+<rect x="524.0" y="259.9" width="22.0" height="10.1" style="fill:var(--accent);stroke:none;stroke-width:0"/>
+<rect x="559.6" y="267.1" width="22.0" height="2.9" style="fill:var(--accent);stroke:none;stroke-width:0"/>
+<rect x="595.1" y="267.4" width="22.0" height="2.6" style="fill:var(--accent);stroke:none;stroke-width:0"/>
+<rect x="630.7" y="269.3" width="22.0" height="0.7" style="fill:var(--accent);stroke:none;stroke-width:0"/>
+<rect x="666.2" y="269.3" width="22.0" height="0.7" style="fill:var(--accent);stroke:none;stroke-width:0"/>
+<path d="M55.0 269.5 L56.7 269.4 L58.4 269.4 L60.2 269.4 L61.9 269.3 L63.6 269.3 L65.3 269.2 L67.0 269.2 L68.7 269.1 L70.5 269.0 L72.2 269.0 L73.9 268.9 L75.6 268.8 L77.3 268.8 L79.1 268.7 L80.8 268.6 L82.5 268.5 L84.2 268.4 L85.9 268.3 L87.7 268.2 L89.4 268.1 L91.1 268.0 L92.8 267.9 L94.5 267.8 L96.2 267.6 L98.0 267.5 L99.7 267.3 L101.4 267.2 L103.1 267.0 L104.8 266.8 L106.6 266.7 L108.3 266.5 L110.0 266.3 L111.7 266.1 L113.4 265.9 L115.1 265.6 L116.9 265.4 L118.6 265.2 L120.3 264.9 L122.0 264.6 L123.7 264.4 L125.5 264.1 L127.2 263.8 L128.9 263.5 L130.6 263.1 L132.3 262.8 L134.1 262.4 L135.8 262.1 L137.5 261.7 L139.2 261.3 L140.9 260.9 L142.6 260.5 L144.4 260.0 L146.1 259.6 L147.8 259.1 L149.5 258.6 L151.2 258.1 L153.0 257.6 L154.7 257.0 L156.4 256.5 L158.1 255.9 L159.8 255.3 L161.5 254.7 L163.3 254.1 L165.0 253.4 L166.7 252.8 L168.4 252.1 L170.1 251.4 L171.9 250.7 L173.6 249.9 L175.3 249.2 L177.0 248.4 L178.7 247.6 L180.5 246.8 L182.2 245.9 L183.9 245.1 L185.6 244.2 L187.3 243.3 L189.0 242.4 L190.8 241.5 L192.5 240.5 L194.2 239.5 L195.9 238.6 L197.6 237.6 L199.4 236.5 L201.1 235.5 L202.8 234.5 L204.5 233.4 L206.2 232.3 L207.9 231.2 L209.7 230.1 L211.4 229.0 L213.1 227.8 L214.8 226.7 L216.5 225.5 L218.3 224.3 L220.0 223.2 L221.7 222.0 L223.4 220.8 L225.1 219.6 L226.9 218.3 L228.6 217.1 L230.3 215.9 L232.0 214.7 L233.7 213.4 L235.4 212.2 L237.2 211.0 L238.9 209.7 L240.6 208.5 L242.3 207.3 L244.0 206.0 L245.8 204.8 L247.5 203.6 L249.2 202.4 L250.9 201.2 L252.6 200.0 L254.3 198.8 L256.1 197.6 L257.8 196.5 L259.5 195.4 L261.2 194.2 L262.9 193.1 L264.7 192.0 L266.4 191.0 L268.1 189.9 L269.8 188.9 L271.5 187.9 L273.3 186.9 L275.0 186.0 L276.7 185.0 L278.4 184.2 L280.1 183.3 L281.8 182.4 L283.6 181.6 L285.3 180.9 L287.0 180.1 L288.7 179.4 L290.4 178.8 L292.2 178.1 L293.9 177.5 L295.6 177.0 L297.3 176.4 L299.0 176.0 L300.7 175.5 L302.5 175.1 L304.2 174.7 L305.9 174.4 L307.6 174.1 L309.3 173.9 L311.1 173.7 L312.8 173.6 L314.5 173.4 L316.2 173.4 L317.9 173.3 L319.7 173.4 L321.4 173.4 L323.1 173.5 L324.8 173.7 L326.5 173.9 L328.2 174.1 L330.0 174.4 L331.7 174.7 L333.4 175.0 L335.1 175.4 L336.8 175.9 L338.6 176.3 L340.3 176.9 L342.0 177.4 L343.7 178.0 L345.4 178.6 L347.1 179.3 L348.9 180.0 L350.6 180.7 L352.3 181.5 L354.0 182.3 L355.7 183.1 L357.5 184.0 L359.2 184.9 L360.9 185.8 L362.6 186.7 L364.3 187.7 L366.1 188.7 L367.8 189.7 L369.5 190.8 L371.2 191.8 L372.9 192.9 L374.6 194.0 L376.4 195.1 L378.1 196.3 L379.8 197.4 L381.5 198.6 L383.2 199.7 L385.0 200.9 L386.7 202.1 L388.4 203.3 L390.1 204.6 L391.8 205.8 L393.5 207.0 L395.3 208.2 L397.0 209.5 L398.7 210.7 L400.4 211.9 L402.1 213.2 L403.9 214.4 L405.6 215.6 L407.3 216.9 L409.0 218.1 L410.7 219.3 L412.5 220.5 L414.2 221.7 L415.9 222.9 L417.6 224.1 L419.3 225.3 L421.0 226.4 L422.8 227.6 L424.5 228.7 L426.2 229.9 L427.9 231.0 L429.6 232.1 L431.4 233.2 L433.1 234.2 L434.8 235.3 L436.5 236.3 L438.2 237.4 L439.9 238.4 L441.7 239.3 L443.4 240.3 L445.1 241.3 L446.8 242.2 L448.5 243.1 L450.3 244.0 L452.0 244.9 L453.7 245.8 L455.4 246.6 L457.1 247.4 L458.9 248.2 L460.6 249.0 L462.3 249.8 L464.0 250.5 L465.7 251.2 L467.4 251.9 L469.2 252.6 L470.9 253.3 L472.6 253.9 L474.3 254.6 L476.0 255.2 L477.8 255.8 L479.5 256.4 L481.2 256.9 L482.9 257.5 L484.6 258.0 L486.3 258.5 L488.1 259.0 L489.8 259.5 L491.5 259.9 L493.2 260.4 L494.9 260.8 L496.7 261.2 L498.4 261.6 L500.1 262.0 L501.8 262.4 L503.5 262.7 L505.3 263.1 L507.0 263.4 L508.7 263.7 L510.4 264.0 L512.1 264.3 L513.8 264.6 L515.6 264.9 L517.3 265.1 L519.0 265.4 L520.7 265.6 L522.4 265.8 L524.2 266.0 L525.9 266.2 L527.6 266.4 L529.3 266.6 L531.0 266.8 L532.7 267.0 L534.5 267.1 L536.2 267.3 L537.9 267.4 L539.6 267.6 L541.3 267.7 L543.1 267.9 L544.8 268.0 L546.5 268.1 L548.2 268.2 L549.9 268.3 L551.7 268.4 L553.4 268.5 L555.1 268.6 L556.8 268.7 L558.5 268.7 L560.2 268.8 L562.0 268.9 L563.7 269.0 L565.4 269.0 L567.1 269.1 L568.8 269.1 L570.6 269.2" style="stroke:var(--good);stroke-width:2.6;fill:none"/>
+<rect x="55.0" y="25.6" width="181.6" height="244.4" style="fill:var(--warm);stroke:none;stroke-width:0;fill-opacity:0.1"/>
+<text x="143.9" y="158.9" class="t t-s t-m" text-anchor="middle">la normal da</text>
+<text x="143.9" y="174.9" class="t t-s t-b" text-anchor="middle" style="fill:var(--warm)">P(S&lt;0) = 0,204</text>
+<path d="M470.0 40.0 L500.0 40.0" style="stroke:var(--good);stroke-width:2.6;fill:none"/>
+<text x="506.0" y="44.0" class="t t-s" text-anchor="start">normal (× 10 000)</text>
+<rect x="470.0" y="56.0" width="30.0" height="10.0" style="fill:var(--accent);stroke:none;stroke-width:0"/>
+<text x="506.0" y="65.0" class="t t-s" text-anchor="start">exacta</text>
+</svg></div><figcaption><b>Exacta contra normal.</b> La normal de media 19 000 y desviación 22 930 reparte <span class="math">0{,}204</span> de probabilidad en totales negativos, que no existen, y no tiene el pico en cero. Se parece a la exacta solo de lejos.</figcaption></figure><div class="prose"><p>El error que importa a una aseguradora está en la cola derecha. El <b>cuantil</b> (<i>quantile</i>) de nivel 99 % es el menor monto que el total no supera con probabilidad de al menos 0,99:</p><div class="tbl"><table><thead><tr><th>Nivel</th><th>Cuantil exacto</th><th>Cuantil normal</th><th>Error</th><th><span class="math">P(S&gt;\text{normal})</span></th></tr></thead><tbody><tr><td>95 %</td><td>60 000</td><td>56 717</td><td>−5,5 %</td><td>0,0844</td></tr><tr><td>99 %</td><td>90 000</td><td>72 344</td><td>−19,6 %</td><td>0,0315</td></tr><tr><td>99,5 %</td><td>100 000</td><td>78 065</td><td>−21,9 %</td><td>0,0315</td></tr></tbody></table></div></div><figure class="fig fig-grafica" id="04-diagrama-8"><div class="lienzo"><svg viewBox="0 0 720 320" role="img" aria-label="Probabilidad de superar cada monto, en escala logarítmica: la exacta del grupo y la normal; desde 60 000 la normal queda por debajo y en 100 000 es unas 17 veces menor.">
+<path d="M60.0 20.0 L690.0 20.0" style="stroke:var(--grid);stroke-width:0.8;fill:none"/>
+<text x="54.0" y="24.0" class="t t-s t-m" text-anchor="end">1</text>
+<path d="M60.0 65.5 L690.0 65.5" style="stroke:var(--grid);stroke-width:0.8;fill:none"/>
+<text x="54.0" y="69.5" class="t t-s t-m" text-anchor="end">0,1</text>
+<path d="M60.0 110.9 L690.0 110.9" style="stroke:var(--grid);stroke-width:0.8;fill:none"/>
+<text x="54.0" y="114.9" class="t t-s t-m" text-anchor="end">0,01</text>
+<path d="M60.0 156.4 L690.0 156.4" style="stroke:var(--grid);stroke-width:0.8;fill:none"/>
+<text x="54.0" y="160.4" class="t t-s t-m" text-anchor="end">0,001</text>
+<path d="M60.0 201.8 L690.0 201.8" style="stroke:var(--grid);stroke-width:0.8;fill:none"/>
+<text x="54.0" y="205.8" class="t t-s t-m" text-anchor="end">0,0001</text>
+<path d="M60.0 247.3 L690.0 247.3" style="stroke:var(--grid);stroke-width:0.8;fill:none"/>
+<text x="54.0" y="251.3" class="t t-s t-m" text-anchor="end">0,00001</text>
+<path d="M60.0 20.0 L60.0 270.0" style="stroke:var(--grid);stroke-width:0.8;fill:none"/>
+<text x="60.0" y="286.0" class="t t-s t-m" text-anchor="middle">20 mil</text>
+<path d="M186.0 20.0 L186.0 270.0" style="stroke:var(--grid);stroke-width:0.8;fill:none"/>
+<text x="186.0" y="286.0" class="t t-s t-m" text-anchor="middle">40 mil</text>
+<path d="M312.0 20.0 L312.0 270.0" style="stroke:var(--grid);stroke-width:0.8;fill:none"/>
+<text x="312.0" y="286.0" class="t t-s t-m" text-anchor="middle">60 mil</text>
+<path d="M438.0 20.0 L438.0 270.0" style="stroke:var(--grid);stroke-width:0.8;fill:none"/>
+<text x="438.0" y="286.0" class="t t-s t-m" text-anchor="middle">80 mil</text>
+<path d="M564.0 20.0 L564.0 270.0" style="stroke:var(--grid);stroke-width:0.8;fill:none"/>
+<text x="564.0" y="286.0" class="t t-s t-m" text-anchor="middle">100 mil</text>
+<path d="M690.0 20.0 L690.0 270.0" style="stroke:var(--grid);stroke-width:0.8;fill:none"/>
+<text x="690.0" y="286.0" class="t t-s t-m" text-anchor="middle">120 mil</text>
+<path d="M60.0 270.0 L690.0 270.0" style="stroke:var(--muted);stroke-width:1.2;fill:none"/>
+<path d="M60.0 20.0 L60.0 270.0" style="stroke:var(--muted);stroke-width:1.2;fill:none"/>
+<text x="375.0" y="302.0" class="t t-s t-m" text-anchor="middle">monto s</text>
+<text x="60.0" y="12.0" class="t t-s t-m" text-anchor="start">P(S &gt; s)</text>
+<path d="M60.0 43.7 L123.0 43.7 L123.0 46.6 L186.0 46.6 L186.0 61.1 L249.0 61.1 L249.0 68.8 L312.0 68.8 L312.0 82.1 L375.0 82.1 L375.0 88.3 L438.0 88.3 L438.0 105.2 L501.0 105.2 L501.0 114.9 L564.0 114.9 L564.0 132.1 L627.0 132.1 L627.0 141.5 L690.0 141.5 L690.0 160.6" style="stroke:var(--ink);stroke-width:2.4;fill:none"/>
+<path d="M60.0 34.4 L63.5 34.8 L67.1 35.2 L70.6 35.6 L74.2 36.0 L77.7 36.5 L81.3 36.9 L84.8 37.4 L88.3 37.8 L91.9 38.3 L95.4 38.8 L99.0 39.3 L102.5 39.8 L106.1 40.3 L109.6 40.8 L113.2 41.3 L116.7 41.8 L120.2 42.3 L123.8 42.9 L127.3 43.4 L130.9 44.0 L134.4 44.6 L138.0 45.1 L141.5 45.7 L145.1 46.3 L148.6 46.9 L152.1 47.5 L155.7 48.2 L159.2 48.8 L162.8 49.4 L166.3 50.1 L169.9 50.7 L173.4 51.4 L176.9 52.1 L180.5 52.8 L184.0 53.5 L187.6 54.2 L191.1 54.9 L194.7 55.6 L198.2 56.4 L201.8 57.1 L205.3 57.8 L208.8 58.6 L212.4 59.4 L215.9 60.2 L219.5 61.0 L223.0 61.8 L226.6 62.6 L230.1 63.4 L233.6 64.2 L237.2 65.1 L240.7 65.9 L244.3 66.8 L247.8 67.6 L251.4 68.5 L254.9 69.4 L258.4 70.3 L262.0 71.2 L265.5 72.1 L269.1 73.1 L272.6 74.0 L276.2 75.0 L279.7 75.9 L283.3 76.9 L286.8 77.9 L290.3 78.9 L293.9 79.9 L297.4 80.9 L301.0 81.9 L304.5 82.9 L308.1 84.0 L311.6 85.0 L315.1 86.1 L318.7 87.2 L322.2 88.2 L325.8 89.3 L329.3 90.4 L332.9 91.6 L336.4 92.7 L340.0 93.8 L343.5 95.0 L347.0 96.1 L350.6 97.3 L354.1 98.5 L357.7 99.7 L361.2 100.9 L364.8 102.1 L368.3 103.3 L371.9 104.5 L375.4 105.8 L378.9 107.0 L382.5 108.3 L386.0 109.6 L389.6 110.8 L393.1 112.1 L396.7 113.4 L400.2 114.8 L403.7 116.1 L407.3 117.4 L410.8 118.8 L414.4 120.1 L417.9 121.5 L421.5 122.9 L425.0 124.3 L428.5 125.7 L432.1 127.1 L435.6 128.5 L439.2 130.0 L442.7 131.4 L446.3 132.9 L449.8 134.3 L453.4 135.8 L456.9 137.3 L460.4 138.8 L464.0 140.3 L467.5 141.8 L471.1 143.4 L474.6 144.9 L478.2 146.5 L481.7 148.0 L485.2 149.6 L488.8 151.2 L492.3 152.8 L495.9 154.4 L499.4 156.0 L503.0 157.7 L506.5 159.3 L510.1 161.0 L513.6 162.6 L517.1 164.3 L520.7 166.0 L524.2 167.7 L527.8 169.4 L531.3 171.1 L534.9 172.9 L538.4 174.6 L542.0 176.4 L545.5 178.2 L549.0 179.9 L552.6 181.7 L556.1 183.5 L559.7 185.3 L563.2 187.2 L566.8 189.0 L570.3 190.8 L573.8 192.7 L577.4 194.6 L580.9 196.4 L584.5 198.3 L588.0 200.2 L591.6 202.1 L595.1 204.1 L598.6 206.0 L602.2 208.0 L605.7 209.9 L609.3 211.9 L612.8 213.9 L616.4 215.9 L619.9 217.9 L623.5 219.9 L627.0 221.9" style="stroke:var(--good);stroke-width:2.4;fill:none"/>
+<path d="M501.0 270.0 L501.0 20.0" style="stroke:var(--warm);stroke-width:1.2;fill:none;stroke-dasharray:4 4"/>
+<text x="570.0" y="106.4" class="t t-s t-b" text-anchor="start" style="fill:var(--ink)">exacta</text>
+<text x="463.2" y="220.0" class="t t-s t-b" text-anchor="end" style="fill:var(--good)">normal</text>
+<text x="507.3" y="33.6" class="t t-s" text-anchor="end" style="fill:var(--warm)">90 000: exacta 0,0082, normal 0,0010</text>
+</svg></div><figcaption><b>La cola, en escala logarítmica.</b> A partir de 60 000 la normal cae mucho más deprisa que la exacta: en 90 000 da <span class="math">0{,}0010</span> de superarlo, cuando la probabilidad es <span class="math">0{,}0082</span>, ocho veces más.</figcaption></figure><div class="prose"><p>Con la normal, la prima que creía fallar 1 de cada 100 años falla 3 de cada 100. Las colas de la suma se aproximan peor que el centro y peor cuanto más sesgada es la pérdida. Replicando el grupo <span class="math">k</span> veces, el error baja como <span class="math">1/\sqrt n</span>, despacio:</p><div class="tbl"><table><thead><tr><th>Pólizas</th><th>30</th><th>300</th><th>900</th><th>3 000</th></tr></thead><tbody><tr><td>Sesgo</td><td>1,34</td><td>0,42</td><td>0,24</td><td>0,13</td></tr><tr><td>Error del cuantil 99 %</td><td>−19,6 %</td><td>−5,6 %</td><td>−2,0 %</td><td>−1,1 %</td></tr><tr><td>Distancia máxima</td><td>0,218</td><td>0,056</td><td>0,032</td><td>0,018</td></tr></tbody></table></div></div><figure class="fig fig-grafica" id="04-diagrama-9"><div class="lienzo"><svg viewBox="0 0 720 320" role="img" aria-label="Error máximo de la aproximación normal y cota de Berry-Esseen según el tamaño del grupo, en escala logarítmica: ambos bajan como uno sobre la raíz del número de pólizas, y la cota queda unas tres a cuatro veces por encima.">
+<path d="M60.0 20.0 L690.0 20.0" style="stroke:var(--grid);stroke-width:0.8;fill:none"/>
+<text x="54.0" y="24.0" class="t t-s t-m" text-anchor="end">1</text>
+<path d="M60.0 139.0 L690.0 139.0" style="stroke:var(--grid);stroke-width:0.8;fill:none"/>
+<text x="54.0" y="143.0" class="t t-s t-m" text-anchor="end">0,1</text>
+<path d="M60.0 258.1 L690.0 258.1" style="stroke:var(--grid);stroke-width:0.8;fill:none"/>
+<text x="54.0" y="262.1" class="t t-s t-m" text-anchor="end">0,01</text>
+<path d="M83.1 20.0 L83.1 270.0" style="stroke:var(--grid);stroke-width:0.8;fill:none"/>
+<text x="83.1" y="286.0" class="t t-s t-m" text-anchor="middle">30</text>
+<path d="M171.0 20.0 L171.0 270.0" style="stroke:var(--grid);stroke-width:0.8;fill:none"/>
+<text x="171.0" y="286.0" class="t t-s t-m" text-anchor="middle">60</text>
+<path d="M287.1 20.0 L287.1 270.0" style="stroke:var(--grid);stroke-width:0.8;fill:none"/>
+<text x="287.1" y="286.0" class="t t-s t-m" text-anchor="middle">150</text>
+<path d="M375.0 20.0 L375.0 270.0" style="stroke:var(--grid);stroke-width:0.8;fill:none"/>
+<text x="375.0" y="286.0" class="t t-s t-m" text-anchor="middle">300</text>
+<path d="M514.3 20.0 L514.3 270.0" style="stroke:var(--grid);stroke-width:0.8;fill:none"/>
+<text x="514.3" y="286.0" class="t t-s t-m" text-anchor="middle">900</text>
+<path d="M666.9 20.0 L666.9 270.0" style="stroke:var(--grid);stroke-width:0.8;fill:none"/>
+<text x="666.9" y="286.0" class="t t-s t-m" text-anchor="middle">3000</text>
+<path d="M60.0 270.0 L690.0 270.0" style="stroke:var(--muted);stroke-width:1.2;fill:none"/>
+<path d="M60.0 20.0 L60.0 270.0" style="stroke:var(--muted);stroke-width:1.2;fill:none"/>
+<text x="375.0" y="302.0" class="t t-s t-m" text-anchor="middle">número de pólizas n (escala logarítmica)</text>
+<text x="60.0" y="12.0" class="t t-s t-m" text-anchor="start">distancia entre distribuciones</text>
+<path d="M83.1 34.6 L171.0 52.5 L287.1 76.2 L375.0 94.1 L514.3 122.5 L666.9 153.7" style="stroke:var(--good);stroke-width:2.2;fill:none;stroke-dasharray:6 4"/>
+<path d="M83.1 98.8 L171.0 122.0 L287.1 151.0 L375.0 169.1 L514.3 197.7 L666.9 228.8" style="stroke:var(--accent);stroke-width:2.4;fill:none"/>
+<circle cx="83.1" cy="98.8" r="4" style="fill:var(--accent);stroke:var(--card);stroke-width:1.5"/>
+<text x="83.1" y="116.8" class="t t-s" text-anchor="middle">0,218</text>
+<circle cx="83.1" cy="34.6" r="3.5" style="fill:var(--good);stroke:var(--card);stroke-width:1.5"/>
+<text x="87.1" y="26.6" class="t t-s" text-anchor="start" style="fill:var(--good)">0,754</text>
+<circle cx="171.0" cy="122.0" r="4" style="fill:var(--accent);stroke:var(--card);stroke-width:1.5"/>
+<text x="171.0" y="140.0" class="t t-s" text-anchor="middle">0,139</text>
+<circle cx="171.0" cy="52.5" r="3.5" style="fill:var(--good);stroke:var(--card);stroke-width:1.5"/>
+<text x="175.0" y="44.5" class="t t-s" text-anchor="start" style="fill:var(--good)">0,533</text>
+<circle cx="287.1" cy="151.0" r="4" style="fill:var(--accent);stroke:var(--card);stroke-width:1.5"/>
+<text x="287.1" y="169.0" class="t t-s" text-anchor="middle">0,079</text>
+<circle cx="287.1" cy="76.2" r="3.5" style="fill:var(--good);stroke:var(--card);stroke-width:1.5"/>
+<text x="291.1" y="68.2" class="t t-s" text-anchor="start" style="fill:var(--good)">0,337</text>
+<circle cx="375.0" cy="169.1" r="4" style="fill:var(--accent);stroke:var(--card);stroke-width:1.5"/>
+<text x="375.0" y="187.1" class="t t-s" text-anchor="middle">0,056</text>
+<circle cx="375.0" cy="94.1" r="3.5" style="fill:var(--good);stroke:var(--card);stroke-width:1.5"/>
+<text x="379.0" y="86.1" class="t t-s" text-anchor="start" style="fill:var(--good)">0,238</text>
+<circle cx="514.3" cy="197.7" r="4" style="fill:var(--accent);stroke:var(--card);stroke-width:1.5"/>
+<text x="514.3" y="215.7" class="t t-s" text-anchor="middle">0,032</text>
+<circle cx="514.3" cy="122.5" r="3.5" style="fill:var(--good);stroke:var(--card);stroke-width:1.5"/>
+<text x="518.3" y="114.5" class="t t-s" text-anchor="start" style="fill:var(--good)">0,138</text>
+<circle cx="666.9" cy="228.8" r="4" style="fill:var(--accent);stroke:var(--card);stroke-width:1.5"/>
+<text x="666.9" y="246.8" class="t t-s" text-anchor="middle">0,018</text>
+<circle cx="666.9" cy="153.7" r="3.5" style="fill:var(--good);stroke:var(--card);stroke-width:1.5"/>
+<text x="670.9" y="145.7" class="t t-s" text-anchor="start" style="fill:var(--good)">0,075</text>
+<path d="M440.0 36.0 L470.0 36.0" style="stroke:var(--accent);stroke-width:2.4;fill:none"/>
+<text x="476.0" y="40.0" class="t t-s" text-anchor="start">error máximo real</text>
+<path d="M440.0 56.0 L470.0 56.0" style="stroke:var(--good);stroke-width:2.2;fill:none;stroke-dasharray:6 4"/>
+<text x="476.0" y="60.0" class="t t-s" text-anchor="start">cota de Berry-Esseen</text>
+</svg></div><figcaption><b>El margen de error según el tamaño.</b> La distancia máxima entre la exacta y la normal (azul) y la cota de Berry-Esseen (verde), en escala logarítmica. Las dos bajan como <span class="math">1/\sqrt n</span>; la cota es segura pero pesimista.</figcaption></figure><div class="lab" id="04-lab-4"><div class="lab-title"><span class="tag">Laboratorio</span><h3>Compara la distribución exacta con la normal y mira dónde falla: en la cola derecha</h3></div><p class="hint">Elige el tamaño del grupo (de 30 a 3 000 conductores), la corrección de continuidad y el nivel. Se ven la distribución exacta con la normal y la probabilidad de superar cada monto en escala logarítmica, con los dos cuantiles. ¿Qué nivel nominal tiene en realidad el cuantil normal de 99 % con 30 conductores? ¿Mejora la corrección de continuidad en la cola? ¿Con cuántos conductores el error baja del 2 %?</p><style>
+[id="04-lab-4"] canvas{display:block;width:100%;max-width:760px;margin:0 auto}[id="04-lab-4"] .tr4g{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:8px}
+</style>
+<div class="opciones"><label>Tamaño del grupo<select id="tr4d-r"><option value="1">30 conductores (el grupo)</option><option value="2">60</option><option value="5">150</option><option value="10">300</option><option value="30">900</option><option value="100">3 000</option></select></label>
+<label>Corrección de continuidad<select id="tr4d-cc"><option value="0">no</option><option value="1">sí, ± 5 000</option></select></label></div>
+<div class="ctls"><label class="ctl">nivel: prima que no alcanza con probabilidad<output id="tr4d-a-o"></output><input id="tr4d-a" type="range" min="0" max="7" step="1" value="3"></label></div>
+<div class="tr4g"><canvas id="tr4d-c1" role="img" aria-label="Distribución exacta en barras y densidad normal, con los dos cuantiles marcados."></canvas><canvas id="tr4d-c2" role="img" aria-label="Probabilidad de superar cada monto en escala logarítmica, exacta y normal."></canvas></div>
+<div class="legend"><span><i style="background:var(--ink)"></i>exacta</span><span><i style="background:var(--good)"></i>normal</span><span><i style="background:var(--accent)"></i>cuantil exacto</span><span><i style="background:var(--warm)"></i>cuantil normal</span></div>
+<div class="readout texto" id="tr4d-out" aria-live="polite"></div></div><div class="practica"><div class="practica-title"><span class="tag">En la terminal</span><h3>La distribución exacta de un grupo pequeño con <code>numpy.convolve</code> frente a la normal</h3></div><p>En la carpeta <code>riesgo</code> del <a href="01-utilidad-esperada.html">cap. 1</a>, con el entorno activado:</p><div class="cmds"><div class="cmd-tabs" role="tablist" aria-label="Sistema operativo"><button type="button" role="tab" data-so="win">Windows</button><button type="button" role="tab" data-so="mac linux">macOS y Linux</button></div><div class="cmd-panel" role="tabpanel" data-so="win"><div class="cmd-l"><code>cd $HOME\riesgo</code><button type="button" class="copiar">Copiar</button></div><div class="cmd-l"><code>.venv\Scripts\activate</code><button type="button" class="copiar">Copiar</button></div><div class="cmd-l"><code>curl.exe -O https://aaramirez.github.io/mate-teoria-del-riesgo/datos/tr.py</code><button type="button" class="copiar">Copiar</button></div></div><div class="cmd-panel" role="tabpanel" data-so="mac linux"><div class="cmd-l"><code>cd ~/riesgo</code><button type="button" class="copiar">Copiar</button></div><div class="cmd-l"><code>source .venv/bin/activate</code><button type="button" class="copiar">Copiar</button></div><div class="cmd-l"><code>curl -O https://aaramirez.github.io/mate-teoria-del-riesgo/datos/tr.py</code><button type="button" class="copiar">Copiar</button></div></div></div><ol class="steps"><li><span>Guarda como <code>grupo.py</code> (no necesita <code>tr.py</code>, pero la carpeta es la del curso):</span></li></ol><div class="code-copia code-lineas"><pre tabindex="0"><code><span class="ln">import numpy as np</span>
+<span class="ln">import matplotlib.pyplot as plt</span>
+<span class="ln">from scipy import stats</span>
+<span class="ln"></span>
+<span class="ln"># seguro de vida de grupo: (pólizas, probabilidad q, monto en unidades de 10 000)</span>
+<span class="ln">grupo = [(15, 0.02, 1), (10, 0.03, 2), (5, 0.05, 4)]</span>
+<span class="ln">g = np.array([1.0])                       # S = 0 con probabilidad 1</span>
+<span class="ln">for n, q, b in grupo:</span>
+<span class="ln">    poliza = np.zeros(b + 1)</span>
+<span class="ln">    poliza[0], poliza[b] = 1 - q, q</span>
+<span class="ln">    for _ in range(n):</span>
+<span class="ln">        g = np.convolve(g, poliza)</span>
+<span class="ln"></span>
+<span class="ln">s = np.arange(len(g)) * 10_000</span>
+<span class="ln">G = g.cumsum()</span>
+<span class="ln">media = np.sum(g * s)</span>
+<span class="ln">sd = np.sqrt(np.sum(g * s**2) - media**2)</span>
+<span class="ln">sesgo = np.sum(g * (s - media) ** 3) / sd**3</span>
+<span class="ln">print(f"E[S] = {media:,.2f}   sd = {sd:,.2f}   sesgo = {sesgo:.4f}   P(S=0) = {g[0]:.6f}")</span>
+<span class="ln">print(f"suma de probabilidades = {g.sum():.12f}")</span>
+<span class="ln"></span>
+<span class="ln">print("\nnivel   exacto    normal    error    P(S &gt; normal)")</span>
+<span class="ln">for p in [0.95, 0.99, 0.995]:</span>
+<span class="ln">    exacto = s[np.searchsorted(G, p)]</span>
+<span class="ln">    normal = media + sd * stats.norm.ppf(p)</span>
+<span class="ln">    cola = g[s &gt; normal].sum()</span>
+<span class="ln">    print(f"{p:.3f} {exacto:8,.0f} {normal:9,.0f} {normal/exacto - 1:8.1%} {cola:10.4f}")</span>
+<span class="ln"></span>
+<span class="ln"># comprobación por simulación</span>
+<span class="ln">rng = np.random.default_rng(2026)</span>
+<span class="ln">sim = sum(10_000 * b * rng.binomial(n, q, 1_000_000) for n, q, b in grupo)</span>
+<span class="ln">print(f"\nsimulación: media {sim.mean():,.0f}, cuantil 99 % {np.quantile(sim, 0.99):,.0f}")</span>
+<span class="ln"></span>
+<span class="ln">x = np.linspace(-40_000, 120_000, 400)</span>
+<span class="ln">plt.bar(s[:13], g[:13], width=8_000, label="exacta")</span>
+<span class="ln">plt.plot(x, stats.norm.pdf(x, media, sd) * 10_000, color="C1", label="normal")</span>
+<span class="ln">plt.legend()</span>
+<span class="ln">plt.xlabel("total S (dólares)")</span>
+<span class="ln">plt.savefig("grupo.png", dpi=120)</span>
+<span class="ln">plt.show()</span></code></pre><button type="button" class="ver-todo" aria-expanded="false">Ver las 40 líneas</button><button type="button" class="copiar copiar-todo">Copiar</button></div><ol class="steps" start="2" style="counter-reset:st 1"><li><span>Córrelo.</span></li></ol><div class="cmds"><div class="cmd-tabs" role="tablist" aria-label="Sistema operativo"><button type="button" role="tab" data-so="win">Windows</button><button type="button" role="tab" data-so="mac linux">macOS y Linux</button></div><div class="cmd-panel" role="tabpanel" data-so="win"><div class="cmd-l"><code>python grupo.py</code><button type="button" class="copiar">Copiar</button></div></div><div class="cmd-panel" role="tabpanel" data-so="mac linux"><div class="cmd-l"><code>python3 grupo.py</code><button type="button" class="copiar">Copiar</button></div></div></div><p><b>Qué observar:</b> el error en el percentil 99: el exacto es 90 000 y el normal 72 344, un 19,6 % menos, y la probabilidad de superar el número de la normal es 0,0315, no 0,01. La suma de probabilidades es 1 y la simulación de un millón de años da el mismo cuantil. La normal del gráfico tiene probabilidad en totales negativos.</p></div></section>
+<section><h2>Prima pura y prima de seguridad para un seguro de vida de grupo</h2><div class="prose"><p>La <b>prima pura</b> (<i>pure premium</i>) del grupo es la suma de las pérdidas esperadas, <span class="math">19\,000</span>, o 200, 600 y 2 000 por conductor según la clase. Como en el <a href="03-principios-de-prima.html">cap. 3</a>, cobrar solo eso pierde dinero muchos años: <span class="math">P(S&gt;19\,000)=0{,}45</span>. La <b>prima de seguridad</b> (<i>safety premium</i>) del grupo se fija para que no alcance con probabilidad <span class="math">\varepsilon</span> a lo sumo: el menor total <span class="math">s</span> con <span class="math">P(S&gt;s)\le\varepsilon</span>.</p></div><figure class="fig fig-comparacion" id="04-diagrama-10"><div class="lienzo"><svg viewBox="0 0 720 290" role="img" aria-label="Prima del grupo según el nivel de seguridad: prima pura 19 000; para que no alcance 5 por ciento de los años, exacta 60 000 y normal 56 717; al 1 por ciento, 90 000 contra 72 344; al 0,5 por ciento, 100 000 contra 78 065.">
+<path d="M70.0 240.0 L700.0 240.0" style="stroke:var(--grid);stroke-width:0.8;fill:none"/>
+<text x="64.0" y="244.0" class="t t-s t-m" text-anchor="end">0</text>
+<path d="M70.0 190.0 L700.0 190.0" style="stroke:var(--grid);stroke-width:0.8;fill:none"/>
+<text x="64.0" y="194.0" class="t t-s t-m" text-anchor="end">25 mil</text>
+<path d="M70.0 140.0 L700.0 140.0" style="stroke:var(--grid);stroke-width:0.8;fill:none"/>
+<text x="64.0" y="144.0" class="t t-s t-m" text-anchor="end">50 mil</text>
+<path d="M70.0 90.0 L700.0 90.0" style="stroke:var(--grid);stroke-width:0.8;fill:none"/>
+<text x="64.0" y="94.0" class="t t-s t-m" text-anchor="end">75 mil</text>
+<path d="M70.0 40.0 L700.0 40.0" style="stroke:var(--grid);stroke-width:0.8;fill:none"/>
+<text x="64.0" y="44.0" class="t t-s t-m" text-anchor="end">100 mil</text>
+<path d="M70.0 240.0 L700.0 240.0" style="stroke:var(--muted);stroke-width:1.2;fill:none"/>
+<path d="M70.0 20.0 L70.0 240.0" style="stroke:var(--muted);stroke-width:1.2;fill:none"/>
+<text x="70.0" y="12.0" class="t t-s t-m" text-anchor="start">prima anual del grupo</text>
+<rect x="117.2" y="202.0" width="63.0" height="38.0" style="fill:var(--good-soft);stroke:var(--good);stroke-width:1.2"/>
+<text x="148.8" y="196.0" class="t t-s t-b" text-anchor="middle">19 000</text>
+<text x="148.8" y="258.0" class="t t-s" text-anchor="middle">pura</text>
+<rect x="246.4" y="120.0" width="56.7" height="120.0" style="fill:var(--accent-soft);stroke:var(--accent);stroke-width:1.2"/>
+<text x="274.8" y="114.0" class="t t-s t-b" text-anchor="middle">60 mil</text>
+<rect x="309.4" y="126.6" width="56.7" height="113.4" style="fill:var(--warm-soft);stroke:var(--warm);stroke-width:1.2"/>
+<text x="337.8" y="120.6" class="t t-s t-b" text-anchor="middle">56,7 mil</text>
+<text x="306.2" y="258.0" class="t t-s" text-anchor="middle">5 %</text>
+<rect x="403.9" y="60.0" width="56.7" height="180.0" style="fill:var(--accent-soft);stroke:var(--accent);stroke-width:1.2"/>
+<text x="432.3" y="54.0" class="t t-s t-b" text-anchor="middle">90 mil</text>
+<rect x="466.9" y="95.3" width="56.7" height="144.7" style="fill:var(--warm-soft);stroke:var(--warm);stroke-width:1.2"/>
+<text x="495.2" y="89.3" class="t t-s t-b" text-anchor="middle">72,3 mil</text>
+<text x="463.8" y="258.0" class="t t-s" text-anchor="middle">1 %</text>
+<rect x="561.4" y="40.0" width="56.7" height="200.0" style="fill:var(--accent-soft);stroke:var(--accent);stroke-width:1.2"/>
+<text x="589.8" y="34.0" class="t t-s t-b" text-anchor="middle">100 mil</text>
+<rect x="624.4" y="83.9" width="56.7" height="156.1" style="fill:var(--warm-soft);stroke:var(--warm);stroke-width:1.2"/>
+<text x="652.8" y="77.9" class="t t-s t-b" text-anchor="middle">78,1 mil</text>
+<text x="621.2" y="258.0" class="t t-s" text-anchor="middle">0,5 %</text>
+<text x="385.0" y="278.0" class="t t-s t-m" text-anchor="middle">probabilidad de que la prima no alcance</text>
+<rect x="250.0" y="30.0" width="14.0" height="12.0" style="fill:var(--accent-soft);stroke:var(--accent);stroke-width:1.2"/>
+<text x="270.0" y="41.0" class="t t-s" text-anchor="start">exacta</text>
+<rect x="330.0" y="30.0" width="14.0" height="12.0" style="fill:var(--warm-soft);stroke:var(--warm);stroke-width:1.2"/>
+<text x="350.0" y="41.0" class="t t-s" text-anchor="start">normal</text>
+</svg></div><figcaption><b>Cuánto cobrar al grupo.</b> Frente a la prima pura de 19 000, la de seguridad al 5 % es 60 000 (recargo 216 %), al 1 % es 90 000 (374 %) y al 0,5 % es 100 000 (426 %). La normal pide siempre menos de lo que hace falta.</figcaption></figure><div class="prose"><p>Los recargos son enormes porque son 30 pólizas y sumas muy desiguales: este es el riesgo que un grupo pequeño no diversifica, y una razón para <b>reasegurarlo</b> (<i>reinsure</i>: ceder parte del riesgo a otra aseguradora; cap. 11).</p><p>¿Cómo se reparte el recargo total entre los conductores? Para <span class="math">\varepsilon=5\,\%</span> el recargo es <span class="math">60\,000-19\,000=41\,000</span>. Dos criterios:</p><div class="tbl"><table><thead><tr><th>Clase (suma)</th><th>Prima pura</th><th>Prima con recargo según la varianza</th><th>Prima con recargo proporcional a la media</th></tr></thead><tbody><tr><td>10 000</td><td>200</td><td>352,83</td><td>631,58</td></tr><tr><td>20 000</td><td>600</td><td>1 507,65</td><td>1 894,74</td></tr><tr><td>40 000</td><td>2 000</td><td>7 926,21</td><td>6 315,79</td></tr></tbody></table></div><p>Repartir según la varianza (la idea del principio de la varianza) carga más a quienes más incertidumbre aportan. Ambos repartos suman 60 000.</p></div><div class="ml"><b>En la práctica</b><p>El modelo individual es el de los seguros colectivos de vida y salud, donde la nómina de asegurados se conoce: se calcula con la lista de pólizas, y con bibliotecas como <code>actuar</code> (R) o convoluciones con <code>numpy</code>. Cuando las pólizas son miles y heterogéneas, el costo exacto crece y se usa la aproximación colectiva del <a href="07-modelo-colectivo.html">cap. 7</a>. Con la cartera de auto individual, 500 pólizas con <span class="math">q=0{,}10</span> y severidad gamma dan desviación 12 550, algo menor que los 12 990 del modelo colectivo (que permite más de un siniestro por póliza). La aplicación a una aseguradora está en <a href="https://aaramirez.github.io/actuaria/temario.html" target="_blank" rel="noopener">Ciencia de datos actuariales</a> y <a href="https://aaramirez.github.io/mate-matematica-actuarial/temario.html" target="_blank" rel="noopener">Matemática actuarial</a>.</p></div></section>
+<section><h2>Ejercicios</h2><div class="ejercicio" id="tr04-ejr-1"><p class="enunciado-t"><b>Ejercicio 4.1</b> <span class="nivel" aria-label="Dificultad 1 de 3">★☆☆</span></p><p>Una póliza paga 5 000 con probabilidad 0,08. Calcula <span class="math">E[X]</span>, <span class="math">\operatorname{Var}X</span> y el sesgo.</p></div><details class="pista"><summary>Pista</summary><p>Aquí <span class="math">B</span> es constante: <span class="math">\operatorname{Var}B=0</span>.</p></details><details class="solucion"><summary>Solución</summary><p><span class="math">E=400</span>; <span class="math">\operatorname{Var}=0{,}08\cdot0{,}92\cdot5\,000^2=1\,840\,000</span> (desviación <span class="math">1\,356{,}47</span>). <span class="math">\mu_3=q(1-q)(1-2q)b^3=0{,}08\cdot0{,}92\cdot0{,}84\cdot1{,}25\cdot10^{11}=7{,}73\cdot10^9</span>; sesgo <span class="math">=\mu_3/\sigma^3=3{,}10</span>.</p></details><div class="ejercicio" id="tr04-ejr-2"><p class="enunciado-t"><b>Ejercicio 4.2</b> <span class="nivel" aria-label="Dificultad 1 de 3">★☆☆</span></p><p>Comprueba con la tabla de la clase de 40 000 que <span class="math">\operatorname{Var}X=76\cdot10^6</span> y calcula cuánto aporta a la varianza del grupo.</p></div><details class="pista"><summary>Pista</summary><p><span class="math">q(1-q)b^2</span> con <span class="math">q=0{,}05</span> y 5 conductores.</p></details><details class="solucion"><summary>Solución</summary><p><span class="math">0{,}05\cdot0{,}95\cdot40\,000^2=76\cdot10^6</span>. Cinco pólizas aportan <span class="math">380\cdot10^6</span> de <span class="math">525{,}8\cdot10^6</span>, el 72 %.</p></details><div class="ejercicio" id="tr04-ejr-3"><p class="enunciado-t"><b>Ejercicio 4.3</b> <span class="nivel" aria-label="Dificultad 2 de 3">★★☆</span></p><p>Calcula por convolución la distribución de la suma de dos pólizas independientes: <span class="math">A</span> paga 10 000 con probabilidad 0,02 y <span class="math">B</span> paga 20 000 con probabilidad 0,03. Verifica con la generatriz.</p></div><details class="pista"><summary>Pista</summary><p>Cuatro combinaciones, o multiplica <span class="math">(0{,}98+0{,}02z)(0{,}97+0{,}03z^2)</span>.</p></details><details class="solucion"><summary>Solución</summary><p><span class="math">P(0)=0{,}9506</span>, <span class="math">P(10\,000)=0{,}0194</span>, <span class="math">P(20\,000)=0{,}0294</span>, <span class="math">P(30\,000)=0{,}0006</span>; suman 1. La media es <span class="math">10\,000\cdot(0{,}0194+2\cdot0{,}0294+3\cdot0{,}0006)=800=200+600</span>.</p></details><div class="ejercicio" id="tr04-ejr-4"><p class="enunciado-t"><b>Ejercicio 4.4</b> <span class="nivel" aria-label="Dificultad 2 de 3">★★☆</span></p><p>Demuestra que si <span class="math">X_1,\dots,X_n</span> son independientes y cada una tiene tercer momento, el tercer momento central de la suma es la suma de los terceros momentos centrales.</p></div><details class="pista"><summary>Pista</summary><p>Usa <span class="math">\ln M_S=\sum\ln M_{X_i}</span>, o desarrolla <span class="math">(\sum (X_i-\mu_i))^3</span>.</p></details><details class="solucion"><summary>Solución</summary><p>Con <span class="math">Y_i=X_i-\mu_i</span> (media 0 e independientes), <span class="math">\bigl(\sum Y_i\bigr)^3=\sum_{i,j,k}Y_iY_jY_k</span>. Si algún índice aparece exactamente una vez, el factor correspondiente tiene esperanza 0 y por independencia se anula el término. Solo sobreviven <span class="math">i=j=k</span>: <span class="math">E\bigl[(\sum Y_i)^3\bigr]=\sum E[Y_i^3]</span>.</p></details><div class="ejercicio" id="tr04-ejr-5"><p class="enunciado-t"><b>Ejercicio 4.5</b> <span class="nivel" aria-label="Dificultad 2 de 3">★★☆</span></p><p>Para dos pólizas de auto como en <a class="ref" href="#tr04-dos-autos">Ejemplo 4.9</a>, calcula <span class="math">P(S&gt;3\,000)</span>.</p></div><details class="pista"><summary>Pista</summary><p><span class="math">P(S&gt;x)=1-F_S(x)</span>.</p></details><details class="solucion"><summary>Solución</summary><p><span class="math">F_S(3\,000)=0{,}81+0{,}18F_1(3\,000)+0{,}01F_2(3\,000)=0{,}9792</span>, así que <span class="math">P(S&gt;3\,000)=0{,}0208</span>. Casi todo viene de un solo siniestro grande: <span class="math">0{,}18\cdot P(B&gt;3\,000)=0{,}0165</span>.</p></details><div class="ejercicio" id="tr04-ejr-6"><p class="enunciado-t"><b>Ejercicio 4.6</b> <span class="nivel" aria-label="Dificultad 2 de 3">★★☆</span></p><p>¿Cuántas réplicas <span class="math">k</span> del grupo hacen falta para que la cota de Berry-Esseen sea menor que 0,05?</p></div><details class="pista"><summary>Pista</summary><p>La cota es <span class="math">0{,}56\,L_{30}/\sqrt k</span> con <span class="math">L_{30}=1{,}346</span>.</p></details><details class="solucion"><summary>Solución</summary><p><span class="math">0{,}754/\sqrt k&lt;0{,}05</span> da <span class="math">\sqrt k&gt;15{,}08</span>, <span class="math">k\ge228</span>: unas 6 840 pólizas. El error real a 3 000 pólizas ya es <span class="math">0{,}018</span>: la cota es conservadora.</p></details><div class="ejercicio" id="tr04-ejr-7"><p class="enunciado-t"><b>Ejercicio 4.7</b> <span class="nivel" aria-label="Dificultad 3 de 3">★★★</span></p><p>Sea <span class="math">S</span> la suma de <span class="math">n</span> pólizas iguales que pagan <span class="math">b</span> con probabilidad <span class="math">q=c/n</span>. Demuestra que, cuando <span class="math">n\to\infty</span> con <span class="math">c</span> fijo, <span class="math">S/b</span> tiende a una Poisson de media <span class="math">c</span>.</p></div><details class="pista"><summary>Pista</summary><p>Estudia <span class="math">P_{S/b}(z)=\bigl(1+c(z-1)/n\bigr)^n</span>.</p></details><details class="solucion"><summary>Solución</summary><p><span class="math">S/b\sim</span> Binomial(<span class="math">n,c/n</span>) con generatriz <span class="math">(1-c/n+cz/n)^n=(1+c(z-1)/n)^n\to e^{c(z-1)}</span>, que es la generatriz de una Poisson(<span class="math">c</span>); la convergencia de generatrices en <span class="math">[0,1]</span> implica la de las probabilidades. Es el puente al modelo colectivo.</p></details><div class="ejercicio" id="tr04-ejr-8"><p class="enunciado-t"><b>Ejercicio 4.8</b> <span class="nivel" aria-label="Dificultad 3 de 3">★★★</span></p><p>Demuestra que si las <span class="math">X_i</span> son independientes, iguales y con sesgo <span class="math">\gamma_1</span>, el sesgo de la suma es <span class="math">\gamma_1/\sqrt n</span>. Comprueba con el grupo replicado.</p></div><details class="pista"><summary>Pista</summary><p>El tercer momento central suma y la desviación crece con <span class="math">\sqrt n</span>.</p></details><details class="solucion"><summary>Solución</summary><p><span class="math">\mu_3(S)=n\mu_3</span> y <span class="math">\sigma_S^3=n^{3/2}\sigma^3</span>, así que <span class="math">\gamma_S=\gamma_1/\sqrt n</span>. Para el grupo replicado <span class="math">k</span> veces, <span class="math">1{,}34/\sqrt{100}=0{,}134</span>, el sesgo de 3 000 pólizas de la tabla.</p></details></section>
+<section><h2>Con la IA</h2><div class="prompt"><div class="prompt-title"><span class="tag">Prompt para la IA</span><h3>Revisa mi cartera individual</h3></div><div class="code-copia"><pre><code>Te paso una lista de pólizas (número, probabilidad de siniestro y monto). Calcula la media, la varianza, el sesgo y la distribución exacta por convolución con código de Python que yo pueda correr, y compara el cuantil 99 % con el de la normal. Explícame qué pólizas aportan más varianza y en cuántos percentiles te equivocarías si usaras la normal.</code></pre><button type="button" class="copiar copiar-todo">Copiar</button></div></div></section>
+<section><h2>La idea clave</h2><div class="prose"><p>La pérdida de una póliza es una mezcla: cero con probabilidad <span class="math">1-q</span> y, si hay siniestro, una severidad. El total de una cartera se calcula por convolución, o multiplicando generatrices, y la media, la varianza y el tercer momento central se suman. La aproximación normal es buena en el centro de carteras grandes, pero con pérdidas sesgadas subestima la cola: en el grupo de 30, dice 72 344 donde hacen falta 90 000.</p><p><i>El total de una cartera se calcula por convolución, y la normal subestima la cola cuando las pérdidas son sesgadas.</i></p></div></section>
+<section><h2>Pruébate</h2><div class="quiz"><h3>Pruébate</h3><details><summary>¿Qué es un átomo en la distribución de una pérdida?</summary><p>Un punto con probabilidad positiva: aquí el cero, con <span class="math">1-q</span>.</p></details><details><summary>¿Cuáles son las dos partes de <span class="math">\operatorname{Var}X</span>?</summary><p><span class="math">q\operatorname{Var}B</span> (el monto) y <span class="math">q(1-q)E[B]^2</span> (si habrá siniestro).</p></details><details><summary>¿Qué generatriz tiene la suma de independientes?</summary><p>El producto de las generatrices.</p></details><details><summary>¿Cómo se calcula la convolución de dos discretas?</summary><p>Sumando <span class="math">p_X(s-y)p_Y(y)</span> sobre todos los <span class="math">y</span>.</p></details><details><summary>¿Qué acota Berry-Esseen?</summary><p>La distancia máxima entre la distribución de la suma tipificada y la normal.</p></details><details><summary>¿Dónde falla más la normal en una cartera sesgada?</summary><p>En la cola derecha, donde dice que hay menos riesgo del que hay.</p></details></div></section>
+<section><h2>Para investigar</h2><div class="investiga"><h3>Para investigar</h3><p class="hint">Estas preguntas no se responden en el capítulo: búscalas por tu cuenta.</p><ol><li>¿Qué es la recursión de De Pril y en qué se diferencia de convolucionar póliza por póliza?<small>Pista: busca «De Pril recursion individual risk model».</small></li><li>¿Qué es la expansión de Edgeworth y cómo corrige el sesgo de la aproximación normal?<small>Pista: busca «Edgeworth expansion skewness».</small></li><li>¿Qué es una tabla de mortalidad y de dónde salen las probabilidades <span class="math">q</span> de un seguro de vida?<small>Pista: busca «life table q_x actuarial».</small></li><li>¿Qué pasa con la suma cuando las pólizas no son independientes, por ejemplo en una epidemia?<small>Pista: busca «dependent risks comonotonicity».</small></li></ol></div></section>
+<section><h2>Para saber más</h2><div class="vids"><span>Para saber más</span><a class="vid" href="https://aaramirez.github.io/mate-probabilidad/11-transformaciones-y-sumas.html" target="_blank" rel="noopener">Probabilidad: transformaciones y sumas <small>la convolución desde el principio</small></a><a class="vid" href="https://aaramirez.github.io/mate-probabilidades-avanzadas/08-teorema-central-del-limite.html" target="_blank" rel="noopener">Probabilidades avanzadas: teorema central del límite <small>las condiciones de Lindeberg y Lyapunov</small></a><a class="vid" href="https://en.wikipedia.org/wiki/Convolution_of_probability_distributions" target="_blank" rel="noopener">Convolution of probability distributions (Wikipedia) <small>definiciones y ejemplos, en inglés</small></a><a class="vid" href="https://en.wikipedia.org/wiki/Probability-generating_function" target="_blank" rel="noopener">Probability-generating function (Wikipedia) <small>propiedades de la generatriz, en inglés</small></a><a class="vid" href="https://en.wikipedia.org/wiki/Berry%E2%80%93Esseen_theorem" target="_blank" rel="noopener">Berry-Esseen theorem (Wikipedia) <small>el enunciado y las constantes conocidas, en inglés</small></a><a class="vid" href="https://numpy.org/doc/stable/reference/generated/numpy.convolve.html" target="_blank" rel="noopener">NumPy: convolve <small>la función de la práctica</small></a></div></section>
+<label class="got"><input type="checkbox" id="got"> Lo tengo claro</label>
+<nav class="pager" id="pager" aria-label="Capítulo anterior y siguiente"></nav>
+</main>
+</div>
+<footer><span>Generado, editado y curado por <a href="https://www.linkedin.com/in/alexander-ramirez-morales/" target="_blank" rel="noopener">Alexander A. Ramírez M.</a></span><span>El contenido se comparte bajo la licencia <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" target="_blank" rel="noopener">CC BY-SA 4.0, Atribución/Reconocimiento-CompartirIgual 4.0 Internacional</a>.</span><span>© 2002–<span data-anio>2026</span> Alexander A. Ramírez M. · <a href="https://www.linkedin.com/in/alexander-ramirez-morales/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/aaramirez" target="_blank" rel="noopener">GitHub</a></span><script>document.querySelectorAll('[data-anio]').forEach(function (e) { e.textContent = new Date().getFullYear(); });</script></footer>
+</div>
+<script src="assets/lab.js"></script>
+<script>
+(function(){
+  function mulberry32(a){return function(){a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;};}
+  const nuevaSemilla=s=>(Math.imul(s,1103515245)+12345>>>0)%100000;
+  const agrupa=e=>e.replace(/\B(?=(\d{3})+(?!\d))/g,'\u00a0');
+  const coma=(v,d)=>{if(!isFinite(v))return '∞';let r=v.toFixed(d===undefined?0:d);if(/^-0[.]?0*$/.test(r))r=r.slice(1);const neg=r[0]==='-';if(neg)r=r.slice(1);const q=r.split('.');return (neg?'−':'')+agrupa(q[0])+(q[1]?','+q[1]:'');};
+  const {$,tok,canvasWidget}=window.Lab;
+  const cssv=n=>tok(n);
+  function texto(ctx,t,x,y,col,al,base,px,neg){ctx.font=(neg?'700 ':'500 ')+(px||11)+'px '+tok('--f-body');ctx.fillStyle=col||tok('--ink');ctx.textAlign=al||'left';ctx.textBaseline=base||'top';ctx.fillText(t,x,y);}
+  function ticks(a,b,n){const raw=(b-a)/n,m=Math.pow(10,Math.floor(Math.log10(raw))),f=raw/m,s=(f<1.5?1:f<3.5?2:f<7.5?5:10)*m,out=[];for(let v=Math.ceil(a/s-1e-9)*s;v<=b+1e-9;v+=s)out.push(Math.abs(v)<1e-12?0:v);return out;}
+  // marco de ejes: o={x0,x1,y0,y1,titulo,xt,yt,fx,fy,l}
+  function marco(ctx,w,h,o){const l=o.l||46,r=o.r||10,t=o.t||24,b=o.b||22,pw=w-l-r,ph=h-t-b;
+    const X=x=>l+(x-o.x0)/(o.x1-o.x0)*pw,Y=y=>t+ph-(y-o.y0)/(o.y1-o.y0)*ph;
+    ctx.clearRect(0,0,w,h);ctx.lineWidth=1;ctx.strokeStyle=tok('--grid');ctx.font='11px '+tok('--f-mono');ctx.fillStyle=tok('--muted');
+    ctx.textAlign='right';ctx.textBaseline='middle';
+    for(const v of (o.yt||ticks(o.y0,o.y1,o.ny||4))){ctx.beginPath();ctx.moveTo(l,Y(v));ctx.lineTo(l+pw,Y(v));ctx.stroke();ctx.fillText((o.fy||(q=>coma(q,0)))(v),l-4,Y(v));}
+    ctx.textAlign='center';ctx.textBaseline='top';
+    for(const v of (o.xt||ticks(o.x0,o.x1,w<420?4:6))){ctx.beginPath();ctx.moveTo(X(v),t);ctx.lineTo(X(v),t+ph);ctx.stroke();ctx.fillText((o.fx||(q=>coma(q,0)))(v),X(v),t+ph+4);}
+    ctx.strokeStyle=tok('--muted');ctx.lineWidth=1.2;ctx.beginPath();ctx.moveTo(l,t+ph);ctx.lineTo(l+pw,t+ph);ctx.moveTo(l,t);ctx.lineTo(l,t+ph);ctx.stroke();
+    if(o.titulo)texto(ctx,o.titulo,2,3,tok('--ink'),'left','top',12,true);
+    return {X,Y,l,t,pw,ph,w,h,clip(){ctx.save();ctx.beginPath();ctx.rect(l,t,pw,ph);ctx.clip();}};}
+  function linea(ctx,F,xs,ys,col,lw,dash){F.clip();ctx.strokeStyle=col;ctx.lineWidth=lw||2;ctx.setLineDash(dash||[]);ctx.lineJoin='round';ctx.beginPath();let pen=false;
+    for(let i=0;i<ys.length;i++){if(!isFinite(ys[i])){pen=false;continue;}const px=F.X(xs[i]),py=F.Y(ys[i]);pen?ctx.lineTo(px,py):ctx.moveTo(px,py);pen=true;}ctx.stroke();ctx.setLineDash([]);ctx.restore();}
+  function vertical(ctx,F,x,col,rot,der,pos,dash){ctx.save();ctx.strokeStyle=col;ctx.lineWidth=1.8;ctx.setLineDash(dash||[5,4]);ctx.beginPath();ctx.moveTo(F.X(x),F.t);ctx.lineTo(F.X(x),F.t+F.ph);ctx.stroke();ctx.restore();
+    if(rot)texto(ctx,rot,F.X(x)+(der?-4:4),F.t+(pos||2),col,der?'right':'left','top',11,true);}
+  function punto(ctx,x,y,col,r){ctx.fillStyle=col;ctx.beginPath();ctx.arc(x,y,r||4.5,0,6.2832);ctx.fill();}
+  let q=0.1,m=1500,k=2,semilla=2026,SIM=[];
+  // F de una gamma de forma entera k y escala m/k
+  const Fg=x=>{if(x<=0)return 0;const z=x*k/m;let t=1,s=1;for(let j=1;j<k;j++){t*=z/j;s+=t;}return 1-Math.exp(-z)*s;};
+  function simula(){const g=mulberry32(semilla),th=m/k;SIM=[];for(let i=0;i<10000;i++){let x=0;if(g()<q){let p=1;for(let j=0;j<k;j++)p*=1-g();x=-th*Math.log(p);}SIM.push(x);}SIM.sort((a,b)=>a-b);}
+  const c1=$('#tr4a-c1'),c2=$('#tr4a-c2');
+  const d1=canvasWidget(c1,w=>w<520?0.78:0.66,(ctx,w,h)=>{const top=Math.max(4000,m*3.5);const F=marco(ctx,w,h,{x0:-top*0.05,x1:top,y0:0,y1:1.05,titulo:'P(X ≤ x)',l:34,fy:v=>coma(v,1),yt:[0,0.2,0.4,0.6,0.8,1],fx:v=>coma(v/1000,1)+'k'});
+    linea(ctx,F,[-top*0.05,0],[0,0],tok('--accent'),3);linea(ctx,F,[0,0],[0,1-q],tok('--warm'),3,[5,4]);
+    const xs=[],ys=[],zs=[];let j=0;for(let i=0;i<=200;i++){const x=top*i/200;xs.push(x);ys.push(1-q+q*Fg(x));while(j<SIM.length&&SIM[j]<=x)j++;zs.push(j/SIM.length);}
+    linea(ctx,F,xs,zs,tok('--c-tra'),2,[3,3]);linea(ctx,F,xs,ys,tok('--accent'),2.4);punto(ctx,F.X(0),F.Y(1-q),tok('--accent'),5);
+    texto(ctx,'salto '+coma(1-q,2),F.X(0)+8,F.Y((1-q)/2),tok('--warm'),'left','middle',11,true);});
+  const d2=canvasWidget(c2,w=>w<520?0.78:0.66,(ctx,w,h)=>{const vb=m*m/k;const top=Math.max(1e-9,(vb+m*m/4)*1.05);const F=marco(ctx,w,h,{x0:0,x1:1,y0:0,y1:top/1e6,titulo:'Var X (millones) según q',l:38,fx:v=>coma(v,1),xt:[0,0.2,0.4,0.6,0.8,1],fy:v=>coma(v,top<3e6?1:0)});
+    const xs=[],a=[],b=[],t=[];for(let i=0;i<=100;i++){const x=i/100;xs.push(x);a.push(x*vb/1e6);b.push(x*(1-x)*m*m/1e6);t.push((x*vb+x*(1-x)*m*m)/1e6);}
+    linea(ctx,F,xs,a,tok('--good'),2);linea(ctx,F,xs,b,tok('--warm'),2);linea(ctx,F,xs,t,tok('--accent'),2.6);vertical(ctx,F,q,tok('--ink'),'q',false,2);punto(ctx,F.X(q),F.Y((q*vb+q*(1-q)*m*m)/1e6),tok('--accent'),5);});
+  function leer(){$('#tr4a-q-o').textContent=coma(q,2);$('#tr4a-m-o').textContent=coma(m,0);$('#tr4a-k-o').textContent=k;
+    const vb=m*m/k,E=q*m,V=q*vb+q*(1-q)*m*m,mu3=q*(k*(k+1)*(k+2)*Math.pow(m/k,3))-3*E*q*(k*(k+1)*Math.pow(m/k,2))+2*E*E*E,sk=V>0?mu3/Math.pow(V,1.5):NaN;
+    const em=SIM.reduce((a,b)=>a+b,0)/SIM.length,ev=SIM.reduce((a,b)=>a+(b-em)*(b-em),0)/(SIM.length-1);
+    let s='<span class="big">E[X] = q·E[B] = '+coma(E,2)+' · desviación = '+coma(Math.sqrt(V),2)+'</span>';
+    s+='<span>Var X = q·Var B + q(1−q)·E[B]² = '+coma(q*vb,0)+' + '+coma(q*(1-q)*m*m,0)+' = '+coma(V,0)+'.</span>';
+    s+='<span>Sesgo = '+(V>0?coma(sk,3):'—')+' · átomo en 0: '+coma(1-q,2)+' · simulación (semilla '+semilla+'): media '+coma(em,2)+', desviación '+coma(Math.sqrt(ev),2)+'.</span>';
+    if(V>0){const parte=q*(1-q)*m*m/V;s+='<span'+(parte>=0.75?' class="warn"':'')+'>El '+coma(100*parte,1)+' % de la varianza viene de no saber si habrá siniestro'+(sk>3?', y el sesgo es grande':'')+'.</span>';}
+    $('#tr4a-out').innerHTML=s;d1();d2();}
+  function todo(){simula();leer();}
+  $('#tr4a-q').addEventListener('input',e=>{q=+e.target.value;todo();});
+  $('#tr4a-m').addEventListener('input',e=>{m=+e.target.value;todo();});
+  $('#tr4a-k').addEventListener('input',e=>{k=+e.target.value;todo();});
+  $('#tr4a-sem').addEventListener('click',()=>{semilla=nuevaSemilla(semilla);todo();});
+  todo();
+})();
+</script>
+<script>
+(function(){
+  function mulberry32(a){return function(){a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;};}
+  const nuevaSemilla=s=>(Math.imul(s,1103515245)+12345>>>0)%100000;
+  const agrupa=e=>e.replace(/\B(?=(\d{3})+(?!\d))/g,'\u00a0');
+  const coma=(v,d)=>{if(!isFinite(v))return '∞';let r=v.toFixed(d===undefined?0:d);if(/^-0[.]?0*$/.test(r))r=r.slice(1);const neg=r[0]==='-';if(neg)r=r.slice(1);const q=r.split('.');return (neg?'−':'')+agrupa(q[0])+(q[1]?','+q[1]:'');};
+  const {$,tok,canvasWidget}=window.Lab;
+  const cssv=n=>tok(n);
+  function texto(ctx,t,x,y,col,al,base,px,neg){ctx.font=(neg?'700 ':'500 ')+(px||11)+'px '+tok('--f-body');ctx.fillStyle=col||tok('--ink');ctx.textAlign=al||'left';ctx.textBaseline=base||'top';ctx.fillText(t,x,y);}
+  function ticks(a,b,n){const raw=(b-a)/n,m=Math.pow(10,Math.floor(Math.log10(raw))),f=raw/m,s=(f<1.5?1:f<3.5?2:f<7.5?5:10)*m,out=[];for(let v=Math.ceil(a/s-1e-9)*s;v<=b+1e-9;v+=s)out.push(Math.abs(v)<1e-12?0:v);return out;}
+  // marco de ejes: o={x0,x1,y0,y1,titulo,xt,yt,fx,fy,l}
+  function marco(ctx,w,h,o){const l=o.l||46,r=o.r||10,t=o.t||24,b=o.b||22,pw=w-l-r,ph=h-t-b;
+    const X=x=>l+(x-o.x0)/(o.x1-o.x0)*pw,Y=y=>t+ph-(y-o.y0)/(o.y1-o.y0)*ph;
+    ctx.clearRect(0,0,w,h);ctx.lineWidth=1;ctx.strokeStyle=tok('--grid');ctx.font='11px '+tok('--f-mono');ctx.fillStyle=tok('--muted');
+    ctx.textAlign='right';ctx.textBaseline='middle';
+    for(const v of (o.yt||ticks(o.y0,o.y1,o.ny||4))){ctx.beginPath();ctx.moveTo(l,Y(v));ctx.lineTo(l+pw,Y(v));ctx.stroke();ctx.fillText((o.fy||(q=>coma(q,0)))(v),l-4,Y(v));}
+    ctx.textAlign='center';ctx.textBaseline='top';
+    for(const v of (o.xt||ticks(o.x0,o.x1,w<420?4:6))){ctx.beginPath();ctx.moveTo(X(v),t);ctx.lineTo(X(v),t+ph);ctx.stroke();ctx.fillText((o.fx||(q=>coma(q,0)))(v),X(v),t+ph+4);}
+    ctx.strokeStyle=tok('--muted');ctx.lineWidth=1.2;ctx.beginPath();ctx.moveTo(l,t+ph);ctx.lineTo(l+pw,t+ph);ctx.moveTo(l,t);ctx.lineTo(l,t+ph);ctx.stroke();
+    if(o.titulo)texto(ctx,o.titulo,2,3,tok('--ink'),'left','top',12,true);
+    return {X,Y,l,t,pw,ph,w,h,clip(){ctx.save();ctx.beginPath();ctx.rect(l,t,pw,ph);ctx.clip();}};}
+  function linea(ctx,F,xs,ys,col,lw,dash){F.clip();ctx.strokeStyle=col;ctx.lineWidth=lw||2;ctx.setLineDash(dash||[]);ctx.lineJoin='round';ctx.beginPath();let pen=false;
+    for(let i=0;i<ys.length;i++){if(!isFinite(ys[i])){pen=false;continue;}const px=F.X(xs[i]),py=F.Y(ys[i]);pen?ctx.lineTo(px,py):ctx.moveTo(px,py);pen=true;}ctx.stroke();ctx.setLineDash([]);ctx.restore();}
+  function vertical(ctx,F,x,col,rot,der,pos,dash){ctx.save();ctx.strokeStyle=col;ctx.lineWidth=1.8;ctx.setLineDash(dash||[5,4]);ctx.beginPath();ctx.moveTo(F.X(x),F.t);ctx.lineTo(F.X(x),F.t+F.ph);ctx.stroke();ctx.restore();
+    if(rot)texto(ctx,rot,F.X(x)+(der?-4:4),F.t+(pos||2),col,der?'right':'left','top',11,true);}
+  function punto(ctx,x,y,col,r){ctx.fillStyle=col;ctx.beginPath();ctx.arc(x,y,r||4.5,0,6.2832);ctx.fill();}
+  // diez pólizas del seguro de grupo: 5 de 10 000, 3 de 20 000, 2 de 40 000 (en unidades de 10 000)
+  const POL=[[0.02,1],[0.02,1],[0.02,1],[0.02,1],[0.02,1],[0.03,2],[0.03,2],[0.03,2],[0.05,4],[0.05,4]];
+  let f=1,n=0;
+  const conv=(g,p)=>{const r=new Array(g.length+p[1]).fill(0);for(let i=0;i<g.length;i++){r[i]+=g[i]*(1-p[0]*f);r[i+p[1]]+=g[i]*p[0]*f;}return r;};
+  const hasta=k=>{let g=[1];for(let i=0;i<k;i++)g=conv(g,POL[i]);return g;};
+  const c1=$('#tr4b-c1'),c2=$('#tr4b-c2');
+  const d1=canvasWidget(c1,w=>w<520?0.6:0.66,(ctx,w,h)=>{const i=Math.min(n,9),p=POL[i],q=p[0]*f;const F=marco(ctx,w,h,{x0:-1,x1:5,y0:0,y1:1.05,titulo:n<10?'Siguiente: póliza '+(n+1):'Última añadida: póliza 10',l:34,fy:v=>coma(v,1),yt:[0,0.5,1],xt:[0,1,2,4],fx:v=>v?coma(v*10,0)+'k':'0'});
+    {[[0,1-q],[p[1],q]].forEach(([x,pr])=>{ctx.fillStyle=tok('--warm');ctx.globalAlpha=.8;ctx.fillRect(F.X(x)-11,F.Y(pr),22,F.Y(0)-F.Y(pr));ctx.globalAlpha=1;texto(ctx,coma(pr,2),F.X(x),F.Y(pr)-14,tok('--ink'),'center','top',11,true);});}});
+  const d2=canvasWidget(c2,w=>w<520?0.7:0.66,(ctx,w,h)=>{const g=hasta(n),ant=n>0?hasta(n-1):[1];let top=0;g.forEach(v=>top=Math.max(top,v));const F=marco(ctx,w,h,{x0:-0.7,x1:12.7,y0:0,y1:top*1.15,titulo:'Total de '+n+' pólizas',l:34,fy:v=>coma(v,2),xt:[0,2,4,6,8,10,12],fx:v=>v?coma(v*10,0)+'k':'0'});
+    const bw=Math.max(4,F.pw/15*0.7);[[ant,'--warm',.25],[g,'--accent',.85]].forEach(([d,col,a])=>{ctx.fillStyle=tok(col);ctx.globalAlpha=a;for(let i=0;i<d.length&&i<=12;i++)ctx.fillRect(F.X(i)-bw/2,F.Y(d[i]),bw,F.Y(0)-F.Y(d[i]));ctx.globalAlpha=1;});});
+  function leer(){$('#tr4b-f-o').textContent='×'+f;const g=hasta(n);let E=0,E2=0;g.forEach((v,i)=>{E+=v*i*1e4;E2+=v*i*i*1e8;});
+    let ev=0,vv=0;for(let i=0;i<n;i++){const q=POL[i][0]*f,b=POL[i][1]*1e4;ev+=q*b;vv+=q*(1-q)*b*b;}
+    let s='<span class="big">'+n+' de 10 pólizas · P(S = 0) = '+coma(g[0],4)+'</span>';
+    s+='<span>E[S] = '+coma(E,2)+' (suma de las q·b: '+coma(ev,2)+') · desviación = '+coma(Math.sqrt(Math.max(E2-E*E,0)),2)+' (raíz de la suma de varianzas: '+coma(Math.sqrt(vv),2)+').</span>';
+    let p4=0;g.forEach((v,i)=>{if(i>4)p4+=v;});
+    s+='<span>P(S &gt; 40 000) = '+coma(p4,4)+'. La convolución con la póliza k mezcla la distribución anterior (peso 1−q) con una copia corrida en el monto de la póliza (peso q).</span>';
+    if(n===10)s+='<span class="ok">Las diez: E[S] = '+coma(ev,0)+' con q×'+f+'.</span>';
+    $('#tr4b-out').innerHTML=s;$('#tr4b-mas').disabled=n>=10;d1();d2();}
+  $('#tr4b-f').addEventListener('input',e=>{f=+e.target.value;leer();});
+  $('#tr4b-mas').addEventListener('click',()=>{if(n<10)n++;leer();});
+  $('#tr4b-todas').addEventListener('click',()=>{n=10;leer();});
+  $('#tr4b-ini').addEventListener('click',()=>{n=0;leer();});
+  leer();
+})();
+</script>
+<script>
+(function(){
+  function mulberry32(a){return function(){a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;};}
+  const nuevaSemilla=s=>(Math.imul(s,1103515245)+12345>>>0)%100000;
+  const agrupa=e=>e.replace(/\B(?=(\d{3})+(?!\d))/g,'\u00a0');
+  const coma=(v,d)=>{if(!isFinite(v))return '∞';let r=v.toFixed(d===undefined?0:d);if(/^-0[.]?0*$/.test(r))r=r.slice(1);const neg=r[0]==='-';if(neg)r=r.slice(1);const q=r.split('.');return (neg?'−':'')+agrupa(q[0])+(q[1]?','+q[1]:'');};
+  const {$,tok,canvasWidget}=window.Lab;
+  const cssv=n=>tok(n);
+  function texto(ctx,t,x,y,col,al,base,px,neg){ctx.font=(neg?'700 ':'500 ')+(px||11)+'px '+tok('--f-body');ctx.fillStyle=col||tok('--ink');ctx.textAlign=al||'left';ctx.textBaseline=base||'top';ctx.fillText(t,x,y);}
+  function ticks(a,b,n){const raw=(b-a)/n,m=Math.pow(10,Math.floor(Math.log10(raw))),f=raw/m,s=(f<1.5?1:f<3.5?2:f<7.5?5:10)*m,out=[];for(let v=Math.ceil(a/s-1e-9)*s;v<=b+1e-9;v+=s)out.push(Math.abs(v)<1e-12?0:v);return out;}
+  // marco de ejes: o={x0,x1,y0,y1,titulo,xt,yt,fx,fy,l}
+  function marco(ctx,w,h,o){const l=o.l||46,r=o.r||10,t=o.t||24,b=o.b||22,pw=w-l-r,ph=h-t-b;
+    const X=x=>l+(x-o.x0)/(o.x1-o.x0)*pw,Y=y=>t+ph-(y-o.y0)/(o.y1-o.y0)*ph;
+    ctx.clearRect(0,0,w,h);ctx.lineWidth=1;ctx.strokeStyle=tok('--grid');ctx.font='11px '+tok('--f-mono');ctx.fillStyle=tok('--muted');
+    ctx.textAlign='right';ctx.textBaseline='middle';
+    for(const v of (o.yt||ticks(o.y0,o.y1,o.ny||4))){ctx.beginPath();ctx.moveTo(l,Y(v));ctx.lineTo(l+pw,Y(v));ctx.stroke();ctx.fillText((o.fy||(q=>coma(q,0)))(v),l-4,Y(v));}
+    ctx.textAlign='center';ctx.textBaseline='top';
+    for(const v of (o.xt||ticks(o.x0,o.x1,w<420?4:6))){ctx.beginPath();ctx.moveTo(X(v),t);ctx.lineTo(X(v),t+ph);ctx.stroke();ctx.fillText((o.fx||(q=>coma(q,0)))(v),X(v),t+ph+4);}
+    ctx.strokeStyle=tok('--muted');ctx.lineWidth=1.2;ctx.beginPath();ctx.moveTo(l,t+ph);ctx.lineTo(l+pw,t+ph);ctx.moveTo(l,t);ctx.lineTo(l,t+ph);ctx.stroke();
+    if(o.titulo)texto(ctx,o.titulo,2,3,tok('--ink'),'left','top',12,true);
+    return {X,Y,l,t,pw,ph,w,h,clip(){ctx.save();ctx.beginPath();ctx.rect(l,t,pw,ph);ctx.clip();}};}
+  function linea(ctx,F,xs,ys,col,lw,dash){F.clip();ctx.strokeStyle=col;ctx.lineWidth=lw||2;ctx.setLineDash(dash||[]);ctx.lineJoin='round';ctx.beginPath();let pen=false;
+    for(let i=0;i<ys.length;i++){if(!isFinite(ys[i])){pen=false;continue;}const px=F.X(xs[i]),py=F.Y(ys[i]);pen?ctx.lineTo(px,py):ctx.moveTo(px,py);pen=true;}ctx.stroke();ctx.setLineDash([]);ctx.restore();}
+  function vertical(ctx,F,x,col,rot,der,pos,dash){ctx.save();ctx.strokeStyle=col;ctx.lineWidth=1.8;ctx.setLineDash(dash||[5,4]);ctx.beginPath();ctx.moveTo(F.X(x),F.t);ctx.lineTo(F.X(x),F.t+F.ph);ctx.stroke();ctx.restore();
+    if(rot)texto(ctx,rot,F.X(x)+(der?-4:4),F.t+(pos||2),col,der?'right':'left','top',11,true);}
+  function punto(ctx,x,y,col,r){ctx.fillStyle=col;ctx.beginPath();ctx.arc(x,y,r||4.5,0,6.2832);ctx.fill();}
+  let n=2,listo=false;const sup=k=>String(k).replace(/./g,c=>'⁰¹²³⁴⁵⁶⁷⁸⁹'[+c]);
+  const P=[[0.02,1],[0.03,2],[0.05,4],[0.02,1],[0.03,2],[0.05,4]].map(a=>a.slice());
+  function formulario(){let s='';for(let i=0;i<n;i++){const q=[0.01,0.02,0.03,0.05,0.1,0.2,0.3,0.5];
+      s+='<label>póliza '+(i+1)+': q<select data-i="'+i+'" data-c="0">'+q.map(v=>'<option value="'+v+'"'+(v===P[i][0]?' selected':'')+'>'+coma(v,2)+'</option>').join('')+'</select></label><label>póliza '+(i+1)+': monto<select data-i="'+i+'" data-c="1">'+[1,2,3,4].map(v=>'<option value="'+v+'"'+(v===P[i][1]?' selected':'')+'>'+coma(v*10000,0)+'</option>').join('')+'</select></label>';}
+    $('#tr4c-pol').innerHTML=s;$('#tr4c-pol').querySelectorAll('select').forEach(el=>el.addEventListener('change',e=>{const t=e.target;P[+t.dataset.i][+t.dataset.c]=+t.value;leer();}));}
+  function producto(){let g=[1];for(let i=0;i<n;i++){const [q,b]=P[i],r=new Array(g.length+b).fill(0);g.forEach((v,j)=>{r[j]+=v*(1-q);r[j+b]+=v*q;});g=r;}return g;}
+  const c=$('#tr4c-c');
+  const dib=canvasWidget(c,w=>w<520?0.55:0.34,(ctx,w,h)=>{ctx.clearRect(0,0,w,h);if(!listo)return;const g=producto(),top=Math.max(...g)*1.12,m=g.length-1;
+    const F=marco(ctx,w,h,{x0:-0.6,x1:m+0.6,y0:0,y1:top,titulo:'coeficiente de z^s = P(S = s · 10 000)',l:36,fy:v=>coma(v,2),xt:m<=12?g.map((_,i)=>i):null,fx:v=>coma(v,0)});
+    const bw=Math.max(4,F.pw/(m+2)*0.7);ctx.fillStyle=tok('--accent');ctx.globalAlpha=.85;g.forEach((v,i)=>ctx.fillRect(F.X(i)-bw/2,F.Y(v),bw,F.Y(0)-F.Y(v)));ctx.globalAlpha=1;});
+  function leer(){$('#tr4c-n-o').textContent=n;
+    $('#tr4c-fac').textContent=Array.from({length:n},(_,i)=>'('+coma(1-P[i][0],2)+' + '+coma(P[i][0],2)+' z'+(P[i][1]>1?sup(P[i][1]):'')+')').join(' · ');
+    if(!listo){$('#tr4c-out').innerHTML='Apuesta antes: ¿qué total tiene la probabilidad más alta después de S = 0? Pulsa «Multiplicar».';c.style.display='none';return;}
+    c.style.display='';const g=producto();let s='<span class="big">P(S = 0) = '+coma(g[0],6)+'</span>';
+    s+='<span>Polinomio: '+g.map((v,i)=>v>5e-7?coma(v,6)+(i?' z'+(i>1?sup(i):''):''):null).filter(x=>x).join(' + ')+'</span>';
+    let G1=0,D1=0,D2=0,E=0,V=0;g.forEach((v,i)=>{G1+=v;D1+=v*i;D2+=v*i*(i-1);});for(let i=0;i<n;i++){const [q,b]=P[i];E+=q*b;V+=q*(1-q)*b*b;}
+    s+='<span>G(1) = '+coma(G1,6)+' (las probabilidades suman 1) · G′(1) = '+coma(D1,4)+' = Σ q·b = '+coma(E,4)+' (en decenas de miles).</span>';
+    s+='<span>G″(1) + G′(1) − G′(1)² = '+coma(D2+D1-D1*D1,4)+' = Σ q(1−q)b² = '+coma(V,4)+'.</span>';
+    $('#tr4c-out').innerHTML=s;dib();}
+  $('#tr4c-n').addEventListener('input',e=>{n=+e.target.value;formulario();leer();});
+  $('#tr4c-go').addEventListener('click',()=>{listo=true;leer();});
+  $('#tr4c-gr').addEventListener('click',()=>{n=2;P[0]=[0.02,1];P[1]=[0.03,2];$('#tr4c-n').value=2;listo=true;formulario();leer();});
+  formulario();leer();
+})();
+</script>
+<script>
+(function(){
+  function mulberry32(a){return function(){a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;};}
+  const nuevaSemilla=s=>(Math.imul(s,1103515245)+12345>>>0)%100000;
+  const agrupa=e=>e.replace(/\B(?=(\d{3})+(?!\d))/g,'\u00a0');
+  const coma=(v,d)=>{if(!isFinite(v))return '∞';let r=v.toFixed(d===undefined?0:d);if(/^-0[.]?0*$/.test(r))r=r.slice(1);const neg=r[0]==='-';if(neg)r=r.slice(1);const q=r.split('.');return (neg?'−':'')+agrupa(q[0])+(q[1]?','+q[1]:'');};
+  const {$,tok,canvasWidget}=window.Lab;
+  const cssv=n=>tok(n);
+  function texto(ctx,t,x,y,col,al,base,px,neg){ctx.font=(neg?'700 ':'500 ')+(px||11)+'px '+tok('--f-body');ctx.fillStyle=col||tok('--ink');ctx.textAlign=al||'left';ctx.textBaseline=base||'top';ctx.fillText(t,x,y);}
+  function ticks(a,b,n){const raw=(b-a)/n,m=Math.pow(10,Math.floor(Math.log10(raw))),f=raw/m,s=(f<1.5?1:f<3.5?2:f<7.5?5:10)*m,out=[];for(let v=Math.ceil(a/s-1e-9)*s;v<=b+1e-9;v+=s)out.push(Math.abs(v)<1e-12?0:v);return out;}
+  // marco de ejes: o={x0,x1,y0,y1,titulo,xt,yt,fx,fy,l}
+  function marco(ctx,w,h,o){const l=o.l||46,r=o.r||10,t=o.t||24,b=o.b||22,pw=w-l-r,ph=h-t-b;
+    const X=x=>l+(x-o.x0)/(o.x1-o.x0)*pw,Y=y=>t+ph-(y-o.y0)/(o.y1-o.y0)*ph;
+    ctx.clearRect(0,0,w,h);ctx.lineWidth=1;ctx.strokeStyle=tok('--grid');ctx.font='11px '+tok('--f-mono');ctx.fillStyle=tok('--muted');
+    ctx.textAlign='right';ctx.textBaseline='middle';
+    for(const v of (o.yt||ticks(o.y0,o.y1,o.ny||4))){ctx.beginPath();ctx.moveTo(l,Y(v));ctx.lineTo(l+pw,Y(v));ctx.stroke();ctx.fillText((o.fy||(q=>coma(q,0)))(v),l-4,Y(v));}
+    ctx.textAlign='center';ctx.textBaseline='top';
+    for(const v of (o.xt||ticks(o.x0,o.x1,w<420?4:6))){ctx.beginPath();ctx.moveTo(X(v),t);ctx.lineTo(X(v),t+ph);ctx.stroke();ctx.fillText((o.fx||(q=>coma(q,0)))(v),X(v),t+ph+4);}
+    ctx.strokeStyle=tok('--muted');ctx.lineWidth=1.2;ctx.beginPath();ctx.moveTo(l,t+ph);ctx.lineTo(l+pw,t+ph);ctx.moveTo(l,t);ctx.lineTo(l,t+ph);ctx.stroke();
+    if(o.titulo)texto(ctx,o.titulo,2,3,tok('--ink'),'left','top',12,true);
+    return {X,Y,l,t,pw,ph,w,h,clip(){ctx.save();ctx.beginPath();ctx.rect(l,t,pw,ph);ctx.clip();}};}
+  function linea(ctx,F,xs,ys,col,lw,dash){F.clip();ctx.strokeStyle=col;ctx.lineWidth=lw||2;ctx.setLineDash(dash||[]);ctx.lineJoin='round';ctx.beginPath();let pen=false;
+    for(let i=0;i<ys.length;i++){if(!isFinite(ys[i])){pen=false;continue;}const px=F.X(xs[i]),py=F.Y(ys[i]);pen?ctx.lineTo(px,py):ctx.moveTo(px,py);pen=true;}ctx.stroke();ctx.setLineDash([]);ctx.restore();}
+  function vertical(ctx,F,x,col,rot,der,pos,dash){ctx.save();ctx.strokeStyle=col;ctx.lineWidth=1.8;ctx.setLineDash(dash||[5,4]);ctx.beginPath();ctx.moveTo(F.X(x),F.t);ctx.lineTo(F.X(x),F.t+F.ph);ctx.stroke();ctx.restore();
+    if(rot)texto(ctx,rot,F.X(x)+(der?-4:4),F.t+(pos||2),col,der?'right':'left','top',11,true);}
+  function punto(ctx,x,y,col,r){ctx.fillStyle=col;ctx.beginPath();ctx.arc(x,y,r||4.5,0,6.2832);ctx.fill();}
+  const NIV=[0.8,0.9,0.95,0.99,0.995,0.999,0.9999,0.99999];
+  const CL=[[15,0.02,1],[10,0.03,2],[5,0.05,4]];let rep=1,cc=0,iA=3,CACHE={};
+  const erf=x=>{const t=1/(1+0.5*Math.abs(x));const y=t*Math.exp(-x*x-1.26551223+t*(1.00002368+t*(0.37409196+t*(0.09678418+t*(-0.18628806+t*(0.27886807+t*(-1.13520398+t*(1.48851587+t*(-0.82215223+t*0.17087277)))))))));return x>=0?1-y:y-1;};
+  const Phi=z=>0.5*(1+erf(z/Math.SQRT2));
+  function qnorm(p){let lo=-9,hi=9;for(let i=0;i<80;i++){const m=(lo+hi)/2;Phi(m)<p?lo=m:hi=m;}return (lo+hi)/2;}
+  function grupo(r){if(CACHE[r])return CACHE[r];let max=0;CL.forEach(c=>max+=c[0]*c[2]*r);const g=new Float64Array(max+1);g[0]=1;let top=0;
+    CL.forEach(([n,q,b])=>{for(let k=0;k<n*r;k++){top+=b;for(let i=top;i>=0;i--)g[i]=g[i]*(1-q)+(i>=b?g[i-b]*q:0);}});
+    const G=new Float64Array(max+1);let a=0;for(let i=0;i<=max;i++){a+=g[i];G[i]=a;}return CACHE[r]={g,G};}
+  const mom=()=>({m:19000*rep,s:Math.sqrt(525.8e6*rep)});
+  function cuant(){const D=grupo(rep),a=NIV[iA],{m,s}=mom();let i=0;while(i<D.G.length-1&&D.G[i]<a-1e-12)i++;return {ex:i*1e4,no:m+s*qnorm(a)+(cc?-5000:0),a};}
+  const c1=$('#tr4d-c1'),c2=$('#tr4d-c2');
+  const d1=canvasWidget(c1,w=>w<520?0.78:0.66,(ctx,w,h)=>{const D=grupo(rep),{m,s}=mom(),Q=cuant();const lo=Math.max(-2.5*s+m,-5000),hi=Math.max(m+4.5*s,Q.ex+s);
+    const i0=Math.max(0,Math.floor(lo/1e4)),i1=Math.min(D.g.length-1,Math.ceil(hi/1e4));let top=0;for(let i=i0;i<=i1;i++)top=Math.max(top,D.g[i]);
+    const F=marco(ctx,w,h,{x0:lo,x1:hi,y0:0,y1:top*1.15,titulo:'Exacta y normal',l:34,fy:v=>coma(v,top<0.05?3:2),fx:v=>coma(v/1000,0)+'k'});
+    const bw=Math.max(1,(F.X(1e4)-F.X(0))*0.75);F.clip();ctx.fillStyle=tok('--ink');ctx.globalAlpha=.55;for(let i=i0;i<=i1;i++)ctx.fillRect(F.X(i*1e4)-bw/2,F.Y(D.g[i]),bw,F.Y(0)-F.Y(D.g[i]));ctx.globalAlpha=1;ctx.restore();
+    const xs=[],ys=[];for(let k=0;k<=200;k++){const x=lo+(hi-lo)*k/200;xs.push(x);ys.push(Math.exp(-.5*((x-m)/s)**2)/(s*2.5066282746)*1e4);}linea(ctx,F,xs,ys,tok('--good'),2.4);
+    vertical(ctx,F,Q.ex,tok('--accent'),'exacto',false,2);vertical(ctx,F,Q.no,tok('--warm'),'normal',true,16);});
+  const d2=canvasWidget(c2,w=>w<520?0.78:0.66,(ctx,w,h)=>{const D=grupo(rep),{m,s}=mom(),Q=cuant();const lo=m,hi=Math.max(m+5*s,Q.ex+s);
+    const F=marco(ctx,w,h,{x0:lo,x1:hi,y0:-6,y1:0,titulo:'P(S > monto), escala logarítmica',l:44,yt:[0,-1,-2,-3,-4,-5,-6],fy:v=>v===0?'1':'10⁻'+'⁰¹²³⁴⁵⁶'[-v],fx:v=>coma(v/1000,0)+'k'});
+    const xs=[],a=[],b=[];const i0=Math.floor(lo/1e4),i1=Math.min(D.G.length-1,Math.ceil(hi/1e4));
+    for(let i=i0;i<=i1;i++){const t=Math.log10(Math.max(1-D.G[i],1e-12));xs.push(i*1e4,(i+1)*1e4);a.push(t,t);}
+    for(let k=0;k<=200;k++){const x=lo+(hi-lo)*k/200;b.push([x,Math.log10(Math.max(1-Phi((x-m+(cc?5000:0))/s),1e-12))]);}
+    linea(ctx,F,xs,a,tok('--ink'),2.2);linea(ctx,F,b.map(p=>p[0]),b.map(p=>p[1]),tok('--good'),2.2);vertical(ctx,F,Q.ex,tok('--accent'),'',false,2);vertical(ctx,F,Q.no,tok('--warm'),'',false,2);});
+  function leer(){const D=grupo(rep),{m,s}=mom(),Q=cuant(),a=NIV[iA];$('#tr4d-a-o').textContent=coma(100*(1-a),a>0.999?3:(a>0.995?1:1))+' %';
+    const pn=1-(Q.no<0?0:D.G[Math.min(D.G.length-1,Math.floor(Q.no/1e4))]);
+    let sup=0;for(let i=0;i<D.G.length;i++){const F=Phi((i*1e4+(cc?5000:0)-m)/s),F0=Phi((i*1e4-(cc?5000:0)-m)/s);sup=Math.max(sup,Math.abs(D.G[i]-F),cc?0:Math.abs((i?D.G[i-1]:0)-F0));}
+    let t='<span class="big">Cuantil '+coma(100*a,a>0.999?3:1)+' %: exacto '+coma(Q.ex,0)+' · normal '+coma(Q.no,0)+'</span>';
+    t+='<span>E[S] = '+coma(m,0)+' · desviación = '+coma(s,0)+' · error relativo del cuantil normal: '+coma(100*(Q.no/Q.ex-1),1)+' %.</span>';
+    t+='<span>Si se cobra el cuantil normal, la prima no alcanza con probabilidad '+coma(100*pn,3)+' % y no '+coma(100*(1-a),3)+' %.</span>';
+    t+='<span>Recargo necesario sobre la prima pura: '+coma(100*(Q.ex/m-1),0)+' %. Distancia máxima entre las funciones de distribución: '+coma(sup,4)+'.</span>';
+    if(Q.no<Q.ex*0.97)t+='<span class="warn">La normal se queda corta en la cola: la pérdida está sesgada a la derecha.</span>';
+    $('#tr4d-out').innerHTML=t;d1();d2();}
+  $('#tr4d-r').addEventListener('change',e=>{rep=+e.target.value;leer();});
+  $('#tr4d-cc').addEventListener('change',e=>{cc=+e.target.value;leer();});
+  $('#tr4d-a').addEventListener('input',e=>{iA=+e.target.value;leer();});
+  leer();
+})();
+</script>
+</body>
+</html>

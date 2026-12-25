@@ -9,3 +9,41 @@ Cada página tiene su versión en Markdown (el mismo nombre con .md). El curso e
 ## Tabla de contenido
 
 - [Tabla de contenido](https://aaramirez.github.io/mate-teoria-del-riesgo/temario.md)
+
+## Parte 1 · Decidir ante el riesgo
+
+- [01. Utilidad esperada](https://aaramirez.github.io/mate-teoria-del-riesgo/01-utilidad-esperada.md)
+- [02. Aversión al riesgo y seguro](https://aaramirez.github.io/mate-teoria-del-riesgo/02-aversion-al-riesgo-y-seguro.md)
+- [03. Principios de prima](https://aaramirez.github.io/mate-teoria-del-riesgo/03-principios-de-prima.md)
+
+## Parte 2 · Pérdidas agregadas
+
+- [04. Modelo individual](https://aaramirez.github.io/mate-teoria-del-riesgo/04-modelo-individual.md)
+- [05. Severidad](https://aaramirez.github.io/mate-teoria-del-riesgo/05-distribuciones-de-severidad.md)
+- [06. Frecuencia](https://aaramirez.github.io/mate-teoria-del-riesgo/06-distribuciones-de-frecuencia.md)
+- [07. Modelo colectivo](https://aaramirez.github.io/mate-teoria-del-riesgo/07-modelo-colectivo.md)
+
+## Parte 3 · Aprender de los datos: tarifa, experiencia y reservas
+
+- [08. Tarificación con GLM](https://aaramirez.github.io/mate-teoria-del-riesgo/08-primas-a-priori-con-glm.md)
+- [09. Credibilidad y bonus-malus](https://aaramirez.github.io/mate-teoria-del-riesgo/09-teoria-de-la-credibilidad.md)
+- [10. Reservas estocásticas](https://aaramirez.github.io/mate-teoria-del-riesgo/10-reservas-estocasticas.md)
+
+## Parte 4 · Reaseguro, solvencia y ruina
+
+- [11. Reaseguro](https://aaramirez.github.io/mate-teoria-del-riesgo/11-reaseguro.md)
+- [12. Solvencia y retención](https://aaramirez.github.io/mate-teoria-del-riesgo/12-solvencia-y-retencion.md)
+- [13. Cramér-Lundberg](https://aaramirez.github.io/mate-teoria-del-riesgo/13-modelo-de-cramer-lundberg.md)
+- [14. Ruina con colas pesadas](https://aaramirez.github.io/mate-teoria-del-riesgo/14-ruina-con-colas-pesadas.md)
+
+## Parte 5 · Extremos y catástrofes
+
+- [15. Valores extremos](https://aaramirez.github.io/mate-teoria-del-riesgo/15-valores-extremos.md)
+- [16. Estadística de extremos](https://aaramirez.github.io/mate-teoria-del-riesgo/16-estadistica-de-extremos.md)
+- [17. Catástrofes](https://aaramirez.github.io/mate-teoria-del-riesgo/17-modelos-de-catastrofes.md)
+
+## Parte 6 · Medidas de riesgo y capital
+
+- [18. Valor en riesgo](https://aaramirez.github.io/mate-teoria-del-riesgo/18-valor-en-riesgo.md)
+- [19. Medidas coherentes](https://aaramirez.github.io/mate-teoria-del-riesgo/19-medidas-coherentes.md)
+- [20. Agregación del capital](https://aaramirez.github.io/mate-teoria-del-riesgo/20-agregacion-del-capital.md)

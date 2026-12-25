@@ -39,7 +39,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <section>
   <h2>Cómo usar este curso</h2>
   <div class="prose">
-    <p><b>Estado.</b> El curso está en preparación. La <a href="temario.html">tabla de contenido</a> ya tiene los 20 capítulos con sus secciones y sus laboratorios, y está en revisión.</p>
+    <p><b>Estado.</b> Curso completo: los 20 capítulos tienen sus laboratorios, diagramas y prácticas. Empieza por la <a href="temario.html">tabla de contenido</a> o por el primer capítulo.</p>
     <p><b>Para quién es.</b> Para quien ya leyó Matemática actuarial (primas, pérdida del asegurador y su varianza) y Procesos estocásticos (procesos de Poisson, cadenas de Markov, martingalas a tiempo discreto y paseos al azar). Ayuda haber visto los teoremas límite de Probabilidades avanzadas y, para la tarificación y las reservas, el modelo lineal generalizado de Modelos lineales.</p>
     <p><b>Cómo está hecho.</b> Un hilo recorre el curso: la cartera de seguros de automóvil de una aseguradora pequeña, con su número de siniestros y sus montos, que se modela, se tarifica por perfil y por experiencia, se reserva, se reasegura, se somete a la ruina y al final se mide con VaR, *expected shortfall* y el capital de solvencia; para las catástrofes se le suma una cartera de hogar en la costa. Los laboratorios dejan mover la distribución, el capital, la retención o la correlación y ver la consecuencia; las prácticas usan R (`actuar`, `ChainLadder`, `evd`, `fitdistrplus`) o Python (NumPy, SciPy, `statsmodels`, *chainladder*). Es un nodo final del grafo. La aplicación en la empresa está en Ciencia de datos actuariales y en Gestión de riesgos.</p>
   </div>
@@ -54,51 +54,51 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <details class="stage" id="parte-1" open><summary><h2><span class="pn">Parte 1</span> Decidir ante el riesgo</h2><span class="cuenta" data-etapa-cuenta="1"></span></summary>
   <div class="mods">
-    <div class="mod soon" data-id="utilidad-esperada"><span class="n">01</span><b>Decisiones bajo incertidumbre y utilidad esperada</b><p>Del criterio del valor esperado a la utilidad esperada, y cómo se construye una función de utilidad.</p></div>
-    <div class="mod soon" data-id="aversion-al-riesgo-y-seguro"><span class="n">02</span><b>Aversión al riesgo, prima máxima y seguro óptimo</b><p>Las funciones de utilidad clásicas, la medida de Arrow-Pratt y por qué el deducible es el contrato óptimo.</p></div>
-    <div class="mod soon" data-id="principios-de-prima"><span class="n">03</span><b>Principios de cálculo de primas</b><p>Prima pura, recargo de seguridad y las reglas que convierten una distribución de pérdida en un precio.</p></div>
+    <a class="mod" data-id="utilidad-esperada" href="01-utilidad-esperada.html"><span class="n">01</span><b>Decisiones bajo incertidumbre y utilidad esperada</b><p>Del criterio del valor esperado a la utilidad esperada, y cómo se construye una función de utilidad.</p></a>
+    <a class="mod" data-id="aversion-al-riesgo-y-seguro" href="02-aversion-al-riesgo-y-seguro.html"><span class="n">02</span><b>Aversión al riesgo, prima máxima y seguro óptimo</b><p>Las funciones de utilidad clásicas, la medida de Arrow-Pratt y por qué el deducible es el contrato óptimo.</p></a>
+    <a class="mod" data-id="principios-de-prima" href="03-principios-de-prima.html"><span class="n">03</span><b>Principios de cálculo de primas</b><p>Prima pura y recargo de seguridad, los principios del valor esperado, de la varianza, de la desviación estándar, de utilidad cero, exponencial y de Esscher, y las propiedades que se les piden.</p></a>
   </div>
 </details>
 
 <details class="stage" id="parte-2" open><summary><h2><span class="pn">Parte 2</span> Pérdidas agregadas</h2><span class="cuenta" data-etapa-cuenta="2"></span></summary>
   <div class="mods">
-    <div class="mod soon" data-id="modelo-individual"><span class="n">04</span><b>Teoría individual del riesgo</b><p>La suma de las pérdidas de n pólizas independientes: convoluciones, funciones generatrices y aproximación normal.</p></div>
-    <div class="mod soon" data-id="distribuciones-de-severidad"><span class="n">05</span><b>Distribuciones de la cuantía de la reclamación</b><p>Las familias para modelar el monto de un siniestro y cómo cambian con deducibles y límites.</p></div>
-    <div class="mod soon" data-id="distribuciones-de-frecuencia"><span class="n">06</span><b>Distribuciones del número de siniestros</b><p>Poisson, binomial y binomial negativa, la clase (a, b, 0) y la mezcla que explica la sobredispersión.</p></div>
-    <div class="mod soon" data-id="modelo-colectivo"><span class="n">07</span><b>Teoría colectiva del riesgo</b><p>Sumas aleatorias de siniestros: Poisson compuesta, binomial negativa compuesta, Panjer y las aproximaciones.</p></div>
+    <a class="mod" data-id="modelo-individual" href="04-modelo-individual.html"><span class="n">04</span><b>Teoría individual del riesgo</b><p>La pérdida de una póliza como mezcla de átomo y severidad, sus momentos y generatrices, la convolución, la distribución del total, la aproximación normal con su margen de error y la prima de un seguro de vida de grupo.</p></a>
+    <a class="mod" data-id="distribuciones-de-severidad" href="05-distribuciones-de-severidad.html"><span class="n">05</span><b>Distribuciones de la cuantía de la reclamación</b><p>Exponencial, gamma, lognormal, Weibull, Pareto y Burr; colas ligeras y pesadas; momentos que existen y que no; la función de exceso medio; deducibles, límites y coaseguro; ajuste por máxima verosimilitud y comparación de familias.</p></a>
+    <a class="mod" data-id="distribuciones-de-frecuencia" href="06-distribuciones-de-frecuencia.html"><span class="n">06</span><b>Distribuciones del número de siniestros</b><p>Poisson, binomial y binomial negativa; la clase (a, b, 0) y su recurrencia; la mezcla Poisson-gamma; sobredispersión y heterogeneidad de la cartera; distribuciones modificadas en cero.</p></a>
+    <a class="mod" data-id="modelo-colectivo" href="07-modelo-colectivo.html"><span class="n">07</span><b>Teoría colectiva del riesgo</b><p>Sumas aleatorias de siniestros: Poisson compuesta, binomial negativa compuesta, Panjer, FFT y las aproximaciones.</p></a>
   </div>
 </details>
 
 <details class="stage" id="parte-3" open><summary><h2><span class="pn">Parte 3</span> Aprender de los datos: tarifa, experiencia y reservas</h2><span class="cuenta" data-etapa-cuenta="3"></span></summary>
   <div class="mods">
-    <div class="mod soon" data-id="primas-a-priori-con-glm"><span class="n">08</span><b>Primas a priori: tarificación con modelos lineales generalizados</b><p>Frecuencia con Poisson y severidad con gamma, la exposición como *offset* y la tarifa multiplicativa como un GLM con enlace logarítmico.</p></div>
-    <div class="mod soon" data-id="teoria-de-la-credibilidad"><span class="n">09</span><b>Teoría de la credibilidad y sistemas *bonus-malus*</b><p>Cuánto pesa la experiencia propia frente a la de la cartera: fluctuación limitada, Bühlmann, Bühlmann-Straub, su lectura bayesiana y el *bonus-malus* como cadena de Markov.</p></div>
-    <div class="mod soon" data-id="reservas-estocasticas"><span class="n">10</span><b>Reservas estocásticas: triángulos, *chain ladder*, Mack y *bootstrap*</b><p>Lo que ya se debe por siniestros ocurridos, incluidos los no avisados (IBNR), estimado con un modelo que también dice cuánto puede equivocarse.</p></div>
+    <a class="mod" data-id="primas-a-priori-con-glm" href="08-primas-a-priori-con-glm.html"><span class="n">08</span><b>Primas a priori: tarificación con modelos lineales generalizados</b><p>Frecuencia con Poisson y severidad con gamma, la exposición como offset y la tarifa multiplicativa como un GLM con enlace logarítmico.</p></a>
+    <a class="mod" data-id="teoria-de-la-credibilidad" href="09-teoria-de-la-credibilidad.html"><span class="n">09</span><b>Teoría de la credibilidad y sistemas *bonus-malus*</b><p>Cuánto pesa la experiencia propia frente a la de la cartera: fluctuación limitada y regla de la raíz cuadrada, la prima bayesiana con las familias conjugadas, el modelo de Bühlmann y Bühlmann-Straub con sus parámetros estimados con datos, y el bonus-malus como cadena de Markov con su distribución estacionaria, su eficiencia y el hambre de bonificación.</p></a>
+    <a class="mod" data-id="reservas-estocasticas" href="10-reservas-estocasticas.html"><span class="n">10</span><b>Reservas estocásticas: triángulos, *chain ladder*, Mack y *bootstrap*</b><p>Lo que ya se debe por siniestros ocurridos, incluidos los no avisados: el triángulo de desarrollo, el chain ladder como estimador, el modelo de Mack con su error cuadrático medio, la Poisson sobredispersa que reproduce las reservas, el bootstrap de residuos, Bornhuetter-Ferguson como credibilidad y el percentil, el margen de riesgo y el horizonte de un año.</p></a>
   </div>
 </details>
 
 <details class="stage" id="parte-4" open><summary><h2><span class="pn">Parte 4</span> Reaseguro, solvencia y ruina</h2><span class="cuenta" data-etapa-cuenta="4"></span></summary>
   <div class="mods">
-    <div class="mod soon" data-id="reaseguro"><span class="n">11</span><b>El reaseguro: formas y primas</b><p>Contratos proporcionales y no proporcionales, su efecto en la distribución retenida y su prima.</p></div>
-    <div class="mod soon" data-id="solvencia-y-retencion"><span class="n">12</span><b>La solvencia del asegurador y la retención óptima</b><p>La probabilidad de que el capital alcance en un período y cómo fijar plenos óptimos por línea.</p></div>
-    <div class="mod soon" data-id="modelo-de-cramer-lundberg"><span class="n">13</span><b>El problema de la ruina y el modelo de Cramér-Lundberg</b><p>El proceso de excedente, el coeficiente de ajuste y la desigualdad de Lundberg.</p></div>
-    <div class="mod soon" data-id="ruina-con-colas-pesadas"><span class="n">14</span><b>Teoría de la ruina para distribuciones con colas pesadas</b><p>Cuando no existe el coeficiente de ajuste: distribuciones subexponenciales y su ruina asintótica.</p></div>
+    <a class="mod" data-id="reaseguro" href="11-reaseguro.html"><span class="n">11</span><b>El reaseguro: formas y primas</b><p>Contratos proporcionales y no proporcionales, su efecto en la distribución retenida y su prima, y la optimalidad del stop loss.</p></a>
+    <a class="mod" data-id="solvencia-y-retencion" href="12-solvencia-y-retencion.html"><span class="n">12</span><b>La solvencia del asegurador y la retención óptima</b><p>La probabilidad de que el capital alcance en un período, los plenos óptimos de De Finetti y la elección entre capital y reaseguro.</p></a>
+    <a class="mod" data-id="modelo-de-cramer-lundberg" href="13-modelo-de-cramer-lundberg.html"><span class="n">13</span><b>El problema de la ruina y el modelo de Cramér-Lundberg</b><p>El proceso de excedente con llegadas de Poisson, la condición de beneficio neto, el coeficiente de ajuste, la desigualdad de Lundberg por martingalas, la solución exacta, la fórmula de Pollaczek-Khinchine, el déficit y el modelo a tiempo discreto.</p></a>
+    <a class="mod" data-id="ruina-con-colas-pesadas" href="14-ruina-con-colas-pesadas.html"><span class="n">14</span><b>Teoría de la ruina para distribuciones con colas pesadas</b><p>Cuando no existe el coeficiente de ajuste: distribuciones subexponenciales, la cola integrada, la asintótica de la probabilidad de ruina y la ruina por un único siniestro grande.</p></a>
   </div>
 </details>
 
 <details class="stage" id="parte-5" open><summary><h2><span class="pn">Parte 5</span> Extremos y catástrofes</h2><span class="cuenta" data-etapa-cuenta="5"></span></summary>
   <div class="mods">
-    <div class="mod soon" data-id="valores-extremos"><span class="n">15</span><b>Fluctuaciones de los máximos y teoría de valores extremos</b><p>Las leyes límite de los máximos y sus dominios de atracción.</p></div>
-    <div class="mod soon" data-id="estadistica-de-extremos"><span class="n">16</span><b>Eventos extremos: análisis de datos y métodos estadísticos</b><p>Máximos por bloques, excesos sobre un umbral y la Pareto generalizada.</p></div>
-    <div class="mod soon" data-id="modelos-de-catastrofes"><span class="n">17</span><b>Modelos de catástrofes: curvas de excedencia, PML y bonos catastróficos</b><p>Un catálogo de eventos con su frecuencia y su severidad, las curvas OEP y AEP, el período de retorno y cómo se transfiere la cola al reaseguro y al mercado de capitales.</p></div>
+    <a class="mod" data-id="valores-extremos" href="15-valores-extremos.html"><span class="n">15</span><b>Fluctuaciones de los máximos y teoría de valores extremos</b><p>Máximos normalizados, teorema de Fisher-Tippett-Gnedenko, familias de Gumbel, Fréchet y Weibull, distribución GEV, max-estabilidad y dominios de atracción.</p></a>
+    <a class="mod" data-id="estadistica-de-extremos" href="16-estadistica-de-extremos.html"><span class="n">16</span><b>Eventos extremos: análisis de datos y métodos estadísticos</b><p>Máximos por bloques y GEV, excesos sobre umbral y Pareto generalizada, gráfico de exceso medio, estimador de Hill y niveles de retorno.</p></a>
+    <a class="mod" data-id="modelos-de-catastrofes" href="17-modelos-de-catastrofes.html"><span class="n">17</span><b>Modelos de catástrofes: curvas de excedencia, PML y bonos catastróficos</b><p>Un catálogo de eventos con su frecuencia y su severidad, las curvas OEP y AEP, el período de retorno y cómo se transfiere la cola al reaseguro y al mercado de capitales.</p></a>
   </div>
 </details>
 
 <details class="stage" id="parte-6" open><summary><h2><span class="pn">Parte 6</span> Medidas de riesgo y capital</h2><span class="cuenta" data-etapa-cuenta="6"></span></summary>
   <div class="mods">
-    <div class="mod soon" data-id="valor-en-riesgo"><span class="n">18</span><b>Métodos de medición de riesgo: valor en riesgo y pérdida máxima</b><p>El VaR como cuantil, sus tres métodos de cálculo y la pérdida máxima como alternativa.</p></div>
-    <div class="mod soon" data-id="medidas-coherentes"><span class="n">19</span><b>Teoría de riesgo coherente</b><p>Los axiomas de Artzner y coautores, por qué el VaR no los cumple y qué medidas sí.</p></div>
-    <div class="mod soon" data-id="agregacion-del-capital"><span class="n">20</span><b>Agregación del capital de solvencia: módulos, correlaciones y diversificación</b><p>El capital de solvencia obligatorio por módulos con matrices de correlación, cuánto ahorra la diversificación, dónde deja de valer y qué hace un modelo interno.</p></div>
+    <a class="mod" data-id="valor-en-riesgo" href="18-valor-en-riesgo.html"><span class="n">18</span><b>Métodos de medición de riesgo: valor en riesgo y pérdida máxima</b><p>El VaR como cuantil, sus tres métodos de cálculo y la pérdida máxima como alternativa.</p></a>
+    <a class="mod" data-id="medidas-coherentes" href="19-medidas-coherentes.html"><span class="n">19</span><b>Teoría de riesgo coherente</b><p>Los axiomas de Artzner y coautores, por qué el VaR no los cumple y qué medidas sí.</p></a>
+    <a class="mod" data-id="agregacion-del-capital" href="20-agregacion-del-capital.html"><span class="n">20</span><b>Agregación del capital de solvencia: módulos, correlaciones y diversificación</b><p>El capital de solvencia obligatorio por módulos con matrices de correlación, cuánto ahorra la diversificación, dónde deja de valer y qué hace un modelo interno.</p></a>
   </div>
 </details>
 
