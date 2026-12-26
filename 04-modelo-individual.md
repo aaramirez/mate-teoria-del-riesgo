@@ -47,7 +47,7 @@ $$
 
 para $x\ge0$, y $F_X(x)=0$ si $x<0$.
 
-**Demostración · [Proposición 4.3](https://aaramirez.github.io/mate-teoria-del-riesgo/04-modelo-individual.html#tr04-mezcla).** Para $x\ge0$, condicionando en $I$: $P(X\le x)=P(I=0)\cdot 1+P(I=1)\,P(B\le x)=(1-q)+qF_B(x)$, porque $B$ es independiente de $I$. Para $x<0$, $X\ge0$ siempre. $\blacksquare$
+**Demostración · [Proposición 4.3](https://aaramirez.github.io/mate-teoria-del-riesgo/04-modelo-individual.html#tr04-mezcla).** Para $x\ge0$, condicionando en $I$: $P(X\le x)=P(I=0)\cdot 1+P(I=1)\,P(B\le x)=(1-q)+qF_B(x)$, porque $B$ es independiente de $I$. Para $x<0$, $X\ge0$ siempre.
 
 ∎
 
@@ -66,7 +66,7 @@ para $x\ge0$, y $F_X(x)=0$ si $x<0$.
 3. $\operatorname{Var}X=q\operatorname{Var}B+q(1-q)\,E[B]^2$.
 4. $\mu_3(X)=qE[B^3]-3q^2E[B]E[B^2]+2q^3E[B]^3$, y el **coeficiente de sesgo** (*skewness*) es $\gamma=\mu_3/(\operatorname{Var}X)^{3/2}$.
 
-**Demostración · [Teorema 4.5](https://aaramirez.github.io/mate-teoria-del-riesgo/04-modelo-individual.html#tr04-momentos).** (1) $X^k=I^kB^k=IB^k$ porque $I$ vale 0 o 1; por independencia $E[IB^k]=qE[B^k]$. (2) es (1) con $k=1$. (3) $\operatorname{Var}X=qE[B^2]-q^2E[B]^2=q\bigl(E[B^2]-E[B]^2\bigr)+(q-q^2)E[B]^2$. (4) $\mu_3=E[X^3]-3E[X]E[X^2]+2E[X]^3$; se reemplazan los momentos de (1). $\blacksquare$
+**Demostración · [Teorema 4.5](https://aaramirez.github.io/mate-teoria-del-riesgo/04-modelo-individual.html#tr04-momentos).** (1) $X^k=I^kB^k=IB^k$ porque $I$ vale 0 o 1; por independencia $E[IB^k]=qE[B^k]$. (2) es (1) con $k=1$. (3) $\operatorname{Var}X=qE[B^2]-q^2E[B]^2=q\bigl(E[B^2]-E[B]^2\bigr)+(q-q^2)E[B]^2$. (4) $\mu_3=E[X^3]-3E[X]E[X^2]+2E[X]^3$; se reemplazan los momentos de (1).
 
 ∎
 
@@ -84,7 +84,7 @@ La fórmula (3) separa dos fuentes de incertidumbre: cuánto varía el monto **s
 
 **Proposición 4.7** (generatrices de la mezcla y de la suma). (a) $M_X(r)=1-q+qM_B(r)$ y, si $B$ es entera, $P_X(z)=1-q+qP_B(z)$. (b) Si $X$ e $Y$ son independientes, $M_{X+Y}=M_XM_Y$ y $P_{X+Y}=P_XP_Y$.
 
-**Demostración · [Proposición 4.7](https://aaramirez.github.io/mate-teoria-del-riesgo/04-modelo-individual.html#tr04-genx).** (a) Condicionando en $I$: $E[e^{rIB}]=(1-q)e^0+qE[e^{rB}]$; con $z^X$, igual. (b) $E[e^{r(X+Y)}]=E[e^{rX}e^{rY}]=E[e^{rX}]E[e^{rY}]$ por independencia; con $z^{X+Y}$, igual. $\blacksquare$
+**Demostración · [Proposición 4.7](https://aaramirez.github.io/mate-teoria-del-riesgo/04-modelo-individual.html#tr04-genx).** (a) Condicionando en $I$: $E[e^{rIB}]=(1-q)e^0+qE[e^{rB}]$; con $z^X$, igual. (b) $E[e^{r(X+Y)}]=E[e^{rX}e^{rY}]=E[e^{rX}]E[e^{rY}]$ por independencia; con $z^{X+Y}$, igual.
 
 ∎
 
@@ -118,7 +118,7 @@ $$
 
 Para discretas en los enteros, $p_S(s)=\sum_yp_X(s-y)\,p_Y(y)$; para densidades, $f_S(s)=\int f_X(s-y)\,f_Y(y)\,dy$.
 
-**Demostración · [Proposición 4.8](https://aaramirez.github.io/mate-teoria-del-riesgo/04-modelo-individual.html#tr04-conv).** Condicionando en $Y=y$, por independencia $P(X+y\le s\mid Y=y)=F_X(s-y)$; integrando contra la distribución de $Y$ sale [(4.5)](https://aaramirez.github.io/mate-teoria-del-riesgo/04-modelo-individual.html#eq:tr04-conv). El caso discreto es la misma cuenta con sumas, y el continuo, derivando. $\blacksquare$
+**Demostración · [Proposición 4.8](https://aaramirez.github.io/mate-teoria-del-riesgo/04-modelo-individual.html#tr04-conv).** Condicionando en $Y=y$, por independencia $P(X+y\le s\mid Y=y)=F_X(s-y)$; integrando contra la distribución de $Y$ sale [(4.5)](https://aaramirez.github.io/mate-teoria-del-riesgo/04-modelo-individual.html#eq:tr04-conv). El caso discreto es la misma cuenta con sumas, y el continuo, derivando.
 
 ∎
 

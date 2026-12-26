@@ -77,7 +77,7 @@ $$
 
 Si $a<1$, la serie binomial da $\sum_k\frac{\Gamma(r+k)}{\Gamma(r)k!}a^k=(1-a)^{-r}$, y la distribución es válida con $p_0=(1-a)^r$: es la binomial negativa con $a=\mu/(r+\mu)$. Si $a\ge1$, los coeficientes $\frac{\Gamma(r+k)}{\Gamma(r)k!}$ se comportan como $k^{r-1}/\Gamma(r)$ para $k$ grande, y $\sum k^{r-1}$ diverge porque $r-1>-1$; con $a^k\ge1$, la suma de los $p_k$ es infinita: no hay distribución.
 
-**Caso $a<0$.** La cantidad $a+b/k$ tiende a $a<0$, así que hay un primer $k_0$ con $a+b/k_0\le0$. Si fuera negativa, $p_{k_0}<0$, porque $p_{k_0-1}>0$. Luego debe ser $a+b/k_0=0$, es decir $b=-ak_0$, con $k_0\ge2$ porque $a+b>0$. Poniendo $m=k_0-1\ge1$ queda $b=-a(m+1)$, $p_k=0$ para $k>m$ y, para $k\le m$, $a+b/k=(-a)(m+1-k)/k$, de modo que $p_k=p_0(-a)^k\binom mk$. Con $q=-a/(1-a)$ es la binomial$(m,q)$. $\blacksquare$
+**Caso $a<0$.** La cantidad $a+b/k$ tiende a $a<0$, así que hay un primer $k_0$ con $a+b/k_0\le0$. Si fuera negativa, $p_{k_0}<0$, porque $p_{k_0-1}>0$. Luego debe ser $a+b/k_0=0$, es decir $b=-ak_0$, con $k_0\ge2$ porque $a+b>0$. Poniendo $m=k_0-1\ge1$ queda $b=-a(m+1)$, $p_k=0$ para $k>m$ y, para $k\le m$, $a+b/k=(-a)(m+1-k)/k$, de modo que $p_k=p_0(-a)^k\binom mk$. Con $q=-a/(1-a)$ es la binomial$(m,q)$.
 
 ∎
 
@@ -93,7 +93,7 @@ Con $r=1{,}25$ y $\mu=0{,}10$: $a=0{,}07407$ y $b=0{,}01852$.
 
 **Proposición 6.5** (media y varianza en la clase (a, b, 0)). Para $a<1$, $E[N]=\dfrac{a+b}{1-a}$ y $\operatorname{Var}(N)=\dfrac{a+b}{(1-a)^2}$, de modo que $\operatorname{Var}(N)/E[N]=1/(1-a)$.
 
-**Demostración · [Proposición 6.5](https://aaramirez.github.io/mate-teoria-del-riesgo/06-distribuciones-de-frecuencia.html#tr06-momentos-ab).** Multiplicando [(6.1)](https://aaramirez.github.io/mate-teoria-del-riesgo/06-distribuciones-de-frecuencia.html#eq:tr06-ab0) por $k$, $kp_k=(ak+b)p_{k-1}$. Sumando en $k\ge1$ y con $j=k-1$, $E[N]=\sum_j(a(j+1)+b)p_j=aE[N]+a+b$, lo que da la media $m=(a+b)/(1-a)$. Con $k^2p_k=k(ak+b)p_{k-1}$, $E[N^2]=\sum_j(j+1)(aj+a+b)p_j=aE[N^2]+(2a+b)m+a+b$. Como $a+b=(1-a)m$, resulta $2a+b=a+(1-a)m$ y $(1-a)E[N^2]=am+(1-a)(m^2+m)$. Entonces $E[N^2]=\frac{am}{1-a}+m^2+m$ y $\operatorname{Var}(N)=\frac{am}{1-a}+m=\frac{m}{1-a}$. $\blacksquare$
+**Demostración · [Proposición 6.5](https://aaramirez.github.io/mate-teoria-del-riesgo/06-distribuciones-de-frecuencia.html#tr06-momentos-ab).** Multiplicando [(6.1)](https://aaramirez.github.io/mate-teoria-del-riesgo/06-distribuciones-de-frecuencia.html#eq:tr06-ab0) por $k$, $kp_k=(ak+b)p_{k-1}$. Sumando en $k\ge1$ y con $j=k-1$, $E[N]=\sum_j(a(j+1)+b)p_j=aE[N]+a+b$, lo que da la media $m=(a+b)/(1-a)$. Con $k^2p_k=k(ak+b)p_{k-1}$, $E[N^2]=\sum_j(j+1)(aj+a+b)p_j=aE[N^2]+(2a+b)m+a+b$. Como $a+b=(1-a)m$, resulta $2a+b=a+(1-a)m$ y $(1-a)E[N^2]=am+(1-a)(m^2+m)$. Entonces $E[N^2]=\frac{am}{1-a}+m^2+m$ y $\operatorname{Var}(N)=\frac{am}{1-a}+m=\frac{m}{1-a}$.
 
 ∎
 
@@ -124,7 +124,7 @@ $$
 La integral es $\Gamma(k+r)/(1+r/\mu)^{k+r}$. Como $1+r/\mu=(\mu+r)/\mu$,
 
 $$
-P(N=k)=\frac{\Gamma(k+r)}{k!\,\Gamma(r)}\left(\frac r\mu\right)^{r}\left(\frac{\mu}{r+\mu}\right)^{k+r}=\frac{\Gamma(k+r)}{k!\,\Gamma(r)}\left(\frac{r}{r+\mu}\right)^{r}\left(\frac{\mu}{r+\mu}\right)^{k}.\qquad\blacksquare
+P(N=k)=\frac{\Gamma(k+r)}{k!\,\Gamma(r)}\left(\frac r\mu\right)^{r}\left(\frac{\mu}{r+\mu}\right)^{k+r}=\frac{\Gamma(k+r)}{k!\,\Gamma(r)}\left(\frac{r}{r+\mu}\right)^{r}\left(\frac{\mu}{r+\mu}\right)^{k}.
 $$
 
 ∎
@@ -155,7 +155,7 @@ $$
 
 Hay igualdad si y solo si $\Theta$ es constante.
 
-**Demostración · [Teorema 6.7](https://aaramirez.github.io/mate-teoria-del-riesgo/06-distribuciones-de-frecuencia.html#tr06-var-mezcla).** $E[N]=E[E[N\mid\Theta]]=E[\Theta]$. Por la ley de la varianza total ([Probabilidades avanzadas](https://aaramirez.github.io/mate-probabilidades-avanzadas/04-esperanza-condicional.html)), $\operatorname{Var}(N)=E[\operatorname{Var}(N\mid\Theta)]+\operatorname{Var}(E[N\mid\Theta])$. Como $N\mid\Theta$ es Poisson, las dos, media y varianza condicional, valen $\Theta$. Queda $\operatorname{Var}(N)=E[\Theta]+\operatorname{Var}(\Theta)$. Y $\operatorname{Var}(\Theta)=0$ solo si $\Theta$ es constante casi con seguridad. $\blacksquare$
+**Demostración · [Teorema 6.7](https://aaramirez.github.io/mate-teoria-del-riesgo/06-distribuciones-de-frecuencia.html#tr06-var-mezcla).** $E[N]=E[E[N\mid\Theta]]=E[\Theta]$. Por la ley de la varianza total ([Probabilidades avanzadas](https://aaramirez.github.io/mate-probabilidades-avanzadas/04-esperanza-condicional.html)), $\operatorname{Var}(N)=E[\operatorname{Var}(N\mid\Theta)]+\operatorname{Var}(E[N\mid\Theta])$. Como $N\mid\Theta$ es Poisson, las dos, media y varianza condicional, valen $\Theta$. Queda $\operatorname{Var}(N)=E[\Theta]+\operatorname{Var}(\Theta)$. Y $\operatorname{Var}(\Theta)=0$ solo si $\Theta$ es constante casi con seguridad.
 
 ∎
 
@@ -283,7 +283,7 @@ En los datos reales el número de ceros suele ser distinto del que predice la fa
 
 **Proposición 6.10** (momentos de la modificada en cero). $E[N^M]=c\,E[N]$ y $\operatorname{Var}(N^M)=c\,E[N^2]-c^2(E[N])^2$. Si $p_0^M\ge p_0$, entonces $N^M$ es la mezcla que vale $0$ con probabilidad $\pi=1-c$ y $N$ con probabilidad $1-\pi$.
 
-**Demostración · [Proposición 6.10](https://aaramirez.github.io/mate-teoria-del-riesgo/06-distribuciones-de-frecuencia.html#tr06-mod-momentos).** Para $g$ con $g(0)=0$, $E[g(N^M)]=\sum_{k\ge1}g(k)\,c\,p_k=c\,E[g(N)]$. Con $g(k)=k$ y $g(k)=k^2$ salen la media y $E[(N^M)^2]=cE[N^2]$, y la varianza es el segundo momento menos el cuadrado de la media. En la mezcla, $P(0)=\pi+(1-\pi)p_0=1-c(1-p_0)=p_0^M$ y $P(k)=(1-\pi)p_k=cp_k$ para $k\ge1$; como $p_0^M\ge p_0$ es $c\le1$ y $\pi\ge0$. $\blacksquare$
+**Demostración · [Proposición 6.10](https://aaramirez.github.io/mate-teoria-del-riesgo/06-distribuciones-de-frecuencia.html#tr06-mod-momentos).** Para $g$ con $g(0)=0$, $E[g(N^M)]=\sum_{k\ge1}g(k)\,c\,p_k=c\,E[g(N)]$. Con $g(k)=k$ y $g(k)=k^2$ salen la media y $E[(N^M)^2]=cE[N^2]$, y la varianza es el segundo momento menos el cuadrado de la media. En la mezcla, $P(0)=\pi+(1-\pi)p_0=1-c(1-p_0)=p_0^M$ y $P(k)=(1-\pi)p_k=cp_k$ para $k\ge1$; como $p_0^M\ge p_0$ es $c\le1$ y $\pi\ge0$.
 
 ∎
 

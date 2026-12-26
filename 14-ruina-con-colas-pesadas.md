@@ -31,7 +31,7 @@ El [modelo](https://aaramirez.github.io/mate-teoria-del-riesgo/13-modelo-de-cram
 
 **Demostración · [Proposición 14.3](https://aaramirez.github.io/mate-teoria-del-riesgo/14-ruina-con-colas-pesadas.html#tr14-mgf).** **Pareto.** Para cualquier $x$, $M_X(r)\ge E[e^{rX}\mathbf 1\{X>x\}]\ge e^{rx}\,\bar F(x)$, con $\bar F(x)=(1+x/\sigma)^{-\alpha}$. Una exponencial crece más rápido que cualquier potencia, así que la cota tiende a $\infty$.
 
-**Lognormal.** $X=e^{G}$ con $G$ normal de media $m$ y desviación $s$, y $M_X(r)=\int e^{re^{y}}\varphi(y)\,dy$, con $\varphi$ la densidad de $G$. El exponente del integrando es $re^{y}-(y-m)^2/(2s^2)$ (más una constante), que tiende a $\infty$ porque $e^y$ crece más rápido que $y^2$. La integral diverge. $\blacksquare$
+**Lognormal.** $X=e^{G}$ con $G$ normal de media $m$ y desviación $s$, y $M_X(r)=\int e^{re^{y}}\varphi(y)\,dy$, con $\varphi$ la densidad de $G$. El exponente del integrando es $re^{y}-(y-m)^2/(2s^2)$ (más una constante), que tiende a $\infty$ porque $e^y$ crece más rápido que $y^2$. La integral diverge.
 
 ∎
 
@@ -39,7 +39,7 @@ Sin generatriz no hay ecuación de Lundberg: $R$ no existe. Se podría pensar qu
 
 **Teorema 14.4** (no hay cota exponencial). Con severidad Pareto y $\theta>0$, para todo $a>0$ se cumple $\psi(u)\,e^{au}\to\infty$.
 
-**Demostración · [Teorema 14.4](https://aaramirez.github.io/mate-teoria-del-riesgo/14-ruina-con-colas-pesadas.html#tr14-sin-cota).** Por Pollaczek-Khinchine ([cap. 13](https://aaramirez.github.io/mate-teoria-del-riesgo/13-modelo-de-cramer-lundberg.html)), $\psi(u)=P(Z_1+\dots+Z_K>u)$, con $P(K\ge1)=p=1/(1+\theta)$ y $Z_i$ de distribución $F_I$. Basta el primer sumando: $\psi(u)\ge p\,\bar F_I(u)$. Para la Pareto, $\bar F_I(u)=(1+u/\sigma)^{-(\alpha-1)}$ (se calcula más abajo), y $e^{au}(1+u/\sigma)^{-(\alpha-1)}\to\infty$. $\blacksquare$
+**Demostración · [Teorema 14.4](https://aaramirez.github.io/mate-teoria-del-riesgo/14-ruina-con-colas-pesadas.html#tr14-sin-cota).** Por Pollaczek-Khinchine ([cap. 13](https://aaramirez.github.io/mate-teoria-del-riesgo/13-modelo-de-cramer-lundberg.html)), $\psi(u)=P(Z_1+\dots+Z_K>u)$, con $P(K\ge1)=p=1/(1+\theta)$ y $Z_i$ de distribución $F_I$. Basta el primer sumando: $\psi(u)\ge p\,\bar F_I(u)$. Para la Pareto, $\bar F_I(u)=(1+u/\sigma)^{-(\alpha-1)}$ (se calcula más abajo), y $e^{au}(1+u/\sigma)^{-(\alpha-1)}\to\infty$.
 
 ∎
 
@@ -89,7 +89,7 @@ $$
 P(X_1+X_2>x)\le2\bar F((1-\delta)x)+\bar F(\delta x)^2 .
 $$
 
-Para la Pareto, $\bar F(tx)/\bar F(x)\to t^{-\alpha}$. Entonces $\bar F((1-\delta)x)/\bar F(x)\to(1-\delta)^{-\alpha}$, y $\bar F(\delta x)^2/\bar F(x)=\bigl[\bar F(\delta x)/\bar F(x)\bigr]\,\bar F(\delta x)\to\delta^{-\alpha}\cdot0=0$. El límite superior del cociente es a lo sumo $2(1-\delta)^{-\alpha}$. Como $\delta$ es arbitrario, es a lo sumo 2. $\blacksquare$
+Para la Pareto, $\bar F(tx)/\bar F(x)\to t^{-\alpha}$. Entonces $\bar F((1-\delta)x)/\bar F(x)\to(1-\delta)^{-\alpha}$, y $\bar F(\delta x)^2/\bar F(x)=\bigl[\bar F(\delta x)/\bar F(x)\bigr]\,\bar F(\delta x)\to\delta^{-\alpha}\cdot0=0$. El límite superior del cociente es a lo sumo $2(1-\delta)^{-\alpha}$. Como $\delta$ es arbitrario, es a lo sumo 2.
 
 ∎
 
@@ -109,13 +109,13 @@ $$
 P(T+X_n>x)\le P(T>(1-\delta)x)+\bar F((1-\delta)x)+P(T>\delta x)\,\bar F(\delta x),
 $$
 
-y dividiendo entre $\bar F(x)$ el límite superior es a lo sumo $(n-1)(1-\delta)^{-\alpha}+(1-\delta)^{-\alpha}$, que tiende a $n$ con $\delta\to0$. Por abajo, $P(T+X_n>x)\ge P(T>x)+\bar F(x)-P(T>x)\bar F(x)\sim n\bar F(x)$. Y $P(\max>x)=1-F(x)^n\sim n\bar F(x)$. $\blacksquare$
+y dividiendo entre $\bar F(x)$ el límite superior es a lo sumo $(n-1)(1-\delta)^{-\alpha}+(1-\delta)^{-\alpha}$, que tiende a $n$ con $\delta\to0$. Por abajo, $P(T+X_n>x)\ge P(T>x)+\bar F(x)-P(T>x)\bar F(x)\sim n\bar F(x)$. Y $P(\max>x)=1-F(x)^n\sim n\bar F(x)$.
 
 ∎
 
 **Corolario 14.9** (el máximo explica la suma grande). Bajo el teorema, $P(\max_iX_i>x\mid X_1+\dots+X_n>x)\to1$.
 
-**Demostración · [Corolario 14.9](https://aaramirez.github.io/mate-teoria-del-riesgo/14-ruina-con-colas-pesadas.html#tr14-max).** El suceso $\{\max>x\}$ está contenido en $\{\text{suma}>x\}$, así que la condicional es $P(\max>x)/P(\text{suma}>x)$, cociente de dos cantidades equivalentes a $n\bar F(x)$. $\blacksquare$
+**Demostración · [Corolario 14.9](https://aaramirez.github.io/mate-teoria-del-riesgo/14-ruina-con-colas-pesadas.html#tr14-max).** El suceso $\{\max>x\}$ está contenido en $\{\text{suma}>x\}$, así que la condicional es $P(\max>x)/P(\text{suma}>x)$, cociente de dos cantidades equivalentes a $n\bar F(x)$.
 
 ∎
 
@@ -149,7 +149,7 @@ $$
 \bar F_I(x)=\frac1\mu\int_x^\infty\Bigl(1+\frac t\sigma\Bigr)^{-\alpha}dt=\frac1\mu\cdot\frac{\sigma}{\alpha-1}\Bigl(1+\frac x\sigma\Bigr)^{-(\alpha-1)}=\Bigl(1+\frac x\sigma\Bigr)^{-(\alpha-1)} .
 $$
 
-Para la exponencial, $\bar F_I(x)=\frac1\mu\int_x^\infty e^{-t/\mu}dt=e^{-x/\mu}$. $\blacksquare$
+Para la exponencial, $\bar F_I(x)=\frac1\mu\int_x^\infty e^{-t/\mu}dt=e^{-x/\mu}$.
 
 ∎
 
@@ -184,7 +184,7 @@ $$
 Cada cociente tiende a $n$ (es [Teorema 14.8](https://aaramirez.github.io/mate-teoria-del-riesgo/14-ruina-con-colas-pesadas.html#tr14-n) para la Pareto; en general, la definición de subexponencial). Elige $\varepsilon$ con $p(1+\varepsilon)<1$, posible porque $p<1$. Por el lema de Kesten cada término está acotado por $(1-p)K\,[p(1+\varepsilon)]^n$, que suma una serie finita. Por convergencia dominada se puede pasar el límite dentro de la serie:
 
 $$
-\lim_{u\to\infty}\frac{\psi(u)}{\bar F_I(u)}=\sum_{n=1}^\infty(1-p)\,p^n\,n=\frac{p}{1-p}=\frac1\theta .\qquad\blacksquare
+\lim_{u\to\infty}\frac{\psi(u)}{\bar F_I(u)}=\sum_{n=1}^\infty(1-p)\,p^n\,n=\frac{p}{1-p}=\frac1\theta .
 $$
 
 ∎

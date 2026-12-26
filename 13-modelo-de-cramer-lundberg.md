@@ -73,7 +73,7 @@ La idea: con deriva a favor de las pérdidas o nula, el paseo $S_n$ sube por enc
 
 **Caso $\theta=0$.** Aquí $E[Y]=0$ y $\sigma^2=\operatorname{Var}Y=\operatorname{Var}X+c^2/\lambda^2$ es positiva y finita. Fija $K>0$ y sea $A_n=\{S_n>K\sigma\sqrt n\}$. Por el teorema central del límite, $P(A_n)\to1-\Phi(K)>0$. Como $P(\limsup A_n)\ge\limsup P(A_n)$, el suceso $B=\{A_n\text{ ocurre para infinitos }n\}$ tiene probabilidad positiva. Ahora bien, $B$ no cambia si se permutan un número finito de las $Y_i$, porque a partir de cierto $n$ la suma $S_n$ no se entera. Por la **ley 0-1 de Hewitt-Savage** (*Hewitt-Savage zero-one law*), un suceso así, con variables independientes e idénticamente distribuidas, tiene probabilidad 0 o 1. Luego $P(B)=1$: con seguridad $S_n$ supera $K\sigma\sqrt n$ infinitas veces, y en particular supera $u$.
 
-**Caso $\theta>0$.** $S_n/n\to-\theta\mu<0$, así que $S_n\to-\infty$ y $\sup_nS_n$ es el máximo de un número finito de términos positivos, finito. Entonces $\psi(u)=P(\sup_nS_n>u)\to0$. $\blacksquare$
+**Caso $\theta>0$.** $S_n/n\to-\theta\mu<0$, así que $S_n\to-\infty$ y $\sup_nS_n$ es el máximo de un número finito de términos positivos, finito. Entonces $\psi(u)=P(\sup_nS_n>u)\to0$.
 
 ∎
 
@@ -105,7 +105,7 @@ Equivale a $E[e^{rY}]=1$, porque $E[e^{-rcW}]=\lambda/(\lambda+cr)$ y así $E[e^
 
 Falta ver que $h\to\infty$. Si $r_\infty<\infty$ es porque $M_X\to\infty$ y $cr$ queda acotado. Si $r_\infty=\infty$, como $X>0$ hay $\delta>0$ con $P(X>\delta)=p>0$, así que $M_X(r)\ge pe^{r\delta}$, que crece más rápido que cualquier recta. En ambos casos $h$ se vuelve positiva y, por continuidad, hay una raíz.
 
-**La cota.** Para $x\ge0$, $e^{rx}\ge1+rx+r^2x^2/2$. Tomando esperanza en $r=R$: $1+(1+\theta)\mu R=M_X(R)\ge1+\mu R+R^2E[X^2]/2$, de donde $\theta\mu\ge RE[X^2]/2$. $\blacksquare$
+**La cota.** Para $x\ge0$, $e^{rx}\ge1+rx+r^2x^2/2$. Tomando esperanza en $r=R$: $1+(1+\theta)\mu R=M_X(R)\ge1+\mu R+R^2E[X^2]/2$, de donde $\theta\mu\ge RE[X^2]/2$.
 
 ∎
 
@@ -153,7 +153,7 @@ $$
 1\ge E\bigl[Z_\sigma\,\mathbf 1\{\sigma\le n\}\bigr]\ge e^{Ru}\,P(\sigma\le n),
 $$
 
-porque en la ruina $S_\sigma>u$. Al hacer $n\to\infty$, $P(\sigma\le n)\uparrow\psi(u)$. $\blacksquare$
+porque en la ruina $S_\sigma>u$. Al hacer $n\to\infty$, $P(\sigma\le n)\uparrow\psi(u)$.
 
 ∎
 
@@ -169,7 +169,7 @@ $$
 \psi(u)=\frac{e^{-Ru}}{E\bigl[e^{RD}\mid\tau<\infty\bigr]}.\tag{13.6}
 $$
 
-**Demostración · [Corolario 13.9](https://aaramirez.github.io/mate-teoria-del-riesgo/13-modelo-de-cramer-lundberg.html#tr13-identidad).** De $E[Z_{\sigma\wedge n}]=1$ sale $1=E[Z_\sigma\mathbf 1\{\sigma\le n\}]+E[Z_n\mathbf 1\{\sigma>n\}]$. En el segundo término $S_n\le u$, así que $Z_n\le e^{Ru}$ está acotada, y como $S_n\to-\infty$, $Z_n\to0$: por convergencia dominada el término se anula. Queda $1=E[e^{RS_\sigma}\mathbf 1\{\sigma<\infty\}]$. En la ruina $S_\sigma=u+D$, de modo que $1=e^{Ru}\,\psi(u)\,E[e^{RD}\mid\tau<\infty]$. $\blacksquare$
+**Demostración · [Corolario 13.9](https://aaramirez.github.io/mate-teoria-del-riesgo/13-modelo-de-cramer-lundberg.html#tr13-identidad).** De $E[Z_{\sigma\wedge n}]=1$ sale $1=E[Z_\sigma\mathbf 1\{\sigma\le n\}]+E[Z_n\mathbf 1\{\sigma>n\}]$. En el segundo término $S_n\le u$, así que $Z_n\le e^{Ru}$ está acotada, y como $S_n\to-\infty$, $Z_n\to0$: por convergencia dominada el término se anula. Queda $1=E[e^{RS_\sigma}\mathbf 1\{\sigma<\infty\}]$. En la ruina $S_\sigma=u+D$, de modo que $1=e^{Ru}\,\psi(u)\,E[e^{RD}\mid\tau<\infty]$.
 
 ∎
 
@@ -266,7 +266,7 @@ $$
 \psi(u)=\frac{1}{1+\theta}\exp\!\left(-\frac{\theta\,u}{(1+\theta)\mu}\right).\tag{13.7}
 $$
 
-**Demostración · [Teorema 13.10](https://aaramirez.github.io/mate-teoria-del-riesgo/13-modelo-de-cramer-lundberg.html#tr13-expo).** Mira el siniestro que arruina. Justo antes, la reserva vale $v\ge0$, y el monto cumple $X>v$; el déficit es $D=X-v$. La exponencial **no tiene memoria**: $P(X-v>y\mid X>v)=e^{-y/\mu}$, sea cual sea $v$. Luego, dada la ruina, $D$ es exponencial de media $\mu$, y $E[e^{RD}]=1/(1-\mu R)$. Con $R=\theta/((1+\theta)\mu)$ es $1-\mu R=1/(1+\theta)$, así que el denominador de [(13.6)](https://aaramirez.github.io/mate-teoria-del-riesgo/13-modelo-de-cramer-lundberg.html#eq:tr13-identidad) vale $1+\theta$. $\blacksquare$
+**Demostración · [Teorema 13.10](https://aaramirez.github.io/mate-teoria-del-riesgo/13-modelo-de-cramer-lundberg.html#tr13-expo).** Mira el siniestro que arruina. Justo antes, la reserva vale $v\ge0$, y el monto cumple $X>v$; el déficit es $D=X-v$. La exponencial **no tiene memoria**: $P(X-v>y\mid X>v)=e^{-y/\mu}$, sea cual sea $v$. Luego, dada la ruina, $D$ es exponencial de media $\mu$, y $E[e^{RD}]=1/(1-\mu R)$. Con $R=\theta/((1+\theta)\mu)$ es $1-\mu R=1/(1+\theta)$, así que el denominador de [(13.6)](https://aaramirez.github.io/mate-teoria-del-riesgo/13-modelo-de-cramer-lundberg.html#eq:tr13-identidad) vale $1+\theta$.
 
 ∎
 
@@ -322,7 +322,7 @@ $$
 G(z,y)=G(0,y)+\frac\lambda c\left[\int_0^zG(z-x,y)\,\bar F(x)\,dx-\int_y^{y+z}\bar F(x)\,dx\right].
 $$
 
-Se hace $z\to\infty$. $G(z,y)\le\psi(z)\to0$ por [Teorema 13.4](https://aaramirez.github.io/mate-teoria-del-riesgo/13-modelo-de-cramer-lundberg.html#tr13-neto); la primera integral también tiende a 0 por convergencia dominada, porque $\bar F$ es integrable y $G(z-x,y)\to0$. Por tanto $0=G(0,y)-\frac\lambda c\int_y^\infty\bar F$. $\blacksquare$
+Se hace $z\to\infty$. $G(z,y)\le\psi(z)\to0$ por [Teorema 13.4](https://aaramirez.github.io/mate-teoria-del-riesgo/13-modelo-de-cramer-lundberg.html#tr13-neto); la primera integral también tiende a 0 por convergencia dominada, porque $\bar F$ es integrable y $G(z-x,y)\to0$. Por tanto $0=G(0,y)-\frac\lambda c\int_y^\infty\bar F$.
 
 ∎
 
@@ -336,7 +336,7 @@ $$
 \psi(u)=(1-p)\sum_{n=1}^\infty p^n\,\overline{F_I^{*n}}(u).\tag{13.11}
 $$
 
-**Demostración · [Teorema 13.14](https://aaramirez.github.io/mate-teoria-del-riesgo/13-modelo-de-cramer-lundberg.html#tr13-pk).** Sea $L=\sup_{t\ge0}(S(t)-ct)$, finito por [Teorema 13.4](https://aaramirez.github.io/mate-teoria-del-riesgo/13-modelo-de-cramer-lundberg.html#tr13-neto); la ruina ocurre justo si $L>u$. Desde el inicio, la pérdida neta supera 0 con probabilidad $\psi(0)=p$, y por [(13.10)](https://aaramirez.github.io/mate-teoria-del-riesgo/13-modelo-de-cramer-lundberg.html#eq:tr13-def0) la cantidad en que lo supera la primera vez, $Z_1$, tiene distribución $F_I$. Ese instante es un tiempo de parada (es un instante de siniestro), y las esperas y los montos posteriores son independientes del pasado e iguales en distribución a los originales: el proceso vuelve a empezar desde el nuevo récord. Por tanto cada récord es seguido de otro con probabilidad $p$, independientemente de la historia, y el exceso tiene de nuevo distribución $F_I$. El número de récords es geométrico y $L$ es la suma de las alturas. $\blacksquare$
+**Demostración · [Teorema 13.14](https://aaramirez.github.io/mate-teoria-del-riesgo/13-modelo-de-cramer-lundberg.html#tr13-pk).** Sea $L=\sup_{t\ge0}(S(t)-ct)$, finito por [Teorema 13.4](https://aaramirez.github.io/mate-teoria-del-riesgo/13-modelo-de-cramer-lundberg.html#tr13-neto); la ruina ocurre justo si $L>u$. Desde el inicio, la pérdida neta supera 0 con probabilidad $\psi(0)=p$, y por [(13.10)](https://aaramirez.github.io/mate-teoria-del-riesgo/13-modelo-de-cramer-lundberg.html#eq:tr13-def0) la cantidad en que lo supera la primera vez, $Z_1$, tiene distribución $F_I$. Ese instante es un tiempo de parada (es un instante de siniestro), y las esperas y los montos posteriores son independientes del pasado e iguales en distribución a los originales: el proceso vuelve a empezar desde el nuevo récord. Por tanto cada récord es seguido de otro con probabilidad $p$, independientemente de la historia, y el exceso tiene de nuevo distribución $F_I$. El número de récords es geométrico y $L$ es la suma de las alturas.
 
 ∎
 

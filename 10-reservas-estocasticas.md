@@ -69,7 +69,7 @@ Pero un algoritmo no dice cuánto se equivoca. Para eso hace falta verlo como es
 
 **Proposición 10.2** (el factor ponderado como mínimos cuadrados). Con $F_{i,j}=C_{i,j+1}/C_{i,j}$, el factor $\hat f_j$ de [(10.1)](https://aaramirez.github.io/mate-teoria-del-riesgo/10-reservas-estocasticas.html#eq:tr10-factor) minimiza $\sum_i C_{i,j}(F_{i,j}-f)^2$, es decir, es el promedio de los factores individuales ponderado por $C_{i,j}$.
 
-**Demostración · [Proposición 10.2](https://aaramirez.github.io/mate-teoria-del-riesgo/10-reservas-estocasticas.html#tr10-wls).** La derivada en $f$ de $\sum C_{i,j}(F_{i,j}-f)^2$ es $-2\sum C_{i,j}(F_{i,j}-f)$; anulándola, $f=\sum C_{i,j}F_{i,j}/\sum C_{i,j}=\sum C_{i,j+1}/\sum C_{i,j}$. La segunda derivada, $2\sum C_{i,j}>0$, confirma el mínimo. $\blacksquare$
+**Demostración · [Proposición 10.2](https://aaramirez.github.io/mate-teoria-del-riesgo/10-reservas-estocasticas.html#tr10-wls).** La derivada en $f$ de $\sum C_{i,j}(F_{i,j}-f)^2$ es $-2\sum C_{i,j}(F_{i,j}-f)$; anulándola, $f=\sum C_{i,j}F_{i,j}/\sum C_{i,j}=\sum C_{i,j+1}/\sum C_{i,j}$. La segunda derivada, $2\sum C_{i,j}>0$, confirma el mínimo.
 
 ∎
 
@@ -83,7 +83,7 @@ Thomas Mack publicó en 1993 los supuestos mínimos que hacen del chain ladder u
 
 **Teorema 10.4** (factores insesgados y no correlacionados). Bajo (M1) y (M2), $E[\hat f_j\mid\mathcal B_j]=f_j$, de modo que $\hat f_j$ es insesgado, y para $j<k$ los factores $\hat f_j$ y $\hat f_k$ no están correlacionados: $E[\hat f_j\hat f_k]=f_jf_k$. Con (M3), $\operatorname{Var}(\hat f_j\mid\mathcal B_j)=\sigma_j^2/S_j$, con $S_j=\sum_{i\le 6-j}C_{i,j}$.
 
-**Demostración · [Teorema 10.4](https://aaramirez.github.io/mate-teoria-del-riesgo/10-reservas-estocasticas.html#tr10-insesgado).** Por (M2) y (M1), $E[C_{i,j+1}\mid\mathcal B_j]=f_jC_{i,j}$, porque las otras filas no informan sobre la fila $i$. Como $S_j$ es conocido dado $\mathcal B_j$, $E[\hat f_j\mid\mathcal B_j]=\sum E[C_{i,j+1}\mid\mathcal B_j]/S_j=f_j\sum C_{i,j}/S_j=f_j$, y por la [esperanza total](https://aaramirez.github.io/mate-probabilidades-avanzadas/04-esperanza-condicional.html) $E[\hat f_j]=f_j$. Para $j<k$, $\hat f_j$ depende solo de datos hasta el desarrollo $j+1\le k$, así que es conocido dado $\mathcal B_k$: $E[\hat f_j\hat f_k]=E\bigl[\hat f_j\,E[\hat f_k\mid\mathcal B_k]\bigr]=f_kE[\hat f_j]=f_jf_k$. La varianza sale de (M3) y la independencia entre filas: $\operatorname{Var}(\hat f_j\mid\mathcal B_j)=\sum\sigma_j^2C_{i,j}/S_j^2=\sigma_j^2/S_j$. $\blacksquare$
+**Demostración · [Teorema 10.4](https://aaramirez.github.io/mate-teoria-del-riesgo/10-reservas-estocasticas.html#tr10-insesgado).** Por (M2) y (M1), $E[C_{i,j+1}\mid\mathcal B_j]=f_jC_{i,j}$, porque las otras filas no informan sobre la fila $i$. Como $S_j$ es conocido dado $\mathcal B_j$, $E[\hat f_j\mid\mathcal B_j]=\sum E[C_{i,j+1}\mid\mathcal B_j]/S_j=f_j\sum C_{i,j}/S_j=f_j$, y por la [esperanza total](https://aaramirez.github.io/mate-probabilidades-avanzadas/04-esperanza-condicional.html) $E[\hat f_j]=f_j$. Para $j<k$, $\hat f_j$ depende solo de datos hasta el desarrollo $j+1\le k$, así que es conocido dado $\mathcal B_k$: $E[\hat f_j\hat f_k]=E\bigl[\hat f_j\,E[\hat f_k\mid\mathcal B_k]\bigr]=f_kE[\hat f_j]=f_jf_k$. La varianza sale de (M3) y la independencia entre filas: $\operatorname{Var}(\hat f_j\mid\mathcal B_j)=\sum\sigma_j^2C_{i,j}/S_j^2=\sigma_j^2/S_j$.
 
 ∎
 
@@ -123,7 +123,7 @@ $$
 \operatorname{msep}(\hat R_i)=\underbrace{\operatorname{Var}(C_{i,7}\mid D)}_{\text{proceso}}+\underbrace{\bigl(E[C_{i,7}\mid D]-\hat C_{i,7}\bigr)^2}_{\text{estimación}}.
 $$
 
-**Demostración · [Proposición 10.5](https://aaramirez.github.io/mate-teoria-del-riesgo/10-reservas-estocasticas.html#tr10-descomposicion).** Como $\hat R_i-R_i=\hat C_{i,7}-C_{i,7}$ y $\hat C_{i,7}$ es función de $D$, $E[(C_{i,7}-\hat C_{i,7})^2\mid D]=\operatorname{Var}(C_{i,7}\mid D)+\bigl(E[C_{i,7}\mid D]-\hat C_{i,7}\bigr)^2$, por la identidad $E[(Y-c)^2]=\operatorname{Var}Y+(EY-c)^2$ condicional a $D$. $\blacksquare$
+**Demostración · [Proposición 10.5](https://aaramirez.github.io/mate-teoria-del-riesgo/10-reservas-estocasticas.html#tr10-descomposicion).** Como $\hat R_i-R_i=\hat C_{i,7}-C_{i,7}$ y $\hat C_{i,7}$ es función de $D$, $E[(C_{i,7}-\hat C_{i,7})^2\mid D]=\operatorname{Var}(C_{i,7}\mid D)+\bigl(E[C_{i,7}\mid D]-\hat C_{i,7}\bigr)^2$, por la identidad $E[(Y-c)^2]=\operatorname{Var}Y+(EY-c)^2$ condicional a $D$.
 
 ∎
 
@@ -133,7 +133,7 @@ $$
 \operatorname{Var}(C_{i,7}\mid D)=C_{i,7-i}\sum_{k=7-i}^{6}\Bigl(\prod_{m=7-i}^{k-1}f_m\Bigr)\sigma_k^2\prod_{m=k+1}^{6}f_m^2.
 $$
 
-**Demostración · [Proposición 10.6](https://aaramirez.github.io/mate-teoria-del-riesgo/10-reservas-estocasticas.html#tr10-proceso).** Por la varianza total, $\operatorname{Var}(C_{i,k+1}\mid D)=E\bigl[\sigma_k^2C_{i,k}\mid D\bigr]+\operatorname{Var}(f_kC_{i,k}\mid D)=\sigma_k^2E[C_{i,k}\mid D]+f_k^2\operatorname{Var}(C_{i,k}\mid D)$, con $E[C_{i,k}\mid D]=C_{i,7-i}\prod_{m=7-i}^{k-1}f_m$ y varianza nula en la diagonal. Desarrollando la recursión desde $k=7-i$ hasta $6$, cada término $\sigma_k^2E[C_{i,k}]$ se multiplica por los $f_m^2$ de los pasos posteriores. $\blacksquare$
+**Demostración · [Proposición 10.6](https://aaramirez.github.io/mate-teoria-del-riesgo/10-reservas-estocasticas.html#tr10-proceso).** Por la varianza total, $\operatorname{Var}(C_{i,k+1}\mid D)=E\bigl[\sigma_k^2C_{i,k}\mid D\bigr]+\operatorname{Var}(f_kC_{i,k}\mid D)=\sigma_k^2E[C_{i,k}\mid D]+f_k^2\operatorname{Var}(C_{i,k}\mid D)$, con $E[C_{i,k}\mid D]=C_{i,7-i}\prod_{m=7-i}^{k-1}f_m$ y varianza nula en la diagonal. Desarrollando la recursión desde $k=7-i$ hasta $6$, cada término $\sigma_k^2E[C_{i,k}]$ se multiplica por los $f_m^2$ de los pasos posteriores.
 
 ∎
 
@@ -169,7 +169,7 @@ $$
 \hat f_k=\frac{\sum_{i\le6-k}C_{i,k+1}}{\sum_{i\le6-k}C_{i,k}}=\frac{\beta_{k+1}A_{k+1}}{\beta_kA_{k+1}}=\frac{\beta_{k+1}}{\beta_k}.
 $$
 
-El costo último ajustado de la fila $i$ es $x_i\beta_7=C_{i,7-i}\,\beta_7/\beta_{7-i}=C_{i,7-i}\prod_{k=7-i}^6\hat f_k$, el del chain ladder. $\blacksquare$
+El costo último ajustado de la fila $i$ es $x_i\beta_7=C_{i,7-i}\,\beta_7/\beta_{7-i}=C_{i,7-i}\prod_{k=7-i}^6\hat f_k$, el del chain ladder.
 
 ∎
 
@@ -221,7 +221,7 @@ $$
 
 **Proposición 10.8** (BF es una credibilidad). El costo último de Bornhuetter-Ferguson, $\hat C^{BF}_i=C_{i,7-i}+(1-Z_i)U_i$, es la combinación $Z_i\hat C^{CL}_i+(1-Z_i)U_i$ con $\hat C^{CL}_i=F_iC_{i,7-i}$.
 
-**Demostración · [Proposición 10.8](https://aaramirez.github.io/mate-teoria-del-riesgo/10-reservas-estocasticas.html#tr10-bf).** $Z_i\hat C^{CL}_i=F_iC_{i,7-i}/F_i=C_{i,7-i}$. Sumando $(1-Z_i)U_i$ sale $\hat C^{BF}_i$. $\blacksquare$
+**Demostración · [Proposición 10.8](https://aaramirez.github.io/mate-teoria-del-riesgo/10-reservas-estocasticas.html#tr10-bf).** $Z_i\hat C^{CL}_i=F_iC_{i,7-i}/F_i=C_{i,7-i}$. Sumando $(1-Z_i)U_i$ sale $\hat C^{BF}_i$.
 
 ∎
 

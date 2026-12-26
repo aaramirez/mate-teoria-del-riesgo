@@ -611,7 +611,7 @@ $$
 P\bigl(|T_n-nK|>\varepsilon\, n\log_2 n\bigr)\le\frac{2n^2\log_2 n}{\varepsilon^2n^2\log_2^2 n}=\frac{2}{\varepsilon^2\log_2 n}\to0.
 $$
 
-Así, $T_n/(n\log_2 n)\to 1$ en probabilidad, y como $P(S_n\neq T_n)\to0$, lo mismo vale para $S_n$. $\blacksquare$
+Así, $T_n/(n\log_2 n)\to 1$ en probabilidad, y como $P(S_n\neq T_n)\to0$, lo mismo vale para $S_n$.
 
 ∎
 
@@ -759,7 +759,7 @@ $$
 u(x)=E_{L_{v(x)}}[u]=v(x)\,u(b)+(1-v(x))\,u(w)=\underbrace{\bigl(u(b)-u(w)\bigr)}_{\alpha}v(x)+\underbrace{u(w)}_{\beta}.
 $$
 
-Como $\delta_b\succ\delta_w$, $\alpha>0$. $\blacksquare$
+Como $\delta_b\succ\delta_w$, $\alpha>0$.
 
 ∎
 
@@ -785,7 +785,7 @@ Muchas personas eligen $A$ sobre $B$ y $D$ sobre $C$.
 
 **Proposición 1.8** ($A\succ B$ y $D\succ C$ contradicen la utilidad esperada). No existe función $v$ que dé a la vez $E\,v(A)>E\,v(B)$ y $E\,v(D)>E\,v(C)$.
 
-**Demostración · [Proposición 1.8](https://aaramirez.github.io/mate-teoria-del-riesgo/01-utilidad-esperada.html#tr01-allais).** $E\,v(A)-E\,v(B)=v_1-\bigl(0{,}89v_1+0{,}10v_5+0{,}01v_0\bigr)=0{,}11v_1-0{,}10v_5-0{,}01v_0$, con $v_1=v(1\text{ M})$, etc. Y $E\,v(C)-E\,v(D)=(0{,}11v_1+0{,}89v_0)-(0{,}10v_5+0{,}90v_0)=0{,}11v_1-0{,}10v_5-0{,}01v_0$. Las dos diferencias son la **misma**: $E\,v(A)>E\,v(B)$ equivale a $E\,v(C)>E\,v(D)$. $\blacksquare$
+**Demostración · [Proposición 1.8](https://aaramirez.github.io/mate-teoria-del-riesgo/01-utilidad-esperada.html#tr01-allais).** $E\,v(A)-E\,v(B)=v_1-\bigl(0{,}89v_1+0{,}10v_5+0{,}01v_0\bigr)=0{,}11v_1-0{,}10v_5-0{,}01v_0$, con $v_1=v(1\text{ M})$, etc. Y $E\,v(C)-E\,v(D)=(0{,}11v_1+0{,}89v_0)-(0{,}10v_5+0{,}90v_0)=0{,}11v_1-0{,}10v_5-0{,}01v_0$. Las dos diferencias son la **misma**: $E\,v(A)>E\,v(B)$ equivale a $E\,v(C)>E\,v(D)$.
 
 ∎
 
@@ -835,13 +835,13 @@ $$
 v(x)\le v(m)+c\,(x-m),\tag{1.4}
 $$
 
-la **recta de apoyo** en $m$. Aplicando la esperanza a [(1.4)](https://aaramirez.github.io/mate-teoria-del-riesgo/01-utilidad-esperada.html#eq:tr01-apoyo) con $x=X$: $E[v(X)]\le v(m)+c\,(E[X]-m)=v(m)$. Si $v$ es estrictamente cóncava, [(1.4)](https://aaramirez.github.io/mate-teoria-del-riesgo/01-utilidad-esperada.html#eq:tr01-apoyo) es estricta para $x\ne m$; y como $X$ no es constante, $P(X\ne m)>0$, así que la esperanza de la diferencia es positiva. $\blacksquare$
+la **recta de apoyo** en $m$. Aplicando la esperanza a [(1.4)](https://aaramirez.github.io/mate-teoria-del-riesgo/01-utilidad-esperada.html#eq:tr01-apoyo) con $x=X$: $E[v(X)]\le v(m)+c\,(E[X]-m)=v(m)$. Si $v$ es estrictamente cóncava, [(1.4)](https://aaramirez.github.io/mate-teoria-del-riesgo/01-utilidad-esperada.html#eq:tr01-apoyo) es estricta para $x\ne m$; y como $X$ no es constante, $P(X\ne m)>0$, así que la esperanza de la diferencia es positiva.
 
 ∎
 
 **Corolario 1.13** (la concavidad es aversión al riesgo). Si $v$ es creciente y estrictamente cóncava, para toda lotería no degenerada el equivalente cierto es menor que la media: la persona prefiere recibir $E[X]$ seguro antes que $X$.
 
-**Demostración · [Corolario 1.13](https://aaramirez.github.io/mate-teoria-del-riesgo/01-utilidad-esperada.html#tr01-aversion).** Por [Teorema 1.12](https://aaramirez.github.io/mate-teoria-del-riesgo/01-utilidad-esperada.html#tr01-jensen), $v(\text{EC})=E[v(X)]<v(E[X])$, y como $v$ es creciente, $\text{EC}<E[X]$. $\blacksquare$
+**Demostración · [Corolario 1.13](https://aaramirez.github.io/mate-teoria-del-riesgo/01-utilidad-esperada.html#tr01-aversion).** Por [Teorema 1.12](https://aaramirez.github.io/mate-teoria-del-riesgo/01-utilidad-esperada.html#tr01-jensen), $v(\text{EC})=E[v(X)]<v(E[X])$, y como $v$ es creciente, $\text{EC}<E[X]$.
 
 ∎
 
@@ -1036,7 +1036,7 @@ El cociente no cambia con $v\mapsto\alpha v+\beta$, $\alpha>0$. Es positivo si $
 
 **Proposición 2.5** (las utilidades de aversión absoluta constante). $r(w)=a$ para todo $w$ si y solo si, salvo transformación afín creciente, $v(w)=-e^{-aw}$ (si $a>0$), $v(w)=w$ (si $a=0$) o $v(w)=e^{-aw}$ (si $a<0$).
 
-**Demostración · [Proposición 2.5](https://aaramirez.github.io/mate-teoria-del-riesgo/02-aversion-al-riesgo-y-seguro.html#tr02-cara).** La condición es $v''/v'=-a$, es decir, $(\ln v')'=-a$. Integrando, $v'(w)=C e^{-aw}$ con $C>0$ (porque $v'>0$). Integrando otra vez: si $a\ne0$, $v(w)=-\dfrac Ca e^{-aw}+D$, que es $\alpha(-e^{-aw})+D$ con $\alpha=C/a$ si $a>0$, y $(C/|a|)\,e^{-aw}+D$ si $a<0$; si $a=0$, $v(w)=Cw+D$. El recíproco es una derivada directa. $\blacksquare$
+**Demostración · [Proposición 2.5](https://aaramirez.github.io/mate-teoria-del-riesgo/02-aversion-al-riesgo-y-seguro.html#tr02-cara).** La condición es $v''/v'=-a$, es decir, $(\ln v')'=-a$. Integrando, $v'(w)=C e^{-aw}$ con $C>0$ (porque $v'>0$). Integrando otra vez: si $a\ne0$, $v(w)=-\dfrac Ca e^{-aw}+D$, que es $\alpha(-e^{-aw})+D$ con $\alpha=C/a$ si $a>0$, y $(C/|a|)\,e^{-aw}+D$ si $a<0$; si $a=0$, $v(w)=Cw+D$. El recíproco es una derivada directa.
 
 ∎
 
@@ -1077,7 +1077,7 @@ $$
 Igualando, $\delta\bigl(v'(m)-\tfrac12 v''(\eta)\delta\bigr)=-\tfrac12v''(m)t^2\sigma^2+O(t^3)$. El paréntesis tiende a $v'(m)>0$, así que $\delta=O(t^2)$; entonces $\delta^2=O(t^4)$ y
 
 $$
-\delta=-\frac{v''(m)}{2v'(m)}t^2\sigma^2+O(t^3)=\tfrac12 r(m)\,t^2\sigma^2+O(t^3).\qquad\blacksquare
+\delta=-\frac{v''(m)}{2v'(m)}t^2\sigma^2+O(t^3)=\tfrac12 r(m)\,t^2\sigma^2+O(t^3).
 $$
 
 ∎
@@ -1098,7 +1098,7 @@ $$
 v_1(w-\pi_1^{+})=E\bigl[h(v_2(w-X))\bigr]\le h\bigl(E[v_2(w-X)]\bigr)=h\bigl(v_2(w-\pi_2^{+})\bigr)=v_1(w-\pi_2^{+}).
 $$
 
-Como $v_1$ es creciente, $w-\pi_1^{+}\le w-\pi_2^{+}$. $\blacksquare$
+Como $v_1$ es creciente, $w-\pi_1^{+}\le w-\pi_2^{+}$.
 
 ∎
 
@@ -1110,7 +1110,7 @@ La ecuación [(2.1)](https://aaramirez.github.io/mate-teoria-del-riesgo/02-avers
 
 **Proposición 2.9** (la prima máxima es al menos la pérdida esperada). Si $v$ es creciente y cóncava, $\pi^{+}\ge E[X]$, con desigualdad estricta si $v$ es estrictamente cóncava y $X$ no es constante.
 
-**Demostración · [Proposición 2.9](https://aaramirez.github.io/mate-teoria-del-riesgo/02-aversion-al-riesgo-y-seguro.html#tr02-cota).** Por [Jensen](https://aaramirez.github.io/mate-teoria-del-riesgo/01-utilidad-esperada.html), $E[v(w-X)]\le v(w-E[X])$, es decir, $v(w-\pi^{+})\le v(w-E[X])$. Como $v$ crece, $w-\pi^{+}\le w-E[X]$. Las estrictas salen de la versión estricta. $\blacksquare$
+**Demostración · [Proposición 2.9](https://aaramirez.github.io/mate-teoria-del-riesgo/02-aversion-al-riesgo-y-seguro.html#tr02-cota).** Por [Jensen](https://aaramirez.github.io/mate-teoria-del-riesgo/01-utilidad-esperada.html), $E[v(w-X)]\le v(w-E[X])$, es decir, $v(w-\pi^{+})\le v(w-E[X])$. Como $v$ crece, $w-\pi^{+}\le w-E[X]$. Las estrictas salen de la versión estricta.
 
 ∎
 
@@ -1120,7 +1120,7 @@ $$
 \pi^{+}=\frac1a\ln M_X(a).\tag{2.3}
 $$
 
-**Demostración · [Proposición 2.10](https://aaramirez.github.io/mate-teoria-del-riesgo/02-aversion-al-riesgo-y-seguro.html#tr02-exp).** $-e^{-a(w-\pi)}=-E\bigl[e^{-a(w-X)}\bigr]=-e^{-aw}M_X(a)$. Se cancela $e^{-aw}>0$ y queda $e^{a\pi}=M_X(a)$. $\blacksquare$
+**Demostración · [Proposición 2.10](https://aaramirez.github.io/mate-teoria-del-riesgo/02-aversion-al-riesgo-y-seguro.html#tr02-exp).** $-e^{-a(w-\pi)}=-E\bigl[e^{-a(w-X)}\bigr]=-e^{-aw}M_X(a)$. Se cancela $e^{-aw}>0$ y queda $e^{a\pi}=M_X(a)$.
 
 ∎
 
@@ -1240,7 +1240,7 @@ $$
 
 **Proposición 2.12** (la prima mínima y la zona de negociación). (a) $\pi^{-}\ge E[X]$. (b) Con $u$ exponencial de aversión $a$, $\pi^{-}=\frac1a\ln M_X(a)$, la misma fórmula que la del asegurado, y es creciente en $a$. (c) Hay una **zona de negociación** (*bargaining range*), primas que ambos aceptan, si y solo si $\pi^{-}\le\pi^{+}$.
 
-**Demostración · [Proposición 2.12](https://aaramirez.github.io/mate-teoria-del-riesgo/02-aversion-al-riesgo-y-seguro.html#tr02-min-cota).** (a) Por Jensen, $u(W)=E[u(W+\pi^{-}-X)]\le u(W+\pi^{-}-E[X])$, y como $u$ crece, $\pi^{-}\ge E[X]$. (b) $-e^{-aW}=-e^{-a(W+\pi)}E[e^{aX}]$ da $e^{a\pi}=M_X(a)$. Para $0<a<b$, Jensen con la función convexa $y\mapsto y^{b/a}$ da $E[e^{bX}]=E\bigl[(e^{aX})^{b/a}\bigr]\ge\bigl(E[e^{aX}]\bigr)^{b/a}$, así que $\frac1b\ln M_X(b)\ge\frac1a\ln M_X(a)$. (c) Las dos partes aceptan las primas de $(-\infty,\pi^{+}]$ y de $[\pi^{-},\infty)$; la intersección es no vacía cuando $\pi^{-}\le\pi^{+}$. $\blacksquare$
+**Demostración · [Proposición 2.12](https://aaramirez.github.io/mate-teoria-del-riesgo/02-aversion-al-riesgo-y-seguro.html#tr02-min-cota).** (a) Por Jensen, $u(W)=E[u(W+\pi^{-}-X)]\le u(W+\pi^{-}-E[X])$, y como $u$ crece, $\pi^{-}\ge E[X]$. (b) $-e^{-aW}=-e^{-a(W+\pi)}E[e^{aX}]$ da $e^{a\pi}=M_X(a)$. Para $0<a<b$, Jensen con la función convexa $y\mapsto y^{b/a}$ da $E[e^{bX}]=E\bigl[(e^{aX})^{b/a}\bigr]\ge\bigl(E[e^{aX}]\bigr)^{b/a}$, así que $\frac1b\ln M_X(b)\ge\frac1a\ln M_X(a)$. (c) Las dos partes aceptan las primas de $(-\infty,\pi^{+}]$ y de $[\pi^{-},\infty)$; la intersección es no vacía cuando $\pi^{-}\le\pi^{+}$.
 
 ∎
 
@@ -1287,7 +1287,7 @@ $$
 E\,v(y)\le E\,v(y_d)+v'(w-\pi-d)\,E[y-y_d]=E\,v(y_d),
 $$
 
-porque $E[y-y_d]=E[I(X)]-E[(X-d)_+]=P-P=0$. Si $v$ es estrictamente cóncava y $y\ne y_d$ con probabilidad positiva, [(2.5)](https://aaramirez.github.io/mate-teoria-del-riesgo/02-aversion-al-riesgo-y-seguro.html#eq:tr02-tangente) es estricta en ese conjunto. $\blacksquare$
+porque $E[y-y_d]=E[I(X)]-E[(X-d)_+]=P-P=0$. Si $v$ es estrictamente cóncava y $y\ne y_d$ con probabilidad positiva, [(2.5)](https://aaramirez.github.io/mate-teoria-del-riesgo/02-aversion-al-riesgo-y-seguro.html#eq:tr02-tangente) es estricta en ese conjunto.
 
 ∎
 
@@ -1297,7 +1297,7 @@ No hizo falta suponer una familia de utilidad: **toda** persona aversa prefiere 
 
 **Proposición 2.16** (el deducible minimiza la varianza retenida). Si $E[I(X)]=E[(X-d)_+]$ y $X$ tiene varianza finita, $\operatorname{Var}\bigl(X-I(X)\bigr)\ge\operatorname{Var}(X\wedge d)$.
 
-**Demostración · [Proposición 2.16](https://aaramirez.github.io/mate-teoria-del-riesgo/02-aversion-al-riesgo-y-seguro.html#tr02-varianza).** Sea $R=X-I(X)$, con $E[R]=E[X\wedge d]$. Para cualquier variable, $\operatorname{Var}(R)=E[(R-d)^2]-(E[R]-d)^2$, y el último término es igual para $R$ y para $X\wedge d$. Basta ver $(R-d)^2\ge(X\wedge d-d)^2$ en cada resultado. Si $X\le d$, $0\le R\le X\le d$, así que $d-R\ge d-X\ge0$. Si $X>d$, el lado derecho es cero. $\blacksquare$
+**Demostración · [Proposición 2.16](https://aaramirez.github.io/mate-teoria-del-riesgo/02-aversion-al-riesgo-y-seguro.html#tr02-varianza).** Sea $R=X-I(X)$, con $E[R]=E[X\wedge d]$. Para cualquier variable, $\operatorname{Var}(R)=E[(R-d)^2]-(E[R]-d)^2$, y el último término es igual para $R$ y para $X\wedge d$. Basta ver $(R-d)^2\ge(X\wedge d-d)^2$ en cada resultado. Si $X\le d$, $0\le R\le X\le d$, así que $d-R\ge d-X\ge0$. Si $X>d$, el lado derecho es cero.
 
 ∎
 
@@ -1464,7 +1464,7 @@ La pregunta práctica no es si recargar, sino cuánto. Un criterio a un año: fi
 
 **Proposición 3.3** (recargo para un nivel de insuficiencia). Si $S$ es aproximadamente normal, el recargo que deja $P(S>(1+\theta)E[S])=\varepsilon$ es $\theta=z_{1-\varepsilon}\,\sigma_S/E[S]$. Con $S$ **Poisson compuesta** (*compound Poisson*: la suma de un número Poisson de montos independientes), $\theta=z_{1-\varepsilon}\sqrt{E[X^2]}\big/(\mu\sqrt{\lambda})$, que decrece como $1/\sqrt{\lambda}$.
 
-**Demostración · [Proposición 3.3](https://aaramirez.github.io/mate-teoria-del-riesgo/03-principios-de-prima.html#tr03-recargo).** $P(S>(1+\theta)E[S])=P\bigl((S-E[S])/\sigma_S>\theta E[S]/\sigma_S\bigr)$. Con la aproximación normal es $1-\Phi(\theta E[S]/\sigma_S)$; igualando a $\varepsilon$ resulta $\theta E[S]/\sigma_S=z_{1-\varepsilon}$. Para la Poisson compuesta, $E[S]=\lambda\mu$ y $\operatorname{Var}S=\lambda E[X^2]$ (se demuestra en el [cap. 7](https://aaramirez.github.io/mate-teoria-del-riesgo/07-modelo-colectivo.html)), así que $\sigma_S/E[S]=\sqrt{E[X^2]}/(\mu\sqrt\lambda)$. $\blacksquare$
+**Demostración · [Proposición 3.3](https://aaramirez.github.io/mate-teoria-del-riesgo/03-principios-de-prima.html#tr03-recargo).** $P(S>(1+\theta)E[S])=P\bigl((S-E[S])/\sigma_S>\theta E[S]/\sigma_S\bigr)$. Con la aproximación normal es $1-\Phi(\theta E[S]/\sigma_S)$; igualando a $\varepsilon$ resulta $\theta E[S]/\sigma_S=z_{1-\varepsilon}$. Para la Poisson compuesta, $E[S]=\lambda\mu$ y $\operatorname{Var}S=\lambda E[X^2]$ (se demuestra en el [cap. 7](https://aaramirez.github.io/mate-teoria-del-riesgo/07-modelo-colectivo.html)), así que $\sigma_S/E[S]=\sqrt{E[X^2]}/(\mu\sqrt\lambda)$.
 
 ∎
 
@@ -1512,7 +1512,7 @@ $$
 
 **Proposición 3.7** (la utilidad cero recarga). Si $v$ es estrictamente creciente, a lo sumo un $\pi$ cumple [(3.2)](https://aaramirez.github.io/mate-teoria-del-riesgo/03-principios-de-prima.html#eq:tr03-uc); si además es cóncava, ese $\pi$ cumple $\pi\ge E[X]$.
 
-**Demostración · [Proposición 3.7](https://aaramirez.github.io/mate-teoria-del-riesgo/03-principios-de-prima.html#tr03-uc-pura).** El lado izquierdo crece estrictamente con $\pi$ porque $v$ crece: de ahí la unicidad. Por la desigualdad de Jensen ([cap. 1](https://aaramirez.github.io/mate-teoria-del-riesgo/01-utilidad-esperada.html)), $v(w)=E[v(w+\pi-X)]\le v(w+\pi-E[X])$, y como $v$ es creciente, $w\le w+\pi-E[X]$. $\blacksquare$
+**Demostración · [Proposición 3.7](https://aaramirez.github.io/mate-teoria-del-riesgo/03-principios-de-prima.html#tr03-uc-pura).** El lado izquierdo crece estrictamente con $\pi$ porque $v$ crece: de ahí la unicidad. Por la desigualdad de Jensen ([cap. 1](https://aaramirez.github.io/mate-teoria-del-riesgo/01-utilidad-esperada.html)), $v(w)=E[v(w+\pi-X)]\le v(w+\pi-E[X])$, y como $v$ es creciente, $w\le w+\pi-E[X]$.
 
 ∎
 
@@ -1534,7 +1534,7 @@ no depende de la riqueza $w$, es aditiva para pérdidas independientes, es creci
 
 **Creciente en $a$ y límite.** Sea $K(a)=\ln M_X(a)$ la **generatriz de cumulantes** (*cumulant generating function*), que es convexa (lo prueba [Teorema 3.12](https://aaramirez.github.io/mate-teoria-del-riesgo/03-principios-de-prima.html#tr03-esscher), donde $K''=\operatorname{Var}_h\ge0$) con $K(0)=0$. Para una función convexa que vale 0 en 0, la pendiente de la cuerda $K(a)/a$ es creciente. Y $\lim_{a\downarrow0}K(a)/a=K'(0)=E[X]$.
 
-**No excesiva.** Si $X\le m$, $M_X(a)\le e^{am}$ y $\pi_a[X]\le m$. $\blacksquare$
+**No excesiva.** Si $X\le m$, $M_X(a)\le e^{am}$ y $\pi_a[X]\le m$.
 
 ∎
 
@@ -1570,7 +1570,7 @@ $$
 \frac{d}{dh}\frac{M'(h)}{M(h)}=\frac{M''(h)}{M(h)}-\left(\frac{M'(h)}{M(h)}\right)^{\!2}=E_h[X^2]-E_h[X]^2=\operatorname{Var}_h(X),
 $$
 
-que es $\ge0$ y solo vale 0 si $X$ es constante bajo $f_h$, que tiene el mismo soporte que $f$. $\blacksquare$
+que es $\ge0$ y solo vale 0 si $X$ es constante bajo $f_h$, que tiene el mismo soporte que $f$.
 
 ∎
 
@@ -1687,7 +1687,7 @@ La aditividad solo tiene sentido con independencia: si $X=Y$, el riesgo no se di
 
 **No excesiva.** El exponencial es [Teorema 3.9](https://aaramirez.github.io/mate-teoria-del-riesgo/03-principios-de-prima.html#tr03-exp); Esscher es un promedio de valores de $X$ ponderados por $e^{hX}$, así que no pasa del mayor. Contraejemplos: sea $X$ igual a $20\,000$ con probabilidad $q$ y 0 si no. El valor esperado cobra $1{,}2\cdot20\,000q>20\,000$ si $q>0{,}834$; la varianza, $20\,000q+10^{-4}\cdot20\,000^2q(1-q)>20\,000$ si $q>0{,}5$; la desviación, $20\,000\bigl(q+0{,}2\sqrt{q(1-q)}\bigr)>20\,000$ si $q>25/26\approx0{,}962$.
 
-**Monotonía.** El valor esperado y el exponencial la heredan de $E$ y de $M_X$. Varianza y desviación la violan: con $Y=20\,000$ fija se tiene $X\le Y$ pero $\pi[X]>\pi[Y]$ cuando $X$ es excesiva. Para Esscher ver [Ejemplo 3.15](https://aaramirez.github.io/mate-teoria-del-riesgo/03-principios-de-prima.html#tr03-nomono). $\blacksquare$
+**Monotonía.** El valor esperado y el exponencial la heredan de $E$ y de $M_X$. Varianza y desviación la violan: con $Y=20\,000$ fija se tiene $X\le Y$ pero $\pi[X]>\pi[Y]$ cuando $X$ es excesiva. Para Esscher ver [Ejemplo 3.15](https://aaramirez.github.io/mate-teoria-del-riesgo/03-principios-de-prima.html#tr03-nomono).
 
 ∎
 
@@ -1846,7 +1846,7 @@ $$
 
 para $x\ge0$, y $F_X(x)=0$ si $x<0$.
 
-**Demostración · [Proposición 4.3](https://aaramirez.github.io/mate-teoria-del-riesgo/04-modelo-individual.html#tr04-mezcla).** Para $x\ge0$, condicionando en $I$: $P(X\le x)=P(I=0)\cdot 1+P(I=1)\,P(B\le x)=(1-q)+qF_B(x)$, porque $B$ es independiente de $I$. Para $x<0$, $X\ge0$ siempre. $\blacksquare$
+**Demostración · [Proposición 4.3](https://aaramirez.github.io/mate-teoria-del-riesgo/04-modelo-individual.html#tr04-mezcla).** Para $x\ge0$, condicionando en $I$: $P(X\le x)=P(I=0)\cdot 1+P(I=1)\,P(B\le x)=(1-q)+qF_B(x)$, porque $B$ es independiente de $I$. Para $x<0$, $X\ge0$ siempre.
 
 ∎
 
@@ -1865,7 +1865,7 @@ para $x\ge0$, y $F_X(x)=0$ si $x<0$.
 3. $\operatorname{Var}X=q\operatorname{Var}B+q(1-q)\,E[B]^2$.
 4. $\mu_3(X)=qE[B^3]-3q^2E[B]E[B^2]+2q^3E[B]^3$, y el **coeficiente de sesgo** (*skewness*) es $\gamma=\mu_3/(\operatorname{Var}X)^{3/2}$.
 
-**Demostración · [Teorema 4.5](https://aaramirez.github.io/mate-teoria-del-riesgo/04-modelo-individual.html#tr04-momentos).** (1) $X^k=I^kB^k=IB^k$ porque $I$ vale 0 o 1; por independencia $E[IB^k]=qE[B^k]$. (2) es (1) con $k=1$. (3) $\operatorname{Var}X=qE[B^2]-q^2E[B]^2=q\bigl(E[B^2]-E[B]^2\bigr)+(q-q^2)E[B]^2$. (4) $\mu_3=E[X^3]-3E[X]E[X^2]+2E[X]^3$; se reemplazan los momentos de (1). $\blacksquare$
+**Demostración · [Teorema 4.5](https://aaramirez.github.io/mate-teoria-del-riesgo/04-modelo-individual.html#tr04-momentos).** (1) $X^k=I^kB^k=IB^k$ porque $I$ vale 0 o 1; por independencia $E[IB^k]=qE[B^k]$. (2) es (1) con $k=1$. (3) $\operatorname{Var}X=qE[B^2]-q^2E[B]^2=q\bigl(E[B^2]-E[B]^2\bigr)+(q-q^2)E[B]^2$. (4) $\mu_3=E[X^3]-3E[X]E[X^2]+2E[X]^3$; se reemplazan los momentos de (1).
 
 ∎
 
@@ -1883,7 +1883,7 @@ La fórmula (3) separa dos fuentes de incertidumbre: cuánto varía el monto **s
 
 **Proposición 4.7** (generatrices de la mezcla y de la suma). (a) $M_X(r)=1-q+qM_B(r)$ y, si $B$ es entera, $P_X(z)=1-q+qP_B(z)$. (b) Si $X$ e $Y$ son independientes, $M_{X+Y}=M_XM_Y$ y $P_{X+Y}=P_XP_Y$.
 
-**Demostración · [Proposición 4.7](https://aaramirez.github.io/mate-teoria-del-riesgo/04-modelo-individual.html#tr04-genx).** (a) Condicionando en $I$: $E[e^{rIB}]=(1-q)e^0+qE[e^{rB}]$; con $z^X$, igual. (b) $E[e^{r(X+Y)}]=E[e^{rX}e^{rY}]=E[e^{rX}]E[e^{rY}]$ por independencia; con $z^{X+Y}$, igual. $\blacksquare$
+**Demostración · [Proposición 4.7](https://aaramirez.github.io/mate-teoria-del-riesgo/04-modelo-individual.html#tr04-genx).** (a) Condicionando en $I$: $E[e^{rIB}]=(1-q)e^0+qE[e^{rB}]$; con $z^X$, igual. (b) $E[e^{r(X+Y)}]=E[e^{rX}e^{rY}]=E[e^{rX}]E[e^{rY}]$ por independencia; con $z^{X+Y}$, igual.
 
 ∎
 
@@ -1917,7 +1917,7 @@ $$
 
 Para discretas en los enteros, $p_S(s)=\sum_yp_X(s-y)\,p_Y(y)$; para densidades, $f_S(s)=\int f_X(s-y)\,f_Y(y)\,dy$.
 
-**Demostración · [Proposición 4.8](https://aaramirez.github.io/mate-teoria-del-riesgo/04-modelo-individual.html#tr04-conv).** Condicionando en $Y=y$, por independencia $P(X+y\le s\mid Y=y)=F_X(s-y)$; integrando contra la distribución de $Y$ sale [(4.5)](https://aaramirez.github.io/mate-teoria-del-riesgo/04-modelo-individual.html#eq:tr04-conv). El caso discreto es la misma cuenta con sumas, y el continuo, derivando. $\blacksquare$
+**Demostración · [Proposición 4.8](https://aaramirez.github.io/mate-teoria-del-riesgo/04-modelo-individual.html#tr04-conv).** Condicionando en $Y=y$, por independencia $P(X+y\le s\mid Y=y)=F_X(s-y)$; integrando contra la distribución de $Y$ sale [(4.5)](https://aaramirez.github.io/mate-teoria-del-riesgo/04-modelo-individual.html#eq:tr04-conv). El caso discreto es la misma cuenta con sumas, y el continuo, derivando.
 
 ∎
 
@@ -2251,7 +2251,7 @@ La exponencial es el caso $\alpha=1$ de la gamma y el caso $\tau=1$ de la Weibul
 **Demostración · [Proposición 5.3](https://aaramirez.github.io/mate-teoria-del-riesgo/05-distribuciones-de-severidad.html#tr05-momentos-ln).** En el primer caso $E[X^k]=E[e^{kY}]$ con $Y=\ln X\sim N(\mu_\ell,\sigma_\ell^2)$, que es la generatriz de momentos de una normal evaluada en $k$: $e^{k\mu_\ell+k^2\sigma_\ell^2/2}$. En el segundo, $T=(X/\eta)^\tau$ cumple $P(T>t)=P(X>\eta t^{1/\tau})=e^{-t}$: es exponencial de media 1. Luego $X=\eta T^{1/\tau}$ y
 
 $$
-E[X^k]=\eta^k\int_0^\infty t^{k/\tau}e^{-t}\,dt=\eta^k\,\Gamma(1+k/\tau).\qquad\blacksquare
+E[X^k]=\eta^k\int_0^\infty t^{k/\tau}e^{-t}\,dt=\eta^k\,\Gamma(1+k/\tau).
 $$
 
 ∎
@@ -2281,7 +2281,7 @@ $$
 E[e^{-\Theta x}]=\int_0^\infty e^{-\theta x}\,\frac{\eta^\alpha\theta^{\alpha-1}e^{-\eta\theta}}{\Gamma(\alpha)}\,d\theta=\frac{\eta^\alpha}{(\eta+x)^{\alpha}}\int_0^\infty\frac{(\eta+x)^\alpha\theta^{\alpha-1}e^{-(\eta+x)\theta}}{\Gamma(\alpha)}\,d\theta=\left(\frac{\eta}{\eta+x}\right)^{\alpha}.
 $$
 
-La última integral vale 1 porque es la de una densidad gamma. $\blacksquare$
+La última integral vale 1 porque es la de una densidad gamma.
 
 ∎
 
@@ -2303,7 +2303,7 @@ $$
 M_X(r)=\int_{-\infty}^{\infty}\frac{1}{\sqrt{2\pi}\,\sigma_\ell}\exp\!\left(re^{y}-\frac{(y-\mu_\ell)^2}{2\sigma_\ell^2}\right)dy .
 $$
 
-El exponente es $re^y-(y-\mu_\ell)^2/(2\sigma_\ell^2)$. Como $e^y$ crece más rápido que cualquier polinomio, para $r>0$ el exponente tiende a $+\infty$ cuando $y\to\infty$: el integrando no tiende a cero y la integral diverge. $\blacksquare$
+El exponente es $re^y-(y-\mu_\ell)^2/(2\sigma_\ell^2)$. Como $e^y$ crece más rápido que cualquier polinomio, para $r>0$ el exponente tiende a $+\infty$ cuando $y\to\infty$: el integrando no tiende a cero y la integral diverge.
 
 ∎
 
@@ -2323,7 +2323,7 @@ $$
 B(k+1,\alpha-k)=\frac{\Gamma(k+1)\,\Gamma(\alpha-k)}{\Gamma(\alpha+1)}.
 $$
 
-Como $\Gamma(\alpha+1)=\alpha\Gamma(\alpha)$, queda la fórmula. $\blacksquare$
+Como $\Gamma(\alpha+1)=\alpha\Gamma(\alpha)$, queda la fórmula.
 
 ∎
 
@@ -2359,13 +2359,13 @@ Si un siniestro ya superó $d$, ¿cuánto más va a costar en promedio? Esa es l
 
 **Lema 5.9** (el exceso medio como integral de la cola). Si $E[X]<\infty$ y $\bar F(d)>0$, entonces $e(d)=\dfrac{\int_d^\infty\bar F(x)\,dx}{\bar F(d)}$.
 
-**Demostración · [Lema 5.9](https://aaramirez.github.io/mate-teoria-del-riesgo/05-distribuciones-de-severidad.html#tr05-lema-e).** Para $X>d$, $X-d=\int_d^\infty\mathbf 1\{x<X\}\,dx$. Como el integrando es no negativo, se intercambia la esperanza y la integral (Tonelli): $E[(X-d)_+]=\int_d^\infty P(X>x)\,dx=\int_d^\infty\bar F(x)\,dx$. Y $E[X-d\mid X>d]=E[(X-d)_+]/P(X>d)$. $\blacksquare$
+**Demostración · [Lema 5.9](https://aaramirez.github.io/mate-teoria-del-riesgo/05-distribuciones-de-severidad.html#tr05-lema-e).** Para $X>d$, $X-d=\int_d^\infty\mathbf 1\{x<X\}\,dx$. Como el integrando es no negativo, se intercambia la esperanza y la integral (Tonelli): $E[(X-d)_+]=\int_d^\infty P(X>x)\,dx=\int_d^\infty\bar F(x)\,dx$. Y $E[X-d\mid X>d]=E[(X-d)_+]/P(X>d)$.
 
 ∎
 
 **Teorema 5.10** (exceso medio de la exponencial, la Pareto y la gamma de forma 2). Exponencial de escala $\eta$: $e(d)=\eta$, constante. Lomax con $\alpha>1$: $e(d)=\dfrac{\eta+d}{\alpha-1}$, lineal creciente. Gamma de forma 2 y escala $\eta$: $e(d)=\dfrac{\eta(2\eta+d)}{\eta+d}$, decreciente hacia $\eta$.
 
-**Demostración · [Teorema 5.10](https://aaramirez.github.io/mate-teoria-del-riesgo/05-distribuciones-de-severidad.html#tr05-e-formas).** Exponencial: $\int_d^\infty e^{-x/\eta}dx=\eta e^{-d/\eta}$, y al dividir por $\bar F(d)=e^{-d/\eta}$ queda $\eta$. Pareto: $\int_d^\infty\left(\tfrac{\eta}{\eta+x}\right)^{\alpha}dx=\dfrac{\eta^\alpha(\eta+d)^{1-\alpha}}{\alpha-1}$, y al dividir por $\eta^\alpha(\eta+d)^{-\alpha}$ queda $(\eta+d)/(\alpha-1)$. Gamma de forma 2: $\bar F(x)=(1+x/\eta)e^{-x/\eta}$ y, con $t=x/\eta$, $\int_d^\infty\bar F=\eta\int_{d/\eta}^\infty(1+t)e^{-t}dt=\eta(2+d/\eta)e^{-d/\eta}$. Al dividir por $(1+d/\eta)e^{-d/\eta}$ resulta $\eta(2\eta+d)/(\eta+d)$. $\blacksquare$
+**Demostración · [Teorema 5.10](https://aaramirez.github.io/mate-teoria-del-riesgo/05-distribuciones-de-severidad.html#tr05-e-formas).** Exponencial: $\int_d^\infty e^{-x/\eta}dx=\eta e^{-d/\eta}$, y al dividir por $\bar F(d)=e^{-d/\eta}$ queda $\eta$. Pareto: $\int_d^\infty\left(\tfrac{\eta}{\eta+x}\right)^{\alpha}dx=\dfrac{\eta^\alpha(\eta+d)^{1-\alpha}}{\alpha-1}$, y al dividir por $\eta^\alpha(\eta+d)^{-\alpha}$ queda $(\eta+d)/(\alpha-1)$. Gamma de forma 2: $\bar F(x)=(1+x/\eta)e^{-x/\eta}$ y, con $t=x/\eta$, $\int_d^\infty\bar F=\eta\int_{d/\eta}^\infty(1+t)e^{-t}dt=\eta(2+d/\eta)e^{-d/\eta}$. Al dividir por $(1+d/\eta)e^{-d/\eta}$ resulta $\eta(2\eta+d)/(\eta+d)$.
 
 ∎
 
@@ -2388,7 +2388,7 @@ Se escribe $X\wedge d=\min(X,d)$, de modo que $X=(X\wedge d)+(X-d)_+$: lo que re
 
 **Proposición 5.11** (la esperanza limitada). $E[X\wedge d]=\int_0^d\bar F(x)\,dx$, y por tanto $E[(X-d)_+]=E[X]-E[X\wedge d]$ y $e(d)=E[(X-d)_+]/\bar F(d)$. La **razón de eliminación de pérdidas** (LER, *loss elimination ratio*) es $E[X\wedge d]/E[X]$.
 
-**Demostración · [Proposición 5.11](https://aaramirez.github.io/mate-teoria-del-riesgo/05-distribuciones-de-severidad.html#tr05-lev).** Como $X\wedge d=\int_0^d\mathbf 1\{x<X\}\,dx$, por Tonelli $E[X\wedge d]=\int_0^d P(X>x)\,dx$. La segunda igualdad es la identidad $X=(X\wedge d)+(X-d)_+$ y la tercera es [Lema 5.9](https://aaramirez.github.io/mate-teoria-del-riesgo/05-distribuciones-de-severidad.html#tr05-lema-e). $\blacksquare$
+**Demostración · [Proposición 5.11](https://aaramirez.github.io/mate-teoria-del-riesgo/05-distribuciones-de-severidad.html#tr05-lev).** Como $X\wedge d=\int_0^d\mathbf 1\{x<X\}\,dx$, por Tonelli $E[X\wedge d]=\int_0^d P(X>x)\,dx$. La segunda igualdad es la identidad $X=(X\wedge d)+(X-d)_+$ y la tercera es [Lema 5.9](https://aaramirez.github.io/mate-teoria-del-riesgo/05-distribuciones-de-severidad.html#tr05-lema-e).
 
 ∎
 
@@ -2420,7 +2420,7 @@ $$
 E[Y_L]=\kappa\int_d^{u_{\max}}\bar F(x)\,dx,\qquad E[Y_L^2]=2\kappa^2\int_d^{u_{\max}}(x-d)\,\bar F(x)\,dx .
 $$
 
-**Demostración · [Proposición 5.12](https://aaramirez.github.io/mate-teoria-del-riesgo/05-distribuciones-de-severidad.html#tr05-capa).** La primera sale de [Proposición 5.11](https://aaramirez.github.io/mate-teoria-del-riesgo/05-distribuciones-de-severidad.html#tr05-lev) aplicada dos veces. Para la segunda, con $Z=(X\wedge u_{\max})-(X\wedge d)$, se tiene $Z^2=\int_0^{Z}2z\,dz=\int_0^{u_{\max}-d}2z\,\mathbf 1\{Z>z\}\,dz$. Para $0\le z<u_{\max}-d$, $Z>z$ equivale a $X>d+z$. Por Tonelli, $E[Z^2]=\int_0^{u_{\max}-d}2z\,\bar F(d+z)\,dz$, y el cambio $x=d+z$ da la fórmula. $\blacksquare$
+**Demostración · [Proposición 5.12](https://aaramirez.github.io/mate-teoria-del-riesgo/05-distribuciones-de-severidad.html#tr05-capa).** La primera sale de [Proposición 5.11](https://aaramirez.github.io/mate-teoria-del-riesgo/05-distribuciones-de-severidad.html#tr05-lev) aplicada dos veces. Para la segunda, con $Z=(X\wedge u_{\max})-(X\wedge d)$, se tiene $Z^2=\int_0^{Z}2z\,dz=\int_0^{u_{\max}-d}2z\,\mathbf 1\{Z>z\}\,dz$. Para $0\le z<u_{\max}-d$, $Z>z$ equivale a $X>d+z$. Por Tonelli, $E[Z^2]=\int_0^{u_{\max}-d}2z\,\bar F(d+z)\,dz$, y el cambio $x=d+z$ da la fórmula.
 
 ∎
 
@@ -2430,7 +2430,7 @@ Un detalle que la práctica olvida: **la inflación**. Si los montos suben un 10
 
 **Proposición 5.13** (inflación con deducible fijo). Si $X'=(1+i)X$, entonces $E[(X'-d)_+]=(1+i)\,E\!\left[\left(X-\tfrac{d}{1+i}\right)_+\right]$.
 
-**Demostración · [Proposición 5.13](https://aaramirez.github.io/mate-teoria-del-riesgo/05-distribuciones-de-severidad.html#tr05-inflacion).** $((1+i)X-d)_+=(1+i)\left(X-\frac{d}{1+i}\right)_+$ porque $1+i>0$; se toma esperanza. $\blacksquare$
+**Demostración · [Proposición 5.13](https://aaramirez.github.io/mate-teoria-del-riesgo/05-distribuciones-de-severidad.html#tr05-inflacion).** $((1+i)X-d)_+=(1+i)\left(X-\frac{d}{1+i}\right)_+$ porque $1+i>0$; se toma esperanza.
 
 ∎
 
@@ -2450,7 +2450,7 @@ Se tienen $x_1,\dots,x_n$ y una familia con parámetros $\phi$. La **máxima ver
 
 **Proposición 5.14** (máxima verosimilitud de la exponencial y la lognormal). Para la exponencial, $\hat\eta=\bar x$. Para la lognormal, con $y_i=\ln x_i$, $\hat\mu_\ell=\bar y$ y $\hat\sigma_\ell^2=\frac1n\sum(y_i-\bar y)^2$.
 
-**Demostración · [Proposición 5.14](https://aaramirez.github.io/mate-teoria-del-riesgo/05-distribuciones-de-severidad.html#tr05-mv).** Exponencial: $\ell=-n\ln\eta-\sum x_i/\eta$; $\ell'(\eta)=-n/\eta+\sum x_i/\eta^2=0$ da $\eta=\bar x$, y $\ell'$ cambia de positiva a negativa, así que es un máximo. Lognormal: la densidad es $\frac{1}{x\sigma_\ell\sqrt{2\pi}}e^{-(\ln x-\mu_\ell)^2/(2\sigma_\ell^2)}$, así que $\ell=-\sum y_i-\frac n2\ln(2\pi\sigma_\ell^2)-\frac{1}{2\sigma_\ell^2}\sum(y_i-\mu_\ell)^2$. El primer sumando no depende de los parámetros: es la verosimilitud normal de los logaritmos, cuyo máximo está en la media y la varianza (dividida por $n$) de los $y_i$. $\blacksquare$
+**Demostración · [Proposición 5.14](https://aaramirez.github.io/mate-teoria-del-riesgo/05-distribuciones-de-severidad.html#tr05-mv).** Exponencial: $\ell=-n\ln\eta-\sum x_i/\eta$; $\ell'(\eta)=-n/\eta+\sum x_i/\eta^2=0$ da $\eta=\bar x$, y $\ell'$ cambia de positiva a negativa, así que es un máximo. Lognormal: la densidad es $\frac{1}{x\sigma_\ell\sqrt{2\pi}}e^{-(\ln x-\mu_\ell)^2/(2\sigma_\ell^2)}$, así que $\ell=-\sum y_i-\frac n2\ln(2\pi\sigma_\ell^2)-\frac{1}{2\sigma_\ell^2}\sum(y_i-\mu_\ell)^2$. El primer sumando no depende de los parámetros: es la verosimilitud normal de los logaritmos, cuyo máximo está en la media y la varianza (dividida por $n$) de los $y_i$.
 
 ∎
 
@@ -2748,7 +2748,7 @@ $$
 
 Si $a<1$, la serie binomial da $\sum_k\frac{\Gamma(r+k)}{\Gamma(r)k!}a^k=(1-a)^{-r}$, y la distribución es válida con $p_0=(1-a)^r$: es la binomial negativa con $a=\mu/(r+\mu)$. Si $a\ge1$, los coeficientes $\frac{\Gamma(r+k)}{\Gamma(r)k!}$ se comportan como $k^{r-1}/\Gamma(r)$ para $k$ grande, y $\sum k^{r-1}$ diverge porque $r-1>-1$; con $a^k\ge1$, la suma de los $p_k$ es infinita: no hay distribución.
 
-**Caso $a<0$.** La cantidad $a+b/k$ tiende a $a<0$, así que hay un primer $k_0$ con $a+b/k_0\le0$. Si fuera negativa, $p_{k_0}<0$, porque $p_{k_0-1}>0$. Luego debe ser $a+b/k_0=0$, es decir $b=-ak_0$, con $k_0\ge2$ porque $a+b>0$. Poniendo $m=k_0-1\ge1$ queda $b=-a(m+1)$, $p_k=0$ para $k>m$ y, para $k\le m$, $a+b/k=(-a)(m+1-k)/k$, de modo que $p_k=p_0(-a)^k\binom mk$. Con $q=-a/(1-a)$ es la binomial$(m,q)$. $\blacksquare$
+**Caso $a<0$.** La cantidad $a+b/k$ tiende a $a<0$, así que hay un primer $k_0$ con $a+b/k_0\le0$. Si fuera negativa, $p_{k_0}<0$, porque $p_{k_0-1}>0$. Luego debe ser $a+b/k_0=0$, es decir $b=-ak_0$, con $k_0\ge2$ porque $a+b>0$. Poniendo $m=k_0-1\ge1$ queda $b=-a(m+1)$, $p_k=0$ para $k>m$ y, para $k\le m$, $a+b/k=(-a)(m+1-k)/k$, de modo que $p_k=p_0(-a)^k\binom mk$. Con $q=-a/(1-a)$ es la binomial$(m,q)$.
 
 ∎
 
@@ -2764,7 +2764,7 @@ Con $r=1{,}25$ y $\mu=0{,}10$: $a=0{,}07407$ y $b=0{,}01852$.
 
 **Proposición 6.5** (media y varianza en la clase (a, b, 0)). Para $a<1$, $E[N]=\dfrac{a+b}{1-a}$ y $\operatorname{Var}(N)=\dfrac{a+b}{(1-a)^2}$, de modo que $\operatorname{Var}(N)/E[N]=1/(1-a)$.
 
-**Demostración · [Proposición 6.5](https://aaramirez.github.io/mate-teoria-del-riesgo/06-distribuciones-de-frecuencia.html#tr06-momentos-ab).** Multiplicando [(6.1)](https://aaramirez.github.io/mate-teoria-del-riesgo/06-distribuciones-de-frecuencia.html#eq:tr06-ab0) por $k$, $kp_k=(ak+b)p_{k-1}$. Sumando en $k\ge1$ y con $j=k-1$, $E[N]=\sum_j(a(j+1)+b)p_j=aE[N]+a+b$, lo que da la media $m=(a+b)/(1-a)$. Con $k^2p_k=k(ak+b)p_{k-1}$, $E[N^2]=\sum_j(j+1)(aj+a+b)p_j=aE[N^2]+(2a+b)m+a+b$. Como $a+b=(1-a)m$, resulta $2a+b=a+(1-a)m$ y $(1-a)E[N^2]=am+(1-a)(m^2+m)$. Entonces $E[N^2]=\frac{am}{1-a}+m^2+m$ y $\operatorname{Var}(N)=\frac{am}{1-a}+m=\frac{m}{1-a}$. $\blacksquare$
+**Demostración · [Proposición 6.5](https://aaramirez.github.io/mate-teoria-del-riesgo/06-distribuciones-de-frecuencia.html#tr06-momentos-ab).** Multiplicando [(6.1)](https://aaramirez.github.io/mate-teoria-del-riesgo/06-distribuciones-de-frecuencia.html#eq:tr06-ab0) por $k$, $kp_k=(ak+b)p_{k-1}$. Sumando en $k\ge1$ y con $j=k-1$, $E[N]=\sum_j(a(j+1)+b)p_j=aE[N]+a+b$, lo que da la media $m=(a+b)/(1-a)$. Con $k^2p_k=k(ak+b)p_{k-1}$, $E[N^2]=\sum_j(j+1)(aj+a+b)p_j=aE[N^2]+(2a+b)m+a+b$. Como $a+b=(1-a)m$, resulta $2a+b=a+(1-a)m$ y $(1-a)E[N^2]=am+(1-a)(m^2+m)$. Entonces $E[N^2]=\frac{am}{1-a}+m^2+m$ y $\operatorname{Var}(N)=\frac{am}{1-a}+m=\frac{m}{1-a}$.
 
 ∎
 
@@ -2795,7 +2795,7 @@ $$
 La integral es $\Gamma(k+r)/(1+r/\mu)^{k+r}$. Como $1+r/\mu=(\mu+r)/\mu$,
 
 $$
-P(N=k)=\frac{\Gamma(k+r)}{k!\,\Gamma(r)}\left(\frac r\mu\right)^{r}\left(\frac{\mu}{r+\mu}\right)^{k+r}=\frac{\Gamma(k+r)}{k!\,\Gamma(r)}\left(\frac{r}{r+\mu}\right)^{r}\left(\frac{\mu}{r+\mu}\right)^{k}.\qquad\blacksquare
+P(N=k)=\frac{\Gamma(k+r)}{k!\,\Gamma(r)}\left(\frac r\mu\right)^{r}\left(\frac{\mu}{r+\mu}\right)^{k+r}=\frac{\Gamma(k+r)}{k!\,\Gamma(r)}\left(\frac{r}{r+\mu}\right)^{r}\left(\frac{\mu}{r+\mu}\right)^{k}.
 $$
 
 ∎
@@ -2826,7 +2826,7 @@ $$
 
 Hay igualdad si y solo si $\Theta$ es constante.
 
-**Demostración · [Teorema 6.7](https://aaramirez.github.io/mate-teoria-del-riesgo/06-distribuciones-de-frecuencia.html#tr06-var-mezcla).** $E[N]=E[E[N\mid\Theta]]=E[\Theta]$. Por la ley de la varianza total ([Probabilidades avanzadas](https://aaramirez.github.io/mate-probabilidades-avanzadas/04-esperanza-condicional.html)), $\operatorname{Var}(N)=E[\operatorname{Var}(N\mid\Theta)]+\operatorname{Var}(E[N\mid\Theta])$. Como $N\mid\Theta$ es Poisson, las dos, media y varianza condicional, valen $\Theta$. Queda $\operatorname{Var}(N)=E[\Theta]+\operatorname{Var}(\Theta)$. Y $\operatorname{Var}(\Theta)=0$ solo si $\Theta$ es constante casi con seguridad. $\blacksquare$
+**Demostración · [Teorema 6.7](https://aaramirez.github.io/mate-teoria-del-riesgo/06-distribuciones-de-frecuencia.html#tr06-var-mezcla).** $E[N]=E[E[N\mid\Theta]]=E[\Theta]$. Por la ley de la varianza total ([Probabilidades avanzadas](https://aaramirez.github.io/mate-probabilidades-avanzadas/04-esperanza-condicional.html)), $\operatorname{Var}(N)=E[\operatorname{Var}(N\mid\Theta)]+\operatorname{Var}(E[N\mid\Theta])$. Como $N\mid\Theta$ es Poisson, las dos, media y varianza condicional, valen $\Theta$. Queda $\operatorname{Var}(N)=E[\Theta]+\operatorname{Var}(\Theta)$. Y $\operatorname{Var}(\Theta)=0$ solo si $\Theta$ es constante casi con seguridad.
 
 ∎
 
@@ -2954,7 +2954,7 @@ En los datos reales el número de ceros suele ser distinto del que predice la fa
 
 **Proposición 6.10** (momentos de la modificada en cero). $E[N^M]=c\,E[N]$ y $\operatorname{Var}(N^M)=c\,E[N^2]-c^2(E[N])^2$. Si $p_0^M\ge p_0$, entonces $N^M$ es la mezcla que vale $0$ con probabilidad $\pi=1-c$ y $N$ con probabilidad $1-\pi$.
 
-**Demostración · [Proposición 6.10](https://aaramirez.github.io/mate-teoria-del-riesgo/06-distribuciones-de-frecuencia.html#tr06-mod-momentos).** Para $g$ con $g(0)=0$, $E[g(N^M)]=\sum_{k\ge1}g(k)\,c\,p_k=c\,E[g(N)]$. Con $g(k)=k$ y $g(k)=k^2$ salen la media y $E[(N^M)^2]=cE[N^2]$, y la varianza es el segundo momento menos el cuadrado de la media. En la mezcla, $P(0)=\pi+(1-\pi)p_0=1-c(1-p_0)=p_0^M$ y $P(k)=(1-\pi)p_k=cp_k$ para $k\ge1$; como $p_0^M\ge p_0$ es $c\le1$ y $\pi\ge0$. $\blacksquare$
+**Demostración · [Proposición 6.10](https://aaramirez.github.io/mate-teoria-del-riesgo/06-distribuciones-de-frecuencia.html#tr06-mod-momentos).** Para $g$ con $g(0)=0$, $E[g(N^M)]=\sum_{k\ge1}g(k)\,c\,p_k=c\,E[g(N)]$. Con $g(k)=k$ y $g(k)=k^2$ salen la media y $E[(N^M)^2]=cE[N^2]$, y la varianza es el segundo momento menos el cuadrado de la media. En la mezcla, $P(0)=\pi+(1-\pi)p_0=1-c(1-p_0)=p_0^M$ y $P(k)=(1-\pi)p_k=cp_k$ para $k\ge1$; como $p_0^M\ge p_0$ es $c\le1$ y $\pi\ge0$.
 
 ∎
 
@@ -3146,7 +3146,7 @@ $$
 K_S'''=K_N'''\,(K_X')^3+3K_N''\,K_X'\,K_X''+K_N'\,K_X''',
 $$
 
-y al evaluar en $r=0$, donde $K_X(0)=0$, sale la fórmula. $\blacksquare$
+y al evaluar en $r=0$, donde $K_X(0)=0$, sale la fórmula.
 
 ∎
 
@@ -3184,7 +3184,7 @@ $$
 \varphi_S(t)=\prod_{i}e^{\lambda_i(\varphi_{X_i}(t)-1)}=\exp\Bigl(\lambda\Bigl(\sum_i\tfrac{\lambda_i}{\lambda}\varphi_{X_i}(t)-1\Bigr)\Bigr).
 $$
 
-La suma $\sum(\lambda_i/\lambda)\varphi_{X_i}$ es la función característica de la mezcla $F=\sum(\lambda_i/\lambda)F_i$. Así, $\varphi_S$ es la de una $\text{CP}(\lambda,F)$. $\blacksquare$
+La suma $\sum(\lambda_i/\lambda)\varphi_{X_i}$ es la función característica de la mezcla $F=\sum(\lambda_i/\lambda)F_i$. Así, $\varphi_S$ es la de una $\text{CP}(\lambda,F)$.
 
 ∎
 
@@ -3214,7 +3214,7 @@ $$
 M_S(s)=\Bigl(1-\frac{\lambda}{r}\bigl(M_X(s)-1\bigr)\Bigr)^{-r}=\Bigl(\frac{r}{r+\lambda-\lambda M_X(s)}\Bigr)^{r}=\Bigl(\frac{p}{1-qM_X(s)}\Bigr)^{r}.
 $$
 
-El miembro derecho es $P_N(M_X(s))$ con $N$ binomial negativa de parámetros $r$ y $p$, de modo que $S$ tiene la distribución de una suma aleatoria con esa $N$. $\blacksquare$
+El miembro derecho es $P_N(M_X(s))$ con $N$ binomial negativa de parámetros $r$ y $p$, de modo que $S$ tiene la distribución de una suma aleatoria con esa $N$.
 
 ∎
 
@@ -3240,7 +3240,7 @@ $$
 \sum_{j=0}^{s}j\,f_j\,f^{*(n-1)}_{s-j}=\frac sn\,f^{*n}_s.
 $$
 
-**Demostración · [Lema 7.6](https://aaramirez.github.io/mate-teoria-del-riesgo/07-modelo-colectivo.html#tr07-simetria).** El miembro izquierdo es $E\bigl[X_1\,\mathbf 1\{X_1+\dots+X_n=s\}\bigr]$ (en unidades de $h$), al separar $X_1=j$ del resto. Por simetría, ese número es igual para $X_2,\dots,X_n$. La suma de los $n$ es $E\bigl[(X_1+\dots+X_n)\mathbf 1\{\cdot=s\}\bigr]=s\,f^{*n}_s$, de donde cada uno vale $s\,f^{*n}_s/n$. $\blacksquare$
+**Demostración · [Lema 7.6](https://aaramirez.github.io/mate-teoria-del-riesgo/07-modelo-colectivo.html#tr07-simetria).** El miembro izquierdo es $E\bigl[X_1\,\mathbf 1\{X_1+\dots+X_n=s\}\bigr]$ (en unidades de $h$), al separar $X_1=j$ del resto. Por simetría, ese número es igual para $X_2,\dots,X_n$. La suma de los $n$ es $E\bigl[(X_1+\dots+X_n)\mathbf 1\{\cdot=s\}\bigr]=s\,f^{*n}_s$, de donde cada uno vale $s\,f^{*n}_s/n$.
 
 ∎
 
@@ -3268,7 +3268,7 @@ $$
 g_s=\sum_{j=0}^{s}\Bigl(a+\frac{bj}{s}\Bigr)f_j\,g_{s-j}=a f_0\,g_s+\sum_{j=1}^{s}\Bigl(a+\frac{bj}{s}\Bigr)f_j\,g_{s-j}.
 $$
 
-El término $j=0$ contiene $g_s$, con coeficiente $af_0<1$: se despeja. $\blacksquare$
+El término $j=0$ contiene $g_s$, con coeficiente $af_0<1$: se despeja.
 
 ∎
 
@@ -3312,7 +3312,7 @@ $$
 \tilde g_t=\frac1n\sum_{k=0}^{n-1}\omega^{kt}\,\hat g_k=\sum_{s\ge0}g_s\,\frac1n\sum_{k=0}^{n-1}\omega^{k(t-s)}.
 $$
 
-La suma interior es una serie geométrica de razón $\omega^{t-s}$: si $t-s$ es múltiplo de $n$, cada término vale 1 y el promedio es 1; si no, la suma es $(1-\omega^{n(t-s)})/(1-\omega^{t-s})=0$. Por lo tanto sobreviven exactamente los $s\equiv t\pmod n$, es decir, $s=t+mn$. El error es $\tilde g_t-g_t=\sum_{m\ge1}g_{t+mn}\ge0$, y al sumar sobre $t$ aparecen todos los $s\ge n$ una sola vez: $P(S\ge nh)$. $\blacksquare$
+La suma interior es una serie geométrica de razón $\omega^{t-s}$: si $t-s$ es múltiplo de $n$, cada término vale 1 y el promedio es 1; si no, la suma es $(1-\omega^{n(t-s)})/(1-\omega^{t-s})=0$. Por lo tanto sobreviven exactamente los $s\equiv t\pmod n$, es decir, $s=t+mn$. El error es $\tilde g_t-g_t=\sum_{m\ge1}g_{t+mn}\ge0$, y al sumar sobre $t$ aparecen todos los $s\ge n$ una sola vez: $P(S\ge nh)$.
 
 ∎
 
@@ -3423,7 +3423,7 @@ $$
 \alpha=\frac{4}{\gamma^2},\qquad\eta=\frac{\sigma_S\,\gamma}{2},\qquad k=m-\frac{2\sigma_S}{\gamma}.\tag{7.8}
 $$
 
-**Demostración · [Proposición 7.9](https://aaramirez.github.io/mate-teoria-del-riesgo/07-modelo-colectivo.html#tr07-gamma).** La traslación no cambia la varianza ni el tercer momento central. La asimetría de la gamma es $2/\sqrt\alpha$, así que $\gamma=2/\sqrt\alpha$ da $\alpha=4/\gamma^2$. La varianza es $\alpha\eta^2=\sigma_S^2$, de donde $\eta=\sigma_S/\sqrt\alpha=\sigma_S\gamma/2$. Por último, la media es $k+\alpha\eta=m$, con $\alpha\eta=2\sigma_S/\gamma$. $\blacksquare$
+**Demostración · [Proposición 7.9](https://aaramirez.github.io/mate-teoria-del-riesgo/07-modelo-colectivo.html#tr07-gamma).** La traslación no cambia la varianza ni el tercer momento central. La asimetría de la gamma es $2/\sqrt\alpha$, así que $\gamma=2/\sqrt\alpha$ da $\alpha=4/\gamma^2$. La varianza es $\alpha\eta^2=\sigma_S^2$, de donde $\eta=\sigma_S/\sqrt\alpha=\sigma_S\gamma/2$. Por último, la media es $k+\alpha\eta=m$, con $\alpha\eta=2\sigma_S/\gamma$.
 
 ∎
 
@@ -3694,7 +3694,7 @@ El término $\ln e_i$ entra en el predictor con coeficiente fijo en 1: es el **o
 
 **Proposición 8.3** (el offset equivale a modelar la tasa con pesos). La verosimilitud de $N_i\sim\text{Poisson}(e_i\lambda_i)$ con $\ln\lambda_i=x_i^\top\beta$ tiene las mismas ecuaciones de puntaje que la de la frecuencia observada $y_i=N_i/e_i$, como Poisson con media $\lambda_i$ y peso $e_i$.
 
-**Demostración · [Proposición 8.3](https://aaramirez.github.io/mate-teoria-del-riesgo/08-primas-a-priori-con-glm.html#tr08-offset-peso).** La log-verosimilitud del conteo es $\sum_i\bigl[N_i\ln(e_i\lambda_i)-e_i\lambda_i-\ln N_i!\bigr]=\sum_i e_i\bigl[y_i\ln\lambda_i-\lambda_i\bigr]+\text{constante}$, con $y_i=N_i/e_i$. El término entre corchetes es la log-verosimilitud de una observación Poisson de media $\lambda_i$, con peso $e_i$. Como la constante no depende de $\beta$, las derivadas respecto de $\beta$ coinciden. $\blacksquare$
+**Demostración · [Proposición 8.3](https://aaramirez.github.io/mate-teoria-del-riesgo/08-primas-a-priori-con-glm.html#tr08-offset-peso).** La log-verosimilitud del conteo es $\sum_i\bigl[N_i\ln(e_i\lambda_i)-e_i\lambda_i-\ln N_i!\bigr]=\sum_i e_i\bigl[y_i\ln\lambda_i-\lambda_i\bigr]+\text{constante}$, con $y_i=N_i/e_i$. El término entre corchetes es la log-verosimilitud de una observación Poisson de media $\lambda_i$, con peso $e_i$. Como la constante no depende de $\beta$, las derivadas respecto de $\beta$ coinciden.
 
 ∎
 
@@ -3762,7 +3762,7 @@ $$
 E[e^{tY}]=\exp\bigl(\lambda\bigl[(1-\eta t)^{-\alpha}-1\bigr]\bigr),
 $$
 
-que es la generatriz de la Poisson compuesta del [cap. 7](https://aaramirez.github.io/mate-teoria-del-riesgo/07-modelo-colectivo.html), con $M_X(t)=(1-\eta t)^{-\alpha}$. La generatriz es finita en un entorno de cero, así que determina la distribución. Queda por ver que ese miembro de la familia exponencial de dispersión exista, y lo construye la propia Poisson compuesta: $\lambda\eta^{-\alpha}$ no depende de $\mu$ y $-y/\eta=y\theta/\phi$, de modo que su densidad para $y>0$, y la masa $e^{-\lambda}$ en cero, tienen la forma [(8.1)](https://aaramirez.github.io/mate-teoria-del-riesgo/08-primas-a-priori-con-glm.html#eq:tr08-edf). $\blacksquare$
+que es la generatriz de la Poisson compuesta del [cap. 7](https://aaramirez.github.io/mate-teoria-del-riesgo/07-modelo-colectivo.html), con $M_X(t)=(1-\eta t)^{-\alpha}$. La generatriz es finita en un entorno de cero, así que determina la distribución. Queda por ver que ese miembro de la familia exponencial de dispersión exista, y lo construye la propia Poisson compuesta: $\lambda\eta^{-\alpha}$ no depende de $\mu$ y $-y/\eta=y\theta/\phi$, de modo que su densidad para $y>0$, y la masa $e^{-\lambda}$ en cero, tienen la forma [(8.1)](https://aaramirez.github.io/mate-teoria-del-riesgo/08-primas-a-priori-con-glm.html#eq:tr08-edf).
 
 ∎
 
@@ -3808,7 +3808,7 @@ $$
 \frac{\partial\ell}{\partial\beta_j}=\frac1\phi\sum_iw_i\bigl(y_i-b'(\theta_i)\bigr)x_{ij}=\frac1\phi\sum_iw_i(y_i-\mu_i)x_{ij}.
 $$
 
-En el máximo las derivadas son cero. La columna de unos da el total; la ficticia de un nivel, el total del nivel. En los niveles base, que no tienen ficticia, se resta del total lo de los demás niveles de esa variable. $\blacksquare$
+En el máximo las derivadas son cero. La columna de unos da el total; la ficticia de un nivel, el total del nivel. En los niveles base, que no tienen ficticia, se resta del total lo de los demás niveles de esa variable.
 
 ∎
 
@@ -4170,7 +4170,7 @@ donde $S$ es la pérdida total del grupo. Ese umbral es el **estándar de credib
 
 **Proposición 9.2** (el número de siniestros que exige la credibilidad completa). Sea $S=X_1+\dots+X_N$ con $N$ de Poisson de media $\lambda$, montos $X_i$ independientes de $N$ y entre sí, media $\mu_X$ y coeficiente de variación $c_X=\sigma_X/\mu_X$. Con la aproximación normal de $S$, la condición equivale a $\lambda\ge n_F=(z/k)^2(1+c_X^2)$, con $z=\Phi^{-1}\bigl((1+p)/2\bigr)$. Para la frecuencia sola, $n_F=(z/k)^2$.
 
-**Demostración · [Proposición 9.2](https://aaramirez.github.io/mate-teoria-del-riesgo/09-teoria-de-la-credibilidad.html#tr09-completa).** En la Poisson compuesta, $E[S]=\lambda\mu_X$ y $\operatorname{Var}S=\lambda E[X^2]=\lambda\mu_X^2(1+c_X^2)$. Estandarizando, $P(|S-E[S]|\le kE[S])\approx 2\Phi\!\left(kE[S]/\sqrt{\operatorname{Var}S}\right)-1=2\Phi\!\left(k\sqrt{\lambda/(1+c_X^2)}\right)-1$. Que sea al menos $p$ es $k\sqrt{\lambda/(1+c_X^2)}\ge z$, es decir, $\lambda\ge (z/k)^2(1+c_X^2)$. Para el conteo $N$, $c_X=0$. $\blacksquare$
+**Demostración · [Proposición 9.2](https://aaramirez.github.io/mate-teoria-del-riesgo/09-teoria-de-la-credibilidad.html#tr09-completa).** En la Poisson compuesta, $E[S]=\lambda\mu_X$ y $\operatorname{Var}S=\lambda E[X^2]=\lambda\mu_X^2(1+c_X^2)$. Estandarizando, $P(|S-E[S]|\le kE[S])\approx 2\Phi\!\left(kE[S]/\sqrt{\operatorname{Var}S}\right)-1=2\Phi\!\left(k\sqrt{\lambda/(1+c_X^2)}\right)-1$. Que sea al menos $p$ es $k\sqrt{\lambda/(1+c_X^2)}\ge z$, es decir, $\lambda\ge (z/k)^2(1+c_X^2)$. Para el conteo $N$, $c_X=0$.
 
 ∎
 
@@ -4180,7 +4180,7 @@ Con la elección habitual, $p=90\,\%$ y $k=5\,\%$, $z=1{,}6449$ y $n_F=1\,082{,}
 
 **Proposición 9.3** (regla de la raíz cuadrada). Si la media de $n$ observaciones tiene varianza proporcional a $1/n$ y con $n_F$ observaciones se alcanza el estándar, el mayor $Z$ para el que la contribución propia $Z\bar X_n$ no fluctúa más que la experiencia con credibilidad completa es $Z=\min\bigl(1,\sqrt{n/n_F}\bigr)$.
 
-**Demostración · [Proposición 9.3](https://aaramirez.github.io/mate-teoria-del-riesgo/09-teoria-de-la-credibilidad.html#tr09-raiz).** Con $\operatorname{Var}\bar X_n=v/n$, la varianza admitida es la de $\bar X_{n_F}$, es decir, $v/n_F$. La parte propia de la prima es $Z\bar X_n$, con varianza $Z^2v/n$. Exigir $Z^2v/n\le v/n_F$ da $Z\le\sqrt{n/n_F}$; como además $Z\le1$, el mayor valor es $\min(1,\sqrt{n/n_F})$. $\blacksquare$
+**Demostración · [Proposición 9.3](https://aaramirez.github.io/mate-teoria-del-riesgo/09-teoria-de-la-credibilidad.html#tr09-raiz).** Con $\operatorname{Var}\bar X_n=v/n$, la varianza admitida es la de $\bar X_{n_F}$, es decir, $v/n_F$. La parte propia de la prima es $Z\bar X_n$, con varianza $Z^2v/n$. Exigir $Z^2v/n\le v/n_F$ da $Z\le\sqrt{n/n_F}$; como además $Z\le1$, el mayor valor es $\min(1,\sqrt{n/n_F})$.
 
 ∎
 
@@ -4222,7 +4222,7 @@ $$
 E[\mu(\Theta)\mid x_1,\dots,x_n]=Z\bar x+(1-Z)\,x_0,\qquad Z=\frac{n}{n+n_0}.
 $$
 
-**Demostración · [Teorema 9.4](https://aaramirez.github.io/mate-teoria-del-riesgo/09-teoria-de-la-credibilidad.html#tr09-conjugada).** La idea: la derivada de la previa contiene a $\mu(\theta)$. En efecto, $\pi'(\theta)=n_0\bigl(x_0-b'(\theta)\bigr)\pi(\theta)$. Al integrar sobre $I$, el lado izquierdo es la diferencia de los valores de $\pi$ en los extremos, que es cero; luego $\int\bigl(x_0-b'(\theta)\bigr)\pi(\theta)\,d\theta=0$, es decir, $E[\mu(\Theta)]=x_0$. Ahora la posterior es proporcional a $\pi(\theta)\prod_ie^{\theta x_i-b(\theta)}=\exp\bigl\{(n_0x_0+n\bar x)\theta-(n_0+n)b(\theta)\bigr\}$, que tiene la misma forma con $n_0'=n_0+n$ y $x_0'=(n_0x_0+n\bar x)/(n_0+n)$. Como por hipótesis la posterior también se anula en los extremos, el paso anterior, aplicado a ella, da $E[\mu(\Theta)\mid x]=x_0'$, que es $Z\bar x+(1-Z)x_0$ con $Z=n/(n+n_0)$. $\blacksquare$
+**Demostración · [Teorema 9.4](https://aaramirez.github.io/mate-teoria-del-riesgo/09-teoria-de-la-credibilidad.html#tr09-conjugada).** La idea: la derivada de la previa contiene a $\mu(\theta)$. En efecto, $\pi'(\theta)=n_0\bigl(x_0-b'(\theta)\bigr)\pi(\theta)$. Al integrar sobre $I$, el lado izquierdo es la diferencia de los valores de $\pi$ en los extremos, que es cero; luego $\int\bigl(x_0-b'(\theta)\bigr)\pi(\theta)\,d\theta=0$, es decir, $E[\mu(\Theta)]=x_0$. Ahora la posterior es proporcional a $\pi(\theta)\prod_ie^{\theta x_i-b(\theta)}=\exp\bigl\{(n_0x_0+n\bar x)\theta-(n_0+n)b(\theta)\bigr\}$, que tiene la misma forma con $n_0'=n_0+n$ y $x_0'=(n_0x_0+n\bar x)/(n_0+n)$. Como por hipótesis la posterior también se anula en los extremos, el paso anterior, aplicado a ella, da $E[\mu(\Theta)\mid x]=x_0'$, que es $Z\bar x+(1-Z)x_0$ con $Z=n/(n+n_0)$.
 
 ∎
 
@@ -4258,13 +4258,13 @@ $$
 a-2aC+aC^2+s^2\sum c_i^2=a(1-C)^2+s^2\sum c_i^2.
 $$
 
-Para $C$ fijo, la desigualdad de Cauchy-Schwarz da $\sum c_i^2\ge C^2/n$, con igualdad solo si todos los $c_i$ valen $C/n$: conviene tratar igual a todos los años. Queda $V(C)=a(1-C)^2+s^2C^2/n$, una parábola convexa, con mínimo donde $V'(C)=-2a(1-C)+2s^2C/n=0$, o sea $C=na/(na+s^2)=n/(n+k)=Z$. Por tanto $L^{\star}=Z\bar X+(1-Z)m$ y $V(Z)=a(1-Z)^2+s^2Z^2/n=a(1-Z)$, usando $s^2Z/n=a(1-Z)$. $\blacksquare$
+Para $C$ fijo, la desigualdad de Cauchy-Schwarz da $\sum c_i^2\ge C^2/n$, con igualdad solo si todos los $c_i$ valen $C/n$: conviene tratar igual a todos los años. Queda $V(C)=a(1-C)^2+s^2C^2/n$, una parábola convexa, con mínimo donde $V'(C)=-2a(1-C)+2s^2C/n=0$, o sea $C=na/(na+s^2)=n/(n+k)=Z$. Por tanto $L^{\star}=Z\bar X+(1-Z)m$ y $V(Z)=a(1-Z)^2+s^2Z^2/n=a(1-Z)$, usando $s^2Z/n=a(1-Z)$.
 
 ∎
 
 **Corolario 9.8** (mejor aproximación a la prima bayesiana). Si $B=E[\mu(\Theta)\mid X_1,\dots,X_n]$ es la prima bayesiana, entonces $L^{\star}$ es también la función lineal que minimiza $E[(B-L)^2]$.
 
-**Demostración · [Corolario 9.8](https://aaramirez.github.io/mate-teoria-del-riesgo/09-teoria-de-la-credibilidad.html#tr09-proyeccion).** Como $B$ es la esperanza condicional, el error $\mu-B$ es ortogonal a toda función de los datos, en particular a $B-L$. Luego $E[(\mu-L)^2]=E[(\mu-B)^2]+E[(B-L)^2]$. El primer término no depende de $L$, así que minimizar cualquiera de los dos es lo mismo. $\blacksquare$
+**Demostración · [Corolario 9.8](https://aaramirez.github.io/mate-teoria-del-riesgo/09-teoria-de-la-credibilidad.html#tr09-proyeccion).** Como $B$ es la esperanza condicional, el error $\mu-B$ es ortogonal a toda función de los datos, en particular a $B-L$. Luego $E[(\mu-L)^2]=E[(\mu-B)^2]+E[(B-L)^2]$. El primer término no depende de $L$, así que minimizar cualquiera de los dos es lo mismo.
 
 ∎
 
@@ -4284,7 +4284,7 @@ Las flotas no tienen el mismo tamaño ni el mismo cada año. El modelo de **Büh
 
 **Teorema 9.9** (prima de Bühlmann-Straub). Con $w_i=\sum_jw_{ij}$ y $\bar X_i=\sum_jw_{ij}X_{ij}/w_i$, la mejor prima lineal para la flota $i$ es $Z_i\bar X_i+(1-Z_i)m$, con $Z_i=w_i/(w_i+k)$ y $k=s^2/a$.
 
-**Demostración · [Teorema 9.9](https://aaramirez.github.io/mate-teoria-del-riesgo/09-teoria-de-la-credibilidad.html#tr09-bs).** Es la demostración del teorema [Teorema 9.7](https://aaramirez.github.io/mate-teoria-del-riesgo/09-teoria-de-la-credibilidad.html#tr09-buhlmann) con $\operatorname{Var}X_{ij}=a+s^2/w_{ij}$. La varianza del error es $a(1-C)^2+s^2\sum_jc_j^2/w_{ij}$. Para $C$ fijo, Cauchy-Schwarz da $C^2=\bigl(\sum_j c_j/\sqrt{w_{ij}}\cdot\sqrt{w_{ij}}\bigr)^2\le\bigl(\sum_jc_j^2/w_{ij}\bigr)w_i$, con igualdad solo si $c_j\propto w_{ij}$. Entonces $c_j=Cw_{ij}/w_i$ y el dato relevante es $\bar X_i$. Queda $a(1-C)^2+s^2C^2/w_i$, mínimo en $C=w_i/(w_i+k)$. $\blacksquare$
+**Demostración · [Teorema 9.9](https://aaramirez.github.io/mate-teoria-del-riesgo/09-teoria-de-la-credibilidad.html#tr09-bs).** Es la demostración del teorema [Teorema 9.7](https://aaramirez.github.io/mate-teoria-del-riesgo/09-teoria-de-la-credibilidad.html#tr09-buhlmann) con $\operatorname{Var}X_{ij}=a+s^2/w_{ij}$. La varianza del error es $a(1-C)^2+s^2\sum_jc_j^2/w_{ij}$. Para $C$ fijo, Cauchy-Schwarz da $C^2=\bigl(\sum_j c_j/\sqrt{w_{ij}}\cdot\sqrt{w_{ij}}\bigr)^2\le\bigl(\sum_jc_j^2/w_{ij}\bigr)w_i$, con igualdad solo si $c_j\propto w_{ij}$. Entonces $c_j=Cw_{ij}/w_i$ y el dato relevante es $\bar X_i$. Queda $a(1-C)^2+s^2C^2/w_i$, mínimo en $C=w_i/(w_i+k)$.
 
 ∎
 
@@ -4302,7 +4302,7 @@ $$
 E\Bigl[\sum w_i(\bar X_i-\bar X)^2\Bigr]=\sum w_i\operatorname{Var}\bar X_i-w\operatorname{Var}\bar X=a\Bigl(w-\frac{\sum w_i^2}{w}\Bigr)+(I-1)s^2.
 $$
 
-Despejando y usando $E[\hat s^2]=s^2$ sale $E[\hat a]=a$. $\blacksquare$
+Despejando y usando $E[\hat s^2]=s^2$ sale $E[\hat a]=a$.
 
 ∎
 
@@ -4389,7 +4389,7 @@ La **matriz de transición** (*transition matrix*) $Q$ tiene en la fila $i$ la p
 
 **Teorema 9.11** (existencia de la distribución estacionaria). La cadena del *bonus-malus* con $0<\lambda<\infty$ es finita, irreducible y aperiódica; por el teorema de convergencia de cadenas de Markov existe una única distribución $\pi$ con $\pi=\pi Q$, y la distribución al año $t$ tiende a $\pi$ desde cualquier nivel de entrada.
 
-**Demostración · [Teorema 9.11](https://aaramirez.github.io/mate-teoria-del-riesgo/09-teoria-de-la-credibilidad.html#tr09-estacionaria).** Desde cualquier nivel se llega al 1 con varios años sin siniestros, y desde el 1 se va al 6 con un año de dos o más; del 6 se baja a todos. Así, la cadena es irreducible. Además, el nivel 1 se queda en sí mismo con probabilidad $p_0>0$, de modo que el período es 1. El teorema de existencia, unicidad y convergencia para cadenas finitas irreducibles y aperiódicas, demostrado en [Procesos estocásticos](https://aaramirez.github.io/mate-procesos-estocasticos/08-distribucion-estacionaria.html), concluye. $\blacksquare$
+**Demostración · [Teorema 9.11](https://aaramirez.github.io/mate-teoria-del-riesgo/09-teoria-de-la-credibilidad.html#tr09-estacionaria).** Desde cualquier nivel se llega al 1 con varios años sin siniestros, y desde el 1 se va al 6 con un año de dos o más; del 6 se baja a todos. Así, la cadena es irreducible. Además, el nivel 1 se queda en sí mismo con probabilidad $p_0>0$, de modo que el período es 1. El teorema de existencia, unicidad y convergencia para cadenas finitas irreducibles y aperiódicas, demostrado en [Procesos estocásticos](https://aaramirez.github.io/mate-procesos-estocasticos/08-distribucion-estacionaria.html), concluye.
 
 ∎
 
@@ -4621,7 +4621,7 @@ Pero un algoritmo no dice cuánto se equivoca. Para eso hace falta verlo como es
 
 **Proposición 10.2** (el factor ponderado como mínimos cuadrados). Con $F_{i,j}=C_{i,j+1}/C_{i,j}$, el factor $\hat f_j$ de [(10.1)](https://aaramirez.github.io/mate-teoria-del-riesgo/10-reservas-estocasticas.html#eq:tr10-factor) minimiza $\sum_i C_{i,j}(F_{i,j}-f)^2$, es decir, es el promedio de los factores individuales ponderado por $C_{i,j}$.
 
-**Demostración · [Proposición 10.2](https://aaramirez.github.io/mate-teoria-del-riesgo/10-reservas-estocasticas.html#tr10-wls).** La derivada en $f$ de $\sum C_{i,j}(F_{i,j}-f)^2$ es $-2\sum C_{i,j}(F_{i,j}-f)$; anulándola, $f=\sum C_{i,j}F_{i,j}/\sum C_{i,j}=\sum C_{i,j+1}/\sum C_{i,j}$. La segunda derivada, $2\sum C_{i,j}>0$, confirma el mínimo. $\blacksquare$
+**Demostración · [Proposición 10.2](https://aaramirez.github.io/mate-teoria-del-riesgo/10-reservas-estocasticas.html#tr10-wls).** La derivada en $f$ de $\sum C_{i,j}(F_{i,j}-f)^2$ es $-2\sum C_{i,j}(F_{i,j}-f)$; anulándola, $f=\sum C_{i,j}F_{i,j}/\sum C_{i,j}=\sum C_{i,j+1}/\sum C_{i,j}$. La segunda derivada, $2\sum C_{i,j}>0$, confirma el mínimo.
 
 ∎
 
@@ -4635,7 +4635,7 @@ Thomas Mack publicó en 1993 los supuestos mínimos que hacen del chain ladder u
 
 **Teorema 10.4** (factores insesgados y no correlacionados). Bajo (M1) y (M2), $E[\hat f_j\mid\mathcal B_j]=f_j$, de modo que $\hat f_j$ es insesgado, y para $j<k$ los factores $\hat f_j$ y $\hat f_k$ no están correlacionados: $E[\hat f_j\hat f_k]=f_jf_k$. Con (M3), $\operatorname{Var}(\hat f_j\mid\mathcal B_j)=\sigma_j^2/S_j$, con $S_j=\sum_{i\le 6-j}C_{i,j}$.
 
-**Demostración · [Teorema 10.4](https://aaramirez.github.io/mate-teoria-del-riesgo/10-reservas-estocasticas.html#tr10-insesgado).** Por (M2) y (M1), $E[C_{i,j+1}\mid\mathcal B_j]=f_jC_{i,j}$, porque las otras filas no informan sobre la fila $i$. Como $S_j$ es conocido dado $\mathcal B_j$, $E[\hat f_j\mid\mathcal B_j]=\sum E[C_{i,j+1}\mid\mathcal B_j]/S_j=f_j\sum C_{i,j}/S_j=f_j$, y por la [esperanza total](https://aaramirez.github.io/mate-probabilidades-avanzadas/04-esperanza-condicional.html) $E[\hat f_j]=f_j$. Para $j<k$, $\hat f_j$ depende solo de datos hasta el desarrollo $j+1\le k$, así que es conocido dado $\mathcal B_k$: $E[\hat f_j\hat f_k]=E\bigl[\hat f_j\,E[\hat f_k\mid\mathcal B_k]\bigr]=f_kE[\hat f_j]=f_jf_k$. La varianza sale de (M3) y la independencia entre filas: $\operatorname{Var}(\hat f_j\mid\mathcal B_j)=\sum\sigma_j^2C_{i,j}/S_j^2=\sigma_j^2/S_j$. $\blacksquare$
+**Demostración · [Teorema 10.4](https://aaramirez.github.io/mate-teoria-del-riesgo/10-reservas-estocasticas.html#tr10-insesgado).** Por (M2) y (M1), $E[C_{i,j+1}\mid\mathcal B_j]=f_jC_{i,j}$, porque las otras filas no informan sobre la fila $i$. Como $S_j$ es conocido dado $\mathcal B_j$, $E[\hat f_j\mid\mathcal B_j]=\sum E[C_{i,j+1}\mid\mathcal B_j]/S_j=f_j\sum C_{i,j}/S_j=f_j$, y por la [esperanza total](https://aaramirez.github.io/mate-probabilidades-avanzadas/04-esperanza-condicional.html) $E[\hat f_j]=f_j$. Para $j<k$, $\hat f_j$ depende solo de datos hasta el desarrollo $j+1\le k$, así que es conocido dado $\mathcal B_k$: $E[\hat f_j\hat f_k]=E\bigl[\hat f_j\,E[\hat f_k\mid\mathcal B_k]\bigr]=f_kE[\hat f_j]=f_jf_k$. La varianza sale de (M3) y la independencia entre filas: $\operatorname{Var}(\hat f_j\mid\mathcal B_j)=\sum\sigma_j^2C_{i,j}/S_j^2=\sigma_j^2/S_j$.
 
 ∎
 
@@ -4675,7 +4675,7 @@ $$
 \operatorname{msep}(\hat R_i)=\underbrace{\operatorname{Var}(C_{i,7}\mid D)}_{\text{proceso}}+\underbrace{\bigl(E[C_{i,7}\mid D]-\hat C_{i,7}\bigr)^2}_{\text{estimación}}.
 $$
 
-**Demostración · [Proposición 10.5](https://aaramirez.github.io/mate-teoria-del-riesgo/10-reservas-estocasticas.html#tr10-descomposicion).** Como $\hat R_i-R_i=\hat C_{i,7}-C_{i,7}$ y $\hat C_{i,7}$ es función de $D$, $E[(C_{i,7}-\hat C_{i,7})^2\mid D]=\operatorname{Var}(C_{i,7}\mid D)+\bigl(E[C_{i,7}\mid D]-\hat C_{i,7}\bigr)^2$, por la identidad $E[(Y-c)^2]=\operatorname{Var}Y+(EY-c)^2$ condicional a $D$. $\blacksquare$
+**Demostración · [Proposición 10.5](https://aaramirez.github.io/mate-teoria-del-riesgo/10-reservas-estocasticas.html#tr10-descomposicion).** Como $\hat R_i-R_i=\hat C_{i,7}-C_{i,7}$ y $\hat C_{i,7}$ es función de $D$, $E[(C_{i,7}-\hat C_{i,7})^2\mid D]=\operatorname{Var}(C_{i,7}\mid D)+\bigl(E[C_{i,7}\mid D]-\hat C_{i,7}\bigr)^2$, por la identidad $E[(Y-c)^2]=\operatorname{Var}Y+(EY-c)^2$ condicional a $D$.
 
 ∎
 
@@ -4685,7 +4685,7 @@ $$
 \operatorname{Var}(C_{i,7}\mid D)=C_{i,7-i}\sum_{k=7-i}^{6}\Bigl(\prod_{m=7-i}^{k-1}f_m\Bigr)\sigma_k^2\prod_{m=k+1}^{6}f_m^2.
 $$
 
-**Demostración · [Proposición 10.6](https://aaramirez.github.io/mate-teoria-del-riesgo/10-reservas-estocasticas.html#tr10-proceso).** Por la varianza total, $\operatorname{Var}(C_{i,k+1}\mid D)=E\bigl[\sigma_k^2C_{i,k}\mid D\bigr]+\operatorname{Var}(f_kC_{i,k}\mid D)=\sigma_k^2E[C_{i,k}\mid D]+f_k^2\operatorname{Var}(C_{i,k}\mid D)$, con $E[C_{i,k}\mid D]=C_{i,7-i}\prod_{m=7-i}^{k-1}f_m$ y varianza nula en la diagonal. Desarrollando la recursión desde $k=7-i$ hasta $6$, cada término $\sigma_k^2E[C_{i,k}]$ se multiplica por los $f_m^2$ de los pasos posteriores. $\blacksquare$
+**Demostración · [Proposición 10.6](https://aaramirez.github.io/mate-teoria-del-riesgo/10-reservas-estocasticas.html#tr10-proceso).** Por la varianza total, $\operatorname{Var}(C_{i,k+1}\mid D)=E\bigl[\sigma_k^2C_{i,k}\mid D\bigr]+\operatorname{Var}(f_kC_{i,k}\mid D)=\sigma_k^2E[C_{i,k}\mid D]+f_k^2\operatorname{Var}(C_{i,k}\mid D)$, con $E[C_{i,k}\mid D]=C_{i,7-i}\prod_{m=7-i}^{k-1}f_m$ y varianza nula en la diagonal. Desarrollando la recursión desde $k=7-i$ hasta $6$, cada término $\sigma_k^2E[C_{i,k}]$ se multiplica por los $f_m^2$ de los pasos posteriores.
 
 ∎
 
@@ -4721,7 +4721,7 @@ $$
 \hat f_k=\frac{\sum_{i\le6-k}C_{i,k+1}}{\sum_{i\le6-k}C_{i,k}}=\frac{\beta_{k+1}A_{k+1}}{\beta_kA_{k+1}}=\frac{\beta_{k+1}}{\beta_k}.
 $$
 
-El costo último ajustado de la fila $i$ es $x_i\beta_7=C_{i,7-i}\,\beta_7/\beta_{7-i}=C_{i,7-i}\prod_{k=7-i}^6\hat f_k$, el del chain ladder. $\blacksquare$
+El costo último ajustado de la fila $i$ es $x_i\beta_7=C_{i,7-i}\,\beta_7/\beta_{7-i}=C_{i,7-i}\prod_{k=7-i}^6\hat f_k$, el del chain ladder.
 
 ∎
 
@@ -4773,7 +4773,7 @@ $$
 
 **Proposición 10.8** (BF es una credibilidad). El costo último de Bornhuetter-Ferguson, $\hat C^{BF}_i=C_{i,7-i}+(1-Z_i)U_i$, es la combinación $Z_i\hat C^{CL}_i+(1-Z_i)U_i$ con $\hat C^{CL}_i=F_iC_{i,7-i}$.
 
-**Demostración · [Proposición 10.8](https://aaramirez.github.io/mate-teoria-del-riesgo/10-reservas-estocasticas.html#tr10-bf).** $Z_i\hat C^{CL}_i=F_iC_{i,7-i}/F_i=C_{i,7-i}$. Sumando $(1-Z_i)U_i$ sale $\hat C^{BF}_i$. $\blacksquare$
+**Demostración · [Proposición 10.8](https://aaramirez.github.io/mate-teoria-del-riesgo/10-reservas-estocasticas.html#tr10-bf).** $Z_i\hat C^{CL}_i=F_iC_{i,7-i}/F_i=C_{i,7-i}$. Sumando $(1-Z_i)U_i$ sale $\hat C^{BF}_i$.
 
 ∎
 
@@ -5049,7 +5049,7 @@ En la **cuota parte** (*quota share*) la cedente conserva la fracción $\alpha\i
 
 **Proposición 11.4** (la cuota parte encoge sin cambiar la forma). Con $R=\alpha S$, $\alpha>0$: $E[R]=\alpha E[S]$, $\operatorname{Var}(R)=\alpha^2\operatorname{Var}(S)$, y el coeficiente de variación y la asimetría de $R$ son los de $S$. Además $P(R>\alpha x)=P(S>x)$.
 
-**Demostración · [Proposición 11.4](https://aaramirez.github.io/mate-teoria-del-riesgo/11-reaseguro.html#tr11-cuota).** $E[\alpha S]=\alpha E[S]$ y $\operatorname{Var}(\alpha S)=\alpha^2\operatorname{Var}(S)$. El coeficiente de variación es $\sqrt{\operatorname{Var}}/E$, y los factores $\alpha$ se cancelan; la asimetría es $E[(R-E R)^3]/\operatorname{Var}(R)^{3/2}$, donde se cancela $\alpha^3$. Por último, $\alpha S>\alpha x$ si y solo si $S>x$. $\blacksquare$
+**Demostración · [Proposición 11.4](https://aaramirez.github.io/mate-teoria-del-riesgo/11-reaseguro.html#tr11-cuota).** $E[\alpha S]=\alpha E[S]$ y $\operatorname{Var}(\alpha S)=\alpha^2\operatorname{Var}(S)$. El coeficiente de variación es $\sqrt{\operatorname{Var}}/E$, y los factores $\alpha$ se cancelan; la asimetría es $E[(R-E R)^3]/\operatorname{Var}(R)^{3/2}$, donde se cancela $\alpha^3$. Por último, $\alpha S>\alpha x$ si y solo si $S>x$.
 
 ∎
 
@@ -5065,7 +5065,7 @@ donde $n$ es el número de **plenos** (*lines*) que admite el contrato y $(y)_+=
 
 **Proposición 11.5** (el excedente iguala las sumas retenidas). La suma retenida de la póliza $i$ es $S_i(1-c_i)=S_i-\min\bigl((S_i-M)_+,nM\bigr)$. Si $S_i\le(n+1)M$, vale $\min(S_i,M)$; si todas las sumas son iguales, el excedente es una cuota parte.
 
-**Demostración · [Proposición 11.5](https://aaramirez.github.io/mate-teoria-del-riesgo/11-reaseguro.html#tr11-excedente).** La primera igualdad es [(11.2)](https://aaramirez.github.io/mate-teoria-del-riesgo/11-reaseguro.html#eq:tr11-excedente) multiplicada por $S_i$. Si $S_i\le M$ el mínimo es cero y queda $S_i$. Si $M<S_i\le(n+1)M$, entonces $S_i-M\le nM$, el mínimo es $S_i-M$ y queda $M$. Con sumas iguales, $c_i$ es el mismo para todas y $R=(1-c)X$. $\blacksquare$
+**Demostración · [Proposición 11.5](https://aaramirez.github.io/mate-teoria-del-riesgo/11-reaseguro.html#tr11-excedente).** La primera igualdad es [(11.2)](https://aaramirez.github.io/mate-teoria-del-riesgo/11-reaseguro.html#eq:tr11-excedente) multiplicada por $S_i$. Si $S_i\le M$ el mínimo es cero y queda $S_i$. Si $M<S_i\le(n+1)M$, entonces $S_i-M\le nM$, el mínimo es $S_i-M$ y queda $M$. Con sumas iguales, $c_i$ es el mismo para todas y $R=(1-c)X$.
 
 ∎
 
@@ -5108,7 +5108,7 @@ Para la severidad gamma de forma 2 y escala $\beta$, $E[(X-M)_+]=e^{-M/\beta}(M+
 **Demostración · [Proposición 11.8](https://aaramirez.github.io/mate-teoria-del-riesgo/11-reaseguro.html#tr11-prima-xl).** La cedida anual es $\sum_{i\le N}(X_i-M)_+$, y por el teorema de momentos de una suma aleatoria del [capítulo 7](https://aaramirez.github.io/mate-teoria-del-riesgo/07-modelo-colectivo.html) su media es $E[N]E[(X-M)_+]$. Para la fórmula, $(x-M)_+=\int_M^\infty\mathbf 1\{t<x\}\,dt$; al tomar esperanzas y cambiar el orden (todo es positivo) queda $\int_M^\infty P(X>t)\,dt$. Para la gamma de forma 2, $\bar F(x)=e^{-x/\beta}(1+x/\beta)$ (derivando se recupera la densidad $xe^{-x/\beta}/\beta^2$), y
 
 $$
-\int_M^\infty e^{-x/\beta}\Bigl(1+\frac x\beta\Bigr)dx=\beta e^{-M/\beta}+\beta e^{-M/\beta}\Bigl(\frac M\beta+1\Bigr)=e^{-M/\beta}(M+2\beta).\qquad\blacksquare
+\int_M^\infty e^{-x/\beta}\Bigl(1+\frac x\beta\Bigr)dx=\beta e^{-M/\beta}+\beta e^{-M/\beta}\Bigl(\frac M\beta+1\Bigr)=e^{-M/\beta}(M+2\beta).
 $$
 
 ∎
@@ -5121,7 +5121,7 @@ $$
 \pi(d+h)=\pi(d)-h\,P(S>d).\tag{11.4}
 $$
 
-**Demostración · [Proposición 11.9](https://aaramirez.github.io/mate-teoria-del-riesgo/11-reaseguro.html#tr11-prima-sl).** La primera igualdad es [(11.3)](https://aaramirez.github.io/mate-teoria-del-riesgo/11-reaseguro.html#eq:tr11-exceso) con $S$. La integral de $x\mapsto P(S>x)\ge0$ desde $d$ es decreciente en $d$; como $P(S>x)$ es no creciente y continua por la derecha, la derivada por la derecha es $-P(S>d)$, que crece con $d$, y por eso $\pi$ es convexa. Si $S$ solo toma múltiplos de $h$, $P(S>x)=P(S>d)$ para $x\in[d,d+h)$, y $\pi(d)-\pi(d+h)=\int_d^{d+h}P(S>x)\,dx=hP(S>d)$. $\blacksquare$
+**Demostración · [Proposición 11.9](https://aaramirez.github.io/mate-teoria-del-riesgo/11-reaseguro.html#tr11-prima-sl).** La primera igualdad es [(11.3)](https://aaramirez.github.io/mate-teoria-del-riesgo/11-reaseguro.html#eq:tr11-exceso) con $S$. La integral de $x\mapsto P(S>x)\ge0$ desde $d$ es decreciente en $d$; como $P(S>x)$ es no creciente y continua por la derecha, la derivada por la derecha es $-P(S>d)$, que crece con $d$, y por eso $\pi$ es convexa. Si $S$ solo toma múltiplos de $h$, $P(S>x)=P(S>d)$ para $x\in[d,d+h)$, y $\pi(d)-\pi(d+h)=\int_d^{d+h}P(S>x)\,dx=hP(S>d)$.
 
 ∎
 
@@ -5159,7 +5159,7 @@ $$
 
 En los tres casos la covarianza es no negativa, así que $\operatorname{Var}(R)+\operatorname{Var}(Z)\le\operatorname{Var}(S)$.
 
-**Demostración · [Teorema 11.10](https://aaramirez.github.io/mate-teoria-del-riesgo/11-reaseguro.html#tr11-cov).** (1) Sale de la bilinealidad de la covarianza. (2) $R=\sum(X_i\wedge M)$ y $Z=\sum(X_i-M)_+$ son sumas aleatorias de los mismos $N$. Para una Poisson compuesta con un vector $(U_i,V_i)$ por siniestro, condicionando en $N$: $E[\operatorname{Cov}(R,Z\mid N)]=E[N]\operatorname{Cov}(U,V)$ y $\operatorname{Cov}\bigl(E[R\mid N],E[Z\mid N]\bigr)=\operatorname{Var}(N)E[U]E[V]$; la suma es $\lambda E[UV]$ porque $E[N]=\operatorname{Var}(N)=\lambda$. Con $U=V$ sale cada varianza. Para la covarianza, $(x\wedge M)(x-M)_+$ vale $M(x-M)$ si $x>M$ y cero si no: es $M(x-M)_+$. (3) $(s\wedge d)(s-d)_+=d\,(s-d)_+$ por la misma razón, así que $E[RZ]=dE[Z]$ y se resta $E[R]E[Z]$. Como $E[S\wedge d]\le d$, el signo es el que se afirma. $\blacksquare$
+**Demostración · [Teorema 11.10](https://aaramirez.github.io/mate-teoria-del-riesgo/11-reaseguro.html#tr11-cov).** (1) Sale de la bilinealidad de la covarianza. (2) $R=\sum(X_i\wedge M)$ y $Z=\sum(X_i-M)_+$ son sumas aleatorias de los mismos $N$. Para una Poisson compuesta con un vector $(U_i,V_i)$ por siniestro, condicionando en $N$: $E[\operatorname{Cov}(R,Z\mid N)]=E[N]\operatorname{Cov}(U,V)$ y $\operatorname{Cov}\bigl(E[R\mid N],E[Z\mid N]\bigr)=\operatorname{Var}(N)E[U]E[V]$; la suma es $\lambda E[UV]$ porque $E[N]=\operatorname{Var}(N)=\lambda$. Con $U=V$ sale cada varianza. Para la covarianza, $(x\wedge M)(x-M)_+$ vale $M(x-M)$ si $x>M$ y cero si no: es $M(x-M)_+$. (3) $(s\wedge d)(s-d)_+=d\,(s-d)_+$ por la misma razón, así que $E[RZ]=dE[Z]$ y se resta $E[R]E[Z]$. Como $E[S\wedge d]\le d$, el signo es el que se afirma.
 
 ∎
 
@@ -5183,7 +5183,7 @@ Por eso las varianzas de las dos partes no suman la total: lo que falta es $2\op
 
 **Proposición 11.12** (el XL es el mejor contrato por siniestro). Sea la cartera Poisson compuesta. Entre los contratos que se aplican a cada siniestro, $R_i=r(X_i)$ con $0\le r(x)\le x$, y que tienen la misma prima pura que el XL de prioridad $M$, el XL minimiza $\operatorname{Var}(R)$.
 
-**Demostración · [Proposición 11.12](https://aaramirez.github.io/mate-teoria-del-riesgo/11-reaseguro.html#tr11-xl-optimo).** Por el [Teorema 11.10](https://aaramirez.github.io/mate-teoria-del-riesgo/11-reaseguro.html#tr11-cov), $\operatorname{Var}(R)=\lambda E[r(X)^2]$. La prima pura igual significa $E[r(X)]=E[X\wedge M]$. Como $E[r^2]=E[(r-M)^2]+2M\,E[r]-M^2$, con $E[r]$ fija basta minimizar $E[(r(X)-M)^2]$. Si $x\le M$: $0\le r(x)\le x\le M$, así que $M-r(x)\ge M-x\ge0$ y $(r(x)-M)^2\ge(x-M)^2=(x\wedge M-M)^2$. Si $x>M$: $(x\wedge M-M)^2=0\le(r(x)-M)^2$. Se toma esperanza. $\blacksquare$
+**Demostración · [Proposición 11.12](https://aaramirez.github.io/mate-teoria-del-riesgo/11-reaseguro.html#tr11-xl-optimo).** Por el [Teorema 11.10](https://aaramirez.github.io/mate-teoria-del-riesgo/11-reaseguro.html#tr11-cov), $\operatorname{Var}(R)=\lambda E[r(X)^2]$. La prima pura igual significa $E[r(X)]=E[X\wedge M]$. Como $E[r^2]=E[(r-M)^2]+2M\,E[r]-M^2$, con $E[r]$ fija basta minimizar $E[(r(X)-M)^2]$. Si $x\le M$: $0\le r(x)\le x\le M$, así que $M-r(x)\ge M-x\ge0$ y $(r(x)-M)^2\ge(x-M)^2=(x\wedge M-M)^2$. Si $x>M$: $(x\wedge M-M)^2=0\le(r(x)-M)^2$. Se toma esperanza.
 
 ∎
 
@@ -5281,7 +5281,7 @@ El reparto puede depender de todo lo que ocurra en el año: cada siniestro por s
 - Si $S\le d$: $0\le R\le S\le d$, así que $d-R\ge d-S\ge0$ y $(R-d)^2\ge(S-d)^2$.
 - Si $S>d$: $S\wedge d=d$ y el miembro derecho es cero.
 
-Tomando esperanzas sale [(11.6)](https://aaramirez.github.io/mate-teoria-del-riesgo/11-reaseguro.html#eq:tr11-optimo). Para la igualdad, la diferencia $(R-d)^2-(S\wedge d-d)^2\ge0$ tiene esperanza cero, así que es cero casi siempre: cuando $S\le d$ exige $d-R=d-S$, es decir, $R=S$; cuando $S>d$ exige $R=d$. En los dos casos, $R=S\wedge d$. $\blacksquare$
+Tomando esperanzas sale [(11.6)](https://aaramirez.github.io/mate-teoria-del-riesgo/11-reaseguro.html#eq:tr11-optimo). Para la igualdad, la diferencia $(R-d)^2-(S\wedge d-d)^2\ge0$ tiene esperanza cero, así que es cero casi siempre: cuando $S\le d$ exige $d-R=d-S$, es decir, $R=S$; cuando $S>d$ exige $R=d$. En los dos casos, $R=S\wedge d$.
 
 ∎
 
@@ -5449,7 +5449,7 @@ El capital requerido al 0,5 % es $111\,200-90\,000=21\,200$: faltan 1 200. La ap
 
 **Proposición 12.3** (capital requerido con pérdidas normales). Si $S$ es normal de media $\mu$ y desviación $\sigma$ y la prima es $(1+\theta)\mu$, el capital requerido es $u^*=z\sigma-\theta\mu$, con $z=\Phi^{-1}(1-\varepsilon^*)$ y $\Phi$ la distribución normal estándar.
 
-**Demostración · [Proposición 12.3](https://aaramirez.github.io/mate-teoria-del-riesgo/12-solvencia-y-retencion.html#tr12-capital-normal).** $P(S>u+(1+\theta)\mu)=P\bigl(Z>(u+\theta\mu)/\sigma\bigr)$ con $Z$ normal estándar. La condición $\le\varepsilon^*$ es $(u+\theta\mu)/\sigma\ge z$. $\blacksquare$
+**Demostración · [Proposición 12.3](https://aaramirez.github.io/mate-teoria-del-riesgo/12-solvencia-y-retencion.html#tr12-capital-normal).** $P(S>u+(1+\theta)\mu)=P\bigl(Z>(u+\theta\mu)/\sigma\bigr)$ con $Z$ normal estándar. La condición $\le\varepsilon^*$ es $(u+\theta\mu)/\sigma\ge z$.
 
 ∎
 
@@ -5475,7 +5475,7 @@ $$
 
 y se maximiza en $\alpha^*=\min\bigl(1,\;\theta_R\mu/(a\sigma^2)\bigr)$.
 
-**Demostración · [Proposición 12.4](https://aaramirez.github.io/mate-teoria-del-riesgo/12-solvencia-y-retencion.html#tr12-utilidad).** La riqueza final es $W=u+(1+\theta)\mu-(1+\theta_R)(1-\alpha)\mu-\alpha S$, normal de media $u+(\theta-\theta_R)\mu+\theta_R\mu\alpha$ y varianza $\alpha^2\sigma^2$. Para $W$ normal, $E[-e^{-aW}]=-e^{-a E W+a^2\operatorname{Var}W/2}$, así que el equivalente cierto, el valor seguro con la misma utilidad, es $E W-\frac a2\operatorname{Var}W$: eso es [(12.2)](https://aaramirez.github.io/mate-teoria-del-riesgo/12-solvencia-y-retencion.html#eq:tr12-ce). Es una parábola cóncava en $\alpha$ con vértice en $\theta_R\mu/(a\sigma^2)$, y si cae a la derecha de 1 el máximo en $[0,1]$ es 1. $\blacksquare$
+**Demostración · [Proposición 12.4](https://aaramirez.github.io/mate-teoria-del-riesgo/12-solvencia-y-retencion.html#tr12-utilidad).** La riqueza final es $W=u+(1+\theta)\mu-(1+\theta_R)(1-\alpha)\mu-\alpha S$, normal de media $u+(\theta-\theta_R)\mu+\theta_R\mu\alpha$ y varianza $\alpha^2\sigma^2$. Para $W$ normal, $E[-e^{-aW}]=-e^{-a E W+a^2\operatorname{Var}W/2}$, así que el equivalente cierto, el valor seguro con la misma utilidad, es $E W-\frac a2\operatorname{Var}W$: eso es [(12.2)](https://aaramirez.github.io/mate-teoria-del-riesgo/12-solvencia-y-retencion.html#eq:tr12-ce). Es una parábola cóncava en $\alpha$ con vértice en $\theta_R\mu/(a\sigma^2)$, y si cae a la derecha de 1 el máximo en $[0,1]$ es 1.
 
 ∎
 
@@ -5517,7 +5517,7 @@ $$
 \sum\sigma_i^2a_i(b_i-a_i)\ge\lambda\sum g_i(b_i-a_i)=\lambda(G-G)=0 .
 $$
 
-Luego $\sum\sigma_i^2b_i^2\ge\sum\sigma_i^2a_i^2+\sum\sigma_i^2(b_i-a_i)^2$, con igualdad solo si $b=a$. $\blacksquare$
+Luego $\sum\sigma_i^2b_i^2\ge\sum\sigma_i^2a_i^2+\sum\sigma_i^2(b_i-a_i)^2$, con igualdad solo si $b=a$.
 
 ∎
 
@@ -5553,7 +5553,7 @@ $$
 
 **Teorema 12.7** (retención óptima bajo restricción de solvencia). Sea $\sigma^*(G)$ la desviación mínima del [Teorema 12.6](https://aaramirez.github.io/mate-teoria-del-riesgo/12-solvencia-y-retencion.html#tr12-dft) y $u\ge0$. La ganancia máxima cumpliendo [(12.4)](https://aaramirez.github.io/mate-teoria-del-riesgo/12-solvencia-y-retencion.html#eq:tr12-restriccion) es el mayor $G^*\in[0,\sum g_i]$ con $z\sigma^*(G^*)-G^*\le u$, y se alcanza con las retenciones de De Finetti de $G^*$.
 
-**Demostración · [Teorema 12.7](https://aaramirez.github.io/mate-teoria-del-riesgo/12-solvencia-y-retencion.html#tr12-solvencia).** Para cualquier $b$ admisible con ganancia $G$, $\sqrt{\sum b_i^2\sigma_i^2}\ge\sigma^*(G)$; si $b$ cumple la restricción, también la cumple $a(G)$. Así basta buscar en la frontera. La función $\sigma^*$ es convexa: dados $G_1,G_2$ y $t\in[0,1]$, el vector $b=ta(G_1)+(1-t)a(G_2)$ es admisible con ganancia $tG_1+(1-t)G_2$, y la desviación es una norma ponderada, convexa, así que $\sigma^*(tG_1+(1-t)G_2)\le t\sigma^*(G_1)+(1-t)\sigma^*(G_2)$. Por tanto $h(G)=z\sigma^*(G)-G$ es convexa, con $h(0)=0$. El conjunto $\{h\le u\}$, con $u\ge0$, es un intervalo que empieza en 0, y su extremo derecho $G^*$ es la mayor ganancia factible. $\blacksquare$
+**Demostración · [Teorema 12.7](https://aaramirez.github.io/mate-teoria-del-riesgo/12-solvencia-y-retencion.html#tr12-solvencia).** Para cualquier $b$ admisible con ganancia $G$, $\sqrt{\sum b_i^2\sigma_i^2}\ge\sigma^*(G)$; si $b$ cumple la restricción, también la cumple $a(G)$. Así basta buscar en la frontera. La función $\sigma^*$ es convexa: dados $G_1,G_2$ y $t\in[0,1]$, el vector $b=ta(G_1)+(1-t)a(G_2)$ es admisible con ganancia $tG_1+(1-t)G_2$, y la desviación es una norma ponderada, convexa, así que $\sigma^*(tG_1+(1-t)G_2)\le t\sigma^*(G_1)+(1-t)\sigma^*(G_2)$. Por tanto $h(G)=z\sigma^*(G)-G$ es convexa, con $h(0)=0$. El conjunto $\{h\le u\}$, con $u\ge0$, es un intervalo que empieza en 0, y su extremo derecho $G^*$ es la mayor ganancia factible.
 
 ∎
 
@@ -5664,7 +5664,7 @@ $$
 
 lineal en $\alpha$. Si $q>(1+\theta_R)\mu$, cada unidad cedida libera $q-(1+\theta_R)\mu$ de capital a un costo esperado de $\theta_R\mu$; ceder es más barato que aportar capital de costo $k$ cuando $\theta_R\mu\,/\,\bigl(q-(1+\theta_R)\mu\bigr)<k$.
 
-**Demostración · [Proposición 12.9](https://aaramirez.github.io/mate-teoria-del-riesgo/12-solvencia-y-retencion.html#tr12-cp).** La insuficiencia es $\alpha S>u+P-(1+\theta_R)(1-\alpha)\mu$, o sea $S>(u+P-(1+\theta_R)(1-\alpha)\mu)/\alpha$. Como el cuantil de $\alpha S$ es $\alpha q$, el menor $u$ es el de [(12.5)](https://aaramirez.github.io/mate-teoria-del-riesgo/12-solvencia-y-retencion.html#eq:tr12-cp). La derivada respecto de $\alpha$ es $q-(1+\theta_R)\mu$, y el costo esperado de ceder una fracción $1-\alpha$ es $\theta_R\mu(1-\alpha)$. $\blacksquare$
+**Demostración · [Proposición 12.9](https://aaramirez.github.io/mate-teoria-del-riesgo/12-solvencia-y-retencion.html#tr12-cp).** La insuficiencia es $\alpha S>u+P-(1+\theta_R)(1-\alpha)\mu$, o sea $S>(u+P-(1+\theta_R)(1-\alpha)\mu)/\alpha$. Como el cuantil de $\alpha S$ es $\alpha q$, el menor $u$ es el de [(12.5)](https://aaramirez.github.io/mate-teoria-del-riesgo/12-solvencia-y-retencion.html#eq:tr12-cp). La derivada respecto de $\alpha$ es $q-(1+\theta_R)\mu$, y el costo esperado de ceder una fracción $1-\alpha$ es $\theta_R\mu(1-\alpha)$.
 
 ∎
 
@@ -5866,7 +5866,7 @@ La idea: con deriva a favor de las pérdidas o nula, el paseo $S_n$ sube por enc
 
 **Caso $\theta=0$.** Aquí $E[Y]=0$ y $\sigma^2=\operatorname{Var}Y=\operatorname{Var}X+c^2/\lambda^2$ es positiva y finita. Fija $K>0$ y sea $A_n=\{S_n>K\sigma\sqrt n\}$. Por el teorema central del límite, $P(A_n)\to1-\Phi(K)>0$. Como $P(\limsup A_n)\ge\limsup P(A_n)$, el suceso $B=\{A_n\text{ ocurre para infinitos }n\}$ tiene probabilidad positiva. Ahora bien, $B$ no cambia si se permutan un número finito de las $Y_i$, porque a partir de cierto $n$ la suma $S_n$ no se entera. Por la **ley 0-1 de Hewitt-Savage** (*Hewitt-Savage zero-one law*), un suceso así, con variables independientes e idénticamente distribuidas, tiene probabilidad 0 o 1. Luego $P(B)=1$: con seguridad $S_n$ supera $K\sigma\sqrt n$ infinitas veces, y en particular supera $u$.
 
-**Caso $\theta>0$.** $S_n/n\to-\theta\mu<0$, así que $S_n\to-\infty$ y $\sup_nS_n$ es el máximo de un número finito de términos positivos, finito. Entonces $\psi(u)=P(\sup_nS_n>u)\to0$. $\blacksquare$
+**Caso $\theta>0$.** $S_n/n\to-\theta\mu<0$, así que $S_n\to-\infty$ y $\sup_nS_n$ es el máximo de un número finito de términos positivos, finito. Entonces $\psi(u)=P(\sup_nS_n>u)\to0$.
 
 ∎
 
@@ -5898,7 +5898,7 @@ Equivale a $E[e^{rY}]=1$, porque $E[e^{-rcW}]=\lambda/(\lambda+cr)$ y así $E[e^
 
 Falta ver que $h\to\infty$. Si $r_\infty<\infty$ es porque $M_X\to\infty$ y $cr$ queda acotado. Si $r_\infty=\infty$, como $X>0$ hay $\delta>0$ con $P(X>\delta)=p>0$, así que $M_X(r)\ge pe^{r\delta}$, que crece más rápido que cualquier recta. En ambos casos $h$ se vuelve positiva y, por continuidad, hay una raíz.
 
-**La cota.** Para $x\ge0$, $e^{rx}\ge1+rx+r^2x^2/2$. Tomando esperanza en $r=R$: $1+(1+\theta)\mu R=M_X(R)\ge1+\mu R+R^2E[X^2]/2$, de donde $\theta\mu\ge RE[X^2]/2$. $\blacksquare$
+**La cota.** Para $x\ge0$, $e^{rx}\ge1+rx+r^2x^2/2$. Tomando esperanza en $r=R$: $1+(1+\theta)\mu R=M_X(R)\ge1+\mu R+R^2E[X^2]/2$, de donde $\theta\mu\ge RE[X^2]/2$.
 
 ∎
 
@@ -5946,7 +5946,7 @@ $$
 1\ge E\bigl[Z_\sigma\,\mathbf 1\{\sigma\le n\}\bigr]\ge e^{Ru}\,P(\sigma\le n),
 $$
 
-porque en la ruina $S_\sigma>u$. Al hacer $n\to\infty$, $P(\sigma\le n)\uparrow\psi(u)$. $\blacksquare$
+porque en la ruina $S_\sigma>u$. Al hacer $n\to\infty$, $P(\sigma\le n)\uparrow\psi(u)$.
 
 ∎
 
@@ -5962,7 +5962,7 @@ $$
 \psi(u)=\frac{e^{-Ru}}{E\bigl[e^{RD}\mid\tau<\infty\bigr]}.\tag{13.6}
 $$
 
-**Demostración · [Corolario 13.9](https://aaramirez.github.io/mate-teoria-del-riesgo/13-modelo-de-cramer-lundberg.html#tr13-identidad).** De $E[Z_{\sigma\wedge n}]=1$ sale $1=E[Z_\sigma\mathbf 1\{\sigma\le n\}]+E[Z_n\mathbf 1\{\sigma>n\}]$. En el segundo término $S_n\le u$, así que $Z_n\le e^{Ru}$ está acotada, y como $S_n\to-\infty$, $Z_n\to0$: por convergencia dominada el término se anula. Queda $1=E[e^{RS_\sigma}\mathbf 1\{\sigma<\infty\}]$. En la ruina $S_\sigma=u+D$, de modo que $1=e^{Ru}\,\psi(u)\,E[e^{RD}\mid\tau<\infty]$. $\blacksquare$
+**Demostración · [Corolario 13.9](https://aaramirez.github.io/mate-teoria-del-riesgo/13-modelo-de-cramer-lundberg.html#tr13-identidad).** De $E[Z_{\sigma\wedge n}]=1$ sale $1=E[Z_\sigma\mathbf 1\{\sigma\le n\}]+E[Z_n\mathbf 1\{\sigma>n\}]$. En el segundo término $S_n\le u$, así que $Z_n\le e^{Ru}$ está acotada, y como $S_n\to-\infty$, $Z_n\to0$: por convergencia dominada el término se anula. Queda $1=E[e^{RS_\sigma}\mathbf 1\{\sigma<\infty\}]$. En la ruina $S_\sigma=u+D$, de modo que $1=e^{Ru}\,\psi(u)\,E[e^{RD}\mid\tau<\infty]$.
 
 ∎
 
@@ -6059,7 +6059,7 @@ $$
 \psi(u)=\frac{1}{1+\theta}\exp\!\left(-\frac{\theta\,u}{(1+\theta)\mu}\right).\tag{13.7}
 $$
 
-**Demostración · [Teorema 13.10](https://aaramirez.github.io/mate-teoria-del-riesgo/13-modelo-de-cramer-lundberg.html#tr13-expo).** Mira el siniestro que arruina. Justo antes, la reserva vale $v\ge0$, y el monto cumple $X>v$; el déficit es $D=X-v$. La exponencial **no tiene memoria**: $P(X-v>y\mid X>v)=e^{-y/\mu}$, sea cual sea $v$. Luego, dada la ruina, $D$ es exponencial de media $\mu$, y $E[e^{RD}]=1/(1-\mu R)$. Con $R=\theta/((1+\theta)\mu)$ es $1-\mu R=1/(1+\theta)$, así que el denominador de [(13.6)](https://aaramirez.github.io/mate-teoria-del-riesgo/13-modelo-de-cramer-lundberg.html#eq:tr13-identidad) vale $1+\theta$. $\blacksquare$
+**Demostración · [Teorema 13.10](https://aaramirez.github.io/mate-teoria-del-riesgo/13-modelo-de-cramer-lundberg.html#tr13-expo).** Mira el siniestro que arruina. Justo antes, la reserva vale $v\ge0$, y el monto cumple $X>v$; el déficit es $D=X-v$. La exponencial **no tiene memoria**: $P(X-v>y\mid X>v)=e^{-y/\mu}$, sea cual sea $v$. Luego, dada la ruina, $D$ es exponencial de media $\mu$, y $E[e^{RD}]=1/(1-\mu R)$. Con $R=\theta/((1+\theta)\mu)$ es $1-\mu R=1/(1+\theta)$, así que el denominador de [(13.6)](https://aaramirez.github.io/mate-teoria-del-riesgo/13-modelo-de-cramer-lundberg.html#eq:tr13-identidad) vale $1+\theta$.
 
 ∎
 
@@ -6115,7 +6115,7 @@ $$
 G(z,y)=G(0,y)+\frac\lambda c\left[\int_0^zG(z-x,y)\,\bar F(x)\,dx-\int_y^{y+z}\bar F(x)\,dx\right].
 $$
 
-Se hace $z\to\infty$. $G(z,y)\le\psi(z)\to0$ por [Teorema 13.4](https://aaramirez.github.io/mate-teoria-del-riesgo/13-modelo-de-cramer-lundberg.html#tr13-neto); la primera integral también tiende a 0 por convergencia dominada, porque $\bar F$ es integrable y $G(z-x,y)\to0$. Por tanto $0=G(0,y)-\frac\lambda c\int_y^\infty\bar F$. $\blacksquare$
+Se hace $z\to\infty$. $G(z,y)\le\psi(z)\to0$ por [Teorema 13.4](https://aaramirez.github.io/mate-teoria-del-riesgo/13-modelo-de-cramer-lundberg.html#tr13-neto); la primera integral también tiende a 0 por convergencia dominada, porque $\bar F$ es integrable y $G(z-x,y)\to0$. Por tanto $0=G(0,y)-\frac\lambda c\int_y^\infty\bar F$.
 
 ∎
 
@@ -6129,7 +6129,7 @@ $$
 \psi(u)=(1-p)\sum_{n=1}^\infty p^n\,\overline{F_I^{*n}}(u).\tag{13.11}
 $$
 
-**Demostración · [Teorema 13.14](https://aaramirez.github.io/mate-teoria-del-riesgo/13-modelo-de-cramer-lundberg.html#tr13-pk).** Sea $L=\sup_{t\ge0}(S(t)-ct)$, finito por [Teorema 13.4](https://aaramirez.github.io/mate-teoria-del-riesgo/13-modelo-de-cramer-lundberg.html#tr13-neto); la ruina ocurre justo si $L>u$. Desde el inicio, la pérdida neta supera 0 con probabilidad $\psi(0)=p$, y por [(13.10)](https://aaramirez.github.io/mate-teoria-del-riesgo/13-modelo-de-cramer-lundberg.html#eq:tr13-def0) la cantidad en que lo supera la primera vez, $Z_1$, tiene distribución $F_I$. Ese instante es un tiempo de parada (es un instante de siniestro), y las esperas y los montos posteriores son independientes del pasado e iguales en distribución a los originales: el proceso vuelve a empezar desde el nuevo récord. Por tanto cada récord es seguido de otro con probabilidad $p$, independientemente de la historia, y el exceso tiene de nuevo distribución $F_I$. El número de récords es geométrico y $L$ es la suma de las alturas. $\blacksquare$
+**Demostración · [Teorema 13.14](https://aaramirez.github.io/mate-teoria-del-riesgo/13-modelo-de-cramer-lundberg.html#tr13-pk).** Sea $L=\sup_{t\ge0}(S(t)-ct)$, finito por [Teorema 13.4](https://aaramirez.github.io/mate-teoria-del-riesgo/13-modelo-de-cramer-lundberg.html#tr13-neto); la ruina ocurre justo si $L>u$. Desde el inicio, la pérdida neta supera 0 con probabilidad $\psi(0)=p$, y por [(13.10)](https://aaramirez.github.io/mate-teoria-del-riesgo/13-modelo-de-cramer-lundberg.html#eq:tr13-def0) la cantidad en que lo supera la primera vez, $Z_1$, tiene distribución $F_I$. Ese instante es un tiempo de parada (es un instante de siniestro), y las esperas y los montos posteriores son independientes del pasado e iguales en distribución a los originales: el proceso vuelve a empezar desde el nuevo récord. Por tanto cada récord es seguido de otro con probabilidad $p$, independientemente de la historia, y el exceso tiene de nuevo distribución $F_I$. El número de récords es geométrico y $L$ es la suma de las alturas.
 
 ∎
 
@@ -6299,7 +6299,7 @@ El [modelo](https://aaramirez.github.io/mate-teoria-del-riesgo/13-modelo-de-cram
 
 **Demostración · [Proposición 14.3](https://aaramirez.github.io/mate-teoria-del-riesgo/14-ruina-con-colas-pesadas.html#tr14-mgf).** **Pareto.** Para cualquier $x$, $M_X(r)\ge E[e^{rX}\mathbf 1\{X>x\}]\ge e^{rx}\,\bar F(x)$, con $\bar F(x)=(1+x/\sigma)^{-\alpha}$. Una exponencial crece más rápido que cualquier potencia, así que la cota tiende a $\infty$.
 
-**Lognormal.** $X=e^{G}$ con $G$ normal de media $m$ y desviación $s$, y $M_X(r)=\int e^{re^{y}}\varphi(y)\,dy$, con $\varphi$ la densidad de $G$. El exponente del integrando es $re^{y}-(y-m)^2/(2s^2)$ (más una constante), que tiende a $\infty$ porque $e^y$ crece más rápido que $y^2$. La integral diverge. $\blacksquare$
+**Lognormal.** $X=e^{G}$ con $G$ normal de media $m$ y desviación $s$, y $M_X(r)=\int e^{re^{y}}\varphi(y)\,dy$, con $\varphi$ la densidad de $G$. El exponente del integrando es $re^{y}-(y-m)^2/(2s^2)$ (más una constante), que tiende a $\infty$ porque $e^y$ crece más rápido que $y^2$. La integral diverge.
 
 ∎
 
@@ -6307,7 +6307,7 @@ Sin generatriz no hay ecuación de Lundberg: $R$ no existe. Se podría pensar qu
 
 **Teorema 14.4** (no hay cota exponencial). Con severidad Pareto y $\theta>0$, para todo $a>0$ se cumple $\psi(u)\,e^{au}\to\infty$.
 
-**Demostración · [Teorema 14.4](https://aaramirez.github.io/mate-teoria-del-riesgo/14-ruina-con-colas-pesadas.html#tr14-sin-cota).** Por Pollaczek-Khinchine ([cap. 13](https://aaramirez.github.io/mate-teoria-del-riesgo/13-modelo-de-cramer-lundberg.html)), $\psi(u)=P(Z_1+\dots+Z_K>u)$, con $P(K\ge1)=p=1/(1+\theta)$ y $Z_i$ de distribución $F_I$. Basta el primer sumando: $\psi(u)\ge p\,\bar F_I(u)$. Para la Pareto, $\bar F_I(u)=(1+u/\sigma)^{-(\alpha-1)}$ (se calcula más abajo), y $e^{au}(1+u/\sigma)^{-(\alpha-1)}\to\infty$. $\blacksquare$
+**Demostración · [Teorema 14.4](https://aaramirez.github.io/mate-teoria-del-riesgo/14-ruina-con-colas-pesadas.html#tr14-sin-cota).** Por Pollaczek-Khinchine ([cap. 13](https://aaramirez.github.io/mate-teoria-del-riesgo/13-modelo-de-cramer-lundberg.html)), $\psi(u)=P(Z_1+\dots+Z_K>u)$, con $P(K\ge1)=p=1/(1+\theta)$ y $Z_i$ de distribución $F_I$. Basta el primer sumando: $\psi(u)\ge p\,\bar F_I(u)$. Para la Pareto, $\bar F_I(u)=(1+u/\sigma)^{-(\alpha-1)}$ (se calcula más abajo), y $e^{au}(1+u/\sigma)^{-(\alpha-1)}\to\infty$.
 
 ∎
 
@@ -6357,7 +6357,7 @@ $$
 P(X_1+X_2>x)\le2\bar F((1-\delta)x)+\bar F(\delta x)^2 .
 $$
 
-Para la Pareto, $\bar F(tx)/\bar F(x)\to t^{-\alpha}$. Entonces $\bar F((1-\delta)x)/\bar F(x)\to(1-\delta)^{-\alpha}$, y $\bar F(\delta x)^2/\bar F(x)=\bigl[\bar F(\delta x)/\bar F(x)\bigr]\,\bar F(\delta x)\to\delta^{-\alpha}\cdot0=0$. El límite superior del cociente es a lo sumo $2(1-\delta)^{-\alpha}$. Como $\delta$ es arbitrario, es a lo sumo 2. $\blacksquare$
+Para la Pareto, $\bar F(tx)/\bar F(x)\to t^{-\alpha}$. Entonces $\bar F((1-\delta)x)/\bar F(x)\to(1-\delta)^{-\alpha}$, y $\bar F(\delta x)^2/\bar F(x)=\bigl[\bar F(\delta x)/\bar F(x)\bigr]\,\bar F(\delta x)\to\delta^{-\alpha}\cdot0=0$. El límite superior del cociente es a lo sumo $2(1-\delta)^{-\alpha}$. Como $\delta$ es arbitrario, es a lo sumo 2.
 
 ∎
 
@@ -6377,13 +6377,13 @@ $$
 P(T+X_n>x)\le P(T>(1-\delta)x)+\bar F((1-\delta)x)+P(T>\delta x)\,\bar F(\delta x),
 $$
 
-y dividiendo entre $\bar F(x)$ el límite superior es a lo sumo $(n-1)(1-\delta)^{-\alpha}+(1-\delta)^{-\alpha}$, que tiende a $n$ con $\delta\to0$. Por abajo, $P(T+X_n>x)\ge P(T>x)+\bar F(x)-P(T>x)\bar F(x)\sim n\bar F(x)$. Y $P(\max>x)=1-F(x)^n\sim n\bar F(x)$. $\blacksquare$
+y dividiendo entre $\bar F(x)$ el límite superior es a lo sumo $(n-1)(1-\delta)^{-\alpha}+(1-\delta)^{-\alpha}$, que tiende a $n$ con $\delta\to0$. Por abajo, $P(T+X_n>x)\ge P(T>x)+\bar F(x)-P(T>x)\bar F(x)\sim n\bar F(x)$. Y $P(\max>x)=1-F(x)^n\sim n\bar F(x)$.
 
 ∎
 
 **Corolario 14.9** (el máximo explica la suma grande). Bajo el teorema, $P(\max_iX_i>x\mid X_1+\dots+X_n>x)\to1$.
 
-**Demostración · [Corolario 14.9](https://aaramirez.github.io/mate-teoria-del-riesgo/14-ruina-con-colas-pesadas.html#tr14-max).** El suceso $\{\max>x\}$ está contenido en $\{\text{suma}>x\}$, así que la condicional es $P(\max>x)/P(\text{suma}>x)$, cociente de dos cantidades equivalentes a $n\bar F(x)$. $\blacksquare$
+**Demostración · [Corolario 14.9](https://aaramirez.github.io/mate-teoria-del-riesgo/14-ruina-con-colas-pesadas.html#tr14-max).** El suceso $\{\max>x\}$ está contenido en $\{\text{suma}>x\}$, así que la condicional es $P(\max>x)/P(\text{suma}>x)$, cociente de dos cantidades equivalentes a $n\bar F(x)$.
 
 ∎
 
@@ -6417,7 +6417,7 @@ $$
 \bar F_I(x)=\frac1\mu\int_x^\infty\Bigl(1+\frac t\sigma\Bigr)^{-\alpha}dt=\frac1\mu\cdot\frac{\sigma}{\alpha-1}\Bigl(1+\frac x\sigma\Bigr)^{-(\alpha-1)}=\Bigl(1+\frac x\sigma\Bigr)^{-(\alpha-1)} .
 $$
 
-Para la exponencial, $\bar F_I(x)=\frac1\mu\int_x^\infty e^{-t/\mu}dt=e^{-x/\mu}$. $\blacksquare$
+Para la exponencial, $\bar F_I(x)=\frac1\mu\int_x^\infty e^{-t/\mu}dt=e^{-x/\mu}$.
 
 ∎
 
@@ -6452,7 +6452,7 @@ $$
 Cada cociente tiende a $n$ (es [Teorema 14.8](https://aaramirez.github.io/mate-teoria-del-riesgo/14-ruina-con-colas-pesadas.html#tr14-n) para la Pareto; en general, la definición de subexponencial). Elige $\varepsilon$ con $p(1+\varepsilon)<1$, posible porque $p<1$. Por el lema de Kesten cada término está acotado por $(1-p)K\,[p(1+\varepsilon)]^n$, que suma una serie finita. Por convergencia dominada se puede pasar el límite dentro de la serie:
 
 $$
-\lim_{u\to\infty}\frac{\psi(u)}{\bar F_I(u)}=\sum_{n=1}^\infty(1-p)\,p^n\,n=\frac{p}{1-p}=\frac1\theta .\qquad\blacksquare
+\lim_{u\to\infty}\frac{\psi(u)}{\bar F_I(u)}=\sum_{n=1}^\infty(1-p)\,p^n\,n=\frac{p}{1-p}=\frac1\theta .
 $$
 
 ∎
@@ -6705,7 +6705,7 @@ La fórmula es exacta, pero poco útil como aproximación. Sea $x_F=\sup\{x:F(x)
 
 **Proposición 15.2** (sin normalizar, el máximo degenera). $M_n$ converge en probabilidad a $x_F$ (es decir, se va a $+\infty$ si $x_F=\infty$).
 
-**Demostración · [Proposición 15.2](https://aaramirez.github.io/mate-teoria-del-riesgo/15-valores-extremos.html#tr15-degenera).** Si $x<x_F$, entonces $F(x)<1$ y $P(M_n\le x)=F(x)^n\to0$. Si $x\ge x_F$, $F(x)^n=1$ para todo $n$. Por lo tanto toda la masa termina en $x_F$. $\blacksquare$
+**Demostración · [Proposición 15.2](https://aaramirez.github.io/mate-teoria-del-riesgo/15-valores-extremos.html#tr15-degenera).** Si $x<x_F$, entonces $F(x)<1$ y $P(M_n\le x)=F(x)^n\to0$. Si $x\ge x_F$, $F(x)^n=1$ para todo $n$. Por lo tanto toda la masa termina en $x_F$.
 
 ∎
 
@@ -6725,7 +6725,7 @@ La herramienta que hace casi todo el trabajo es esta.
 
 **Lema 15.4** (contar excedencias). Sea $u_n$ una sucesión y $0\le\tau<\infty$. Entonces $F(u_n)^n\to e^{-\tau}$ **si y solo si** $n\,\bar F(u_n)\to\tau$, donde $\bar F=1-F$.
 
-**Demostración · [Lema 15.4](https://aaramirez.github.io/mate-teoria-del-riesgo/15-valores-extremos.html#tr15-tau).** Sea $p_n=\bar F(u_n)$, de modo que $F(u_n)^n=(1-p_n)^n$. Si $np_n\to\tau$, entonces $p_n\to0$ y, como $\ln(1-p)=-p\,(1+o(1))$ cuando $p\to0$, $n\ln(1-p_n)=-np_n(1+o(1))\to-\tau$. Al revés: si $(1-p_n)^n\to e^{-\tau}>0$ y $p_n$ no tendiera a 0, habría una subsucesión con $p_n\ge\varepsilon>0$ y allí $(1-p_n)^n\le(1-\varepsilon)^n\to0$, imposible. Luego $p_n\to0$, $n\ln(1-p_n)=-np_n(1+o(1))\to-\tau$ y por tanto $np_n\to\tau$. $\blacksquare$
+**Demostración · [Lema 15.4](https://aaramirez.github.io/mate-teoria-del-riesgo/15-valores-extremos.html#tr15-tau).** Sea $p_n=\bar F(u_n)$, de modo que $F(u_n)^n=(1-p_n)^n$. Si $np_n\to\tau$, entonces $p_n\to0$ y, como $\ln(1-p)=-p\,(1+o(1))$ cuando $p\to0$, $n\ln(1-p_n)=-np_n(1+o(1))\to-\tau$. Al revés: si $(1-p_n)^n\to e^{-\tau}>0$ y $p_n$ no tendiera a 0, habría una subsucesión con $p_n\ge\varepsilon>0$ y allí $(1-p_n)^n\le(1-\varepsilon)^n\to0$, imposible. Luego $p_n\to0$, $n\ln(1-p_n)=-np_n(1+o(1))\to-\tau$ y por tanto $np_n\to\tau$.
 
 ∎
 
@@ -6755,7 +6755,7 @@ $$
 
 Si $x\le0$, $a_nx+b_n<0$, así que $F=0$ y el límite es 0, que coincide con $\Phi_\alpha(x)$.
 
-**Uniforme.** $a_n=1/n$, $b_n=1$. Si $x<0$, $1+x/n\in(0,1)$ para $n$ grande y $n\bar F=n(-x/n)=-x$, luego el límite es $e^{x}$. Si $x\ge0$, $F(1+x/n)=1$. $\blacksquare$
+**Uniforme.** $a_n=1/n$, $b_n=1$. Si $x<0$, $1+x/n\in(0,1)$ para $n$ grande y $n\bar F=n(-x/n)=-x$, luego el límite es $e^{x}$. Si $x\ge0$, $F(1+x/n)=1$.
 
 ∎
 
@@ -6781,7 +6781,7 @@ $$
 
 Por otra parte, $M_{nk}$ es el máximo de una muestra de tamaño $nk$, y $(M_{nk}-b_{nk})/a_{nk}\to G$. La sucesión $M_{nk}$ tiene, pues, dos normalizaciones con límites no degenerados, $G^k$ y $G$. Por [Lema 15.6](https://aaramirez.github.io/mate-teoria-del-riesgo/15-valores-extremos.html#tr15-tipos), $G(x)^k=G(A_kx+B_k)$.
 
-**Segundo paso (se cita).** Las soluciones no degeneradas de esa ecuación funcional son exactamente las tres familias. La resolución se apoya en que $k\mapsto(A_k,B_k)$ respeta el producto de enteros ($G^{kj}=(G^k)^j$), y eso obliga a $A_k=k^{-\xi}$ para un número real $\xi$: el caso $\xi=0$ da Gumbel, $\xi>0$ Fréchet y $\xi<0$ Weibull inversa. La prueba completa está en el libro de Embrechts, Klüppelberg y Mikosch. $\blacksquare$
+**Segundo paso (se cita).** Las soluciones no degeneradas de esa ecuación funcional son exactamente las tres familias. La resolución se apoya en que $k\mapsto(A_k,B_k)$ respeta el producto de enteros ($G^{kj}=(G^k)^j$), y eso obliga a $A_k=k^{-\xi}$ para un número real $\xi$: el caso $\xi=0$ da Gumbel, $\xi>0$ Fréchet y $\xi<0$ Weibull inversa. La prueba completa está en el libro de Embrechts, Klüppelberg y Mikosch.
 
 ∎
 
@@ -6827,7 +6827,7 @@ El signo de $\xi$ decide la cola:
 
 **Proposición 15.11** (las familias clásicas dentro de la GEV). Si $Y$ tiene distribución $\Phi_\alpha$, entonces $Y\sim G_{1/\alpha,\,1,\,1/\alpha}$. Si $Y$ tiene distribución $\Psi_\alpha$, entonces $Y\sim G_{-1/\alpha,\,-1,\,1/\alpha}$.
 
-**Demostración · [Proposición 15.11](https://aaramirez.github.io/mate-teoria-del-riesgo/15-valores-extremos.html#tr15-conversion).** En el primer caso $\xi=1/\alpha=\sigma$ y $\mu=1$, así que $1+\xi(x-\mu)/\sigma=x$ y [(15.2)](https://aaramirez.github.io/mate-teoria-del-riesgo/15-valores-extremos.html#eq:tr15-gev) da $\exp(-x^{-\alpha})$ para $x>0$. En el segundo, $\xi=-1/\alpha$, $\sigma=1/\alpha$, $\mu=-1$: $1+\xi(x-\mu)/\sigma=1-(x+1)=-x$ y $-1/\xi=\alpha$, lo que da $\exp(-(-x)^\alpha)$ para $x<0$. $\blacksquare$
+**Demostración · [Proposición 15.11](https://aaramirez.github.io/mate-teoria-del-riesgo/15-valores-extremos.html#tr15-conversion).** En el primer caso $\xi=1/\alpha=\sigma$ y $\mu=1$, así que $1+\xi(x-\mu)/\sigma=x$ y [(15.2)](https://aaramirez.github.io/mate-teoria-del-riesgo/15-valores-extremos.html#eq:tr15-gev) da $\exp(-x^{-\alpha})$ para $x>0$. En el segundo, $\xi=-1/\alpha$, $\sigma=1/\alpha$, $\mu=-1$: $1+\xi(x-\mu)/\sigma=1-(x+1)=-x$ y $-1/\xi=\alpha$, lo que da $\exp(-(-x)^\alpha)$ para $x<0$.
 
 ∎
 
@@ -6849,7 +6849,7 @@ $$
 1+\xi\,\frac{x-\mu_k}{\sigma k^\xi}=\frac{\sigma k^\xi+\xi(x-\mu)-\sigma(k^\xi-1)}{\sigma k^\xi}=k^{-\xi}\,(1+\xi z).
 $$
 
-El soporte se transforma igual. Si $\xi=0$, $G(x)^k=\exp\{-ke^{-z}\}=\exp\{-e^{-(z-\ln k)}\}$, que es Gumbel con posición $\mu+\sigma\ln k$. $\blacksquare$
+El soporte se transforma igual. Si $\xi=0$, $G(x)^k=\exp\{-ke^{-z}\}=\exp\{-e^{-(z-\ln k)}\}$, que es Gumbel con posición $\mu+\sigma\ln k$.
 
 ∎
 
@@ -6867,7 +6867,7 @@ Dicho en la moneda de la mutual: ¿qué distribución tiene **el mayor siniestro
 
 **Proposición 15.13** (el máximo de un número Poisson de siniestros). Si $N$ es Poisson de media $\lambda$ e independiente de los montos, entonces $P(\max_{i\le N}X_i\le y)=e^{-\lambda\bar F(y)}$ para $y\ge0$ (con el máximo de ningún siniestro igual a 0).
 
-**Demostración · [Proposición 15.13](https://aaramirez.github.io/mate-teoria-del-riesgo/15-valores-extremos.html#tr15-poisson).** Condicionando en $N$, $P(\max\le y)=E[F(y)^N]=\sum_{n\ge0}e^{-\lambda}\dfrac{(\lambda F(y))^n}{n!}=e^{-\lambda(1-F(y))}$. $\blacksquare$
+**Demostración · [Proposición 15.13](https://aaramirez.github.io/mate-teoria-del-riesgo/15-valores-extremos.html#tr15-poisson).** Condicionando en $N$, $P(\max\le y)=E[F(y)^N]=\sum_{n\ge0}e^{-\lambda}\dfrac{(\lambda F(y))^n}{n!}=e^{-\lambda(1-F(y))}$.
 
 ∎
 
@@ -6961,7 +6961,7 @@ $$
 n\,\bar F(a_nx)=n\,\bar F(a_n)\cdot\frac{\bar F(a_nx)}{\bar F(a_n)}\;\longrightarrow\;1\cdot x^{-\alpha},
 $$
 
-y [Lema 15.4](https://aaramirez.github.io/mate-teoria-del-riesgo/15-valores-extremos.html#tr15-tau) da $F(a_nx)^n\to e^{-x^{-\alpha}}$. Para $x\le0$, $F(a_nx)\le F(0)<1$, así que $F(a_nx)^n\to0=\Phi_\alpha(x)$. $\blacksquare$
+y [Lema 15.4](https://aaramirez.github.io/mate-teoria-del-riesgo/15-valores-extremos.html#tr15-tau) da $F(a_nx)^n\to e^{-x^{-\alpha}}$. Para $x\le0$, $F(a_nx)\le F(0)<1$, así que $F(a_nx)^n\to0=\Phi_\alpha(x)$.
 
 ∎
 
@@ -6973,7 +6973,7 @@ $$
 n\,\bar F(x_F+a_nx)=\frac{\kappa\big((1/a_n)(-x)^{-1}\big)}{\kappa(1/a_n)}\;\longrightarrow\;\big((-x)^{-1}\big)^{-\alpha}=(-x)^{\alpha}.
 $$
 
-Por [Lema 15.4](https://aaramirez.github.io/mate-teoria-del-riesgo/15-valores-extremos.html#tr15-tau) el límite es $\exp(-(-x)^\alpha)$. Para $x\ge0$, $F(x_F+a_nx)=1$. $\blacksquare$
+Por [Lema 15.4](https://aaramirez.github.io/mate-teoria-del-riesgo/15-valores-extremos.html#tr15-tau) el límite es $\exp(-(-x)^\alpha)$. Para $x\ge0$, $F(x_F+a_nx)=1$.
 
 ∎
 
@@ -6987,7 +6987,7 @@ $$
 \frac{\bar F(b_n+a_nx)}{\bar F(b_n)}=\exp\!\left(-\int_{b_n}^{b_n+a_nx}\frac{dt}{a(t)}\right)=\exp\!\left(-\int_0^x\frac{a(b_n)}{a(b_n+s\,a(b_n))}\,ds\right),
 $$
 
-con $t=b_n+s\,a_n$. Falta ver que el cociente tiende a 1 uniformemente en $|s|\le K$. Como $a'\to0$, se tiene $a(t)/t\to0$, así que $b_n+s\,a(b_n)=b_n(1+o(1))\to\infty$. Por el teorema del valor medio, $|a(b_n+s\,a_n)-a(b_n)|\le|s|\,a_n\cdot\sup|a'|$, con el supremo en el intervalo entre ambos puntos, que se va a infinito; el supremo tiende a 0. Luego $a(b_n+sa_n)/a(b_n)\to1$, la integral tiende a $x$ y $n\bar F(b_n+a_nx)=\bar F(b_n+a_nx)/\bar F(b_n)\to e^{-x}$. Se aplica [Lema 15.4](https://aaramirez.github.io/mate-teoria-del-riesgo/15-valores-extremos.html#tr15-tau). $\blacksquare$
+con $t=b_n+s\,a_n$. Falta ver que el cociente tiende a 1 uniformemente en $|s|\le K$. Como $a'\to0$, se tiene $a(t)/t\to0$, así que $b_n+s\,a(b_n)=b_n(1+o(1))\to\infty$. Por el teorema del valor medio, $|a(b_n+s\,a_n)-a(b_n)|\le|s|\,a_n\cdot\sup|a'|$, con el supremo en el intervalo entre ambos puntos, que se va a infinito; el supremo tiende a 0. Luego $a(b_n+sa_n)/a(b_n)\to1$, la integral tiende a $x$ y $n\bar F(b_n+a_nx)=\bar F(b_n+a_nx)/\bar F(b_n)\to e^{-x}$. Se aplica [Lema 15.4](https://aaramirez.github.io/mate-teoria-del-riesgo/15-valores-extremos.html#tr15-tau).
 
 ∎
 
@@ -7013,7 +7013,7 @@ Antes de ver las respuestas, pon a prueba los criterios de la sección anterior.
 
 **Normal estándar.** $a(t)=\bar\Phi(t)/\varphi(t)$. Como $\varphi'=-t\varphi$, $a'(t)=-1+t\,a(t)$. Ahora $\bar\Phi(t)\le\int_t^\infty(s/t)\varphi(s)\,ds=\varphi(t)/t$. Por abajo, $-\dfrac{d}{ds}\dfrac{s\varphi(s)}{1+s^2}=\varphi(s)\,\dfrac{s^4+2s^2-1}{(1+s^2)^2}\le\varphi(s)$, y al integrar de $t$ a $\infty$ da $\bar\Phi(t)\ge t\varphi(t)/(1+t^2)$. Así $t^2/(1+t^2)\le t\,a(t)\le1$, de donde $a'\to0$.
 
-**Lognormal** de parámetros $\mu_\ell,\sigma_\ell$. Con $z=(\ln t-\mu_\ell)/\sigma_\ell$ y $M(z)=\bar\Phi(z)/\varphi(z)$, se tiene $a(t)=\sigma_\ell\,t\,M(z)$ y $a'(t)=\sigma_\ell M(z)+M'(z)$. Las cotas anteriores dan $M(z)\to0$ y $M'(z)=zM(z)-1\to0$. $\blacksquare$
+**Lognormal** de parámetros $\mu_\ell,\sigma_\ell$. Con $z=(\ln t-\mu_\ell)/\sigma_\ell$ y $M(z)=\bar\Phi(z)/\varphi(z)$, se tiene $a(t)=\sigma_\ell\,t\,M(z)$ y $a'(t)=\sigma_\ell M(z)+M'(z)$. Las cotas anteriores dan $M(z)\to0$ y $M'(z)=zM(z)-1\to0$.
 
 ∎
 
@@ -7023,7 +7023,7 @@ Las discretas pueden no tener límite.
 
 **Proposición 15.21** (la geométrica no está en ningún dominio). Si $\bar F(y)=q^{\lfloor y\rfloor+1}$ para $y\ge0$, con $0<q<1$, no hay $a_n,b_n$ que den un límite no degenerado.
 
-**Demostración · [Proposición 15.21](https://aaramirez.github.io/mate-teoria-del-riesgo/15-valores-extremos.html#tr15-geo).** Si lo hubiera, sería una GEV ([Teorema 15.8](https://aaramirez.github.io/mate-teoria-del-riesgo/15-valores-extremos.html#tr15-ftg)), continua y estrictamente creciente en su soporte, y por [Lema 15.4](https://aaramirez.github.io/mate-teoria-del-riesgo/15-valores-extremos.html#tr15-tau) $n\bar F(a_nx+b_n)\to-\ln G(x)$ en el interior del soporte. Elige $x_1<x_2$ allí con $r=\ln G(x_1)/\ln G(x_2)$ estrictamente entre 1 y $1/q$, lo que es posible por continuidad. Entonces $\bar F(a_nx_1+b_n)/\bar F(a_nx_2+b_n)\to r$. Pero ese cociente es siempre una potencia entera de $1/q$, y esas potencias no tienen puntos de acumulación dentro de $(1,1/q)$. Contradicción. $\blacksquare$
+**Demostración · [Proposición 15.21](https://aaramirez.github.io/mate-teoria-del-riesgo/15-valores-extremos.html#tr15-geo).** Si lo hubiera, sería una GEV ([Teorema 15.8](https://aaramirez.github.io/mate-teoria-del-riesgo/15-valores-extremos.html#tr15-ftg)), continua y estrictamente creciente en su soporte, y por [Lema 15.4](https://aaramirez.github.io/mate-teoria-del-riesgo/15-valores-extremos.html#tr15-tau) $n\bar F(a_nx+b_n)\to-\ln G(x)$ en el interior del soporte. Elige $x_1<x_2$ allí con $r=\ln G(x_1)/\ln G(x_2)$ estrictamente entre 1 y $1/q$, lo que es posible por continuidad. Entonces $\bar F(a_nx_1+b_n)/\bar F(a_nx_2+b_n)\to r$. Pero ese cociente es siempre una potencia entera de $1/q$, y esas potencias no tienen puntos de acumulación dentro de $(1,1/q)$. Contradicción.
 
 ∎
 
@@ -7205,7 +7205,7 @@ $$
 
 es decir, los excesos sobre $b_n$, medidos en unidades $a_n$, tienden a una GPD de forma $\xi$.
 
-**Demostración · [Teorema 16.3](https://aaramirez.github.io/mate-teoria-del-riesgo/16-estadistica-de-extremos.html#tr16-pot).** Por hipótesis, $F(a_ny+b_n)^n\to G_\xi(y)$. El lema de excedencias del [cap. 15](https://aaramirez.github.io/mate-teoria-del-riesgo/15-valores-extremos.html) lo traduce en $n\bar F(a_ny+b_n)\to-\ln G_\xi(y)=(1+\xi y)^{-1/\xi}$. En $y=0$ el límite es 1, así que $n\bar F(b_n)\to1$. Dividiendo las dos expresiones se cancela $n$. Para $\xi=0$ el límite es $e^{-y}$. $\blacksquare$
+**Demostración · [Teorema 16.3](https://aaramirez.github.io/mate-teoria-del-riesgo/16-estadistica-de-extremos.html#tr16-pot).** Por hipótesis, $F(a_ny+b_n)^n\to G_\xi(y)$. El lema de excedencias del [cap. 15](https://aaramirez.github.io/mate-teoria-del-riesgo/15-valores-extremos.html) lo traduce en $n\bar F(a_ny+b_n)\to-\ln G_\xi(y)=(1+\xi y)^{-1/\xi}$. En $y=0$ el límite es 1, así que $n\bar F(b_n)\to1$. Dividiendo las dos expresiones se cancela $n$. Para $\xi=0$ el límite es $e^{-y}$.
 
 ∎
 
@@ -7231,7 +7231,7 @@ $$
 P(Y-v>y\mid Y>v)=\left(\frac{1+\xi(v+y)/\beta}{1+\xi v/\beta}\right)^{-1/\xi}=\left(\frac{\beta+\xi v+\xi y}{\beta+\xi v}\right)^{-1/\xi}=\left(1+\frac{\xi y}{\beta+\xi v}\right)^{-1/\xi}.
 $$
 
-Para $\xi=0$, el cociente es $e^{-(v+y)/\beta}/e^{-v/\beta}=e^{-y/\beta}$: la falta de memoria. $\blacksquare$
+Para $\xi=0$, el cociente es $e^{-(v+y)/\beta}/e^{-v/\beta}=e^{-y/\beta}$: la falta de memoria.
 
 ∎
 
@@ -7267,7 +7267,7 @@ $$
 e(u)=\frac{\beta+\xi\,(u-u_0)}{1-\xi} .
 $$
 
-**Demostración · [Proposición 16.7](https://aaramirez.github.io/mate-teoria-del-riesgo/16-estadistica-de-extremos.html#tr16-emedio).** La media de $H_{\xi,\beta}$ es $\int_0^\infty(1+\xi y/\beta)^{-1/\xi}dy=\beta/(1-\xi)$ para $0<\xi<1$: la primitiva es $-\frac{\beta}{1-\xi}(1+\xi y/\beta)^{1-1/\xi}$, que se anula en el infinito. Vale también para $\xi=0$ (exponencial de media $\beta$) y para $\xi<0$ integrando hasta $\beta/(-\xi)$. Por [Teorema 16.5](https://aaramirez.github.io/mate-teoria-del-riesgo/16-estadistica-de-extremos.html#tr16-estable), los excesos sobre $u$ son GPD de escala $\beta+\xi(u-u_0)$. $\blacksquare$
+**Demostración · [Proposición 16.7](https://aaramirez.github.io/mate-teoria-del-riesgo/16-estadistica-de-extremos.html#tr16-emedio).** La media de $H_{\xi,\beta}$ es $\int_0^\infty(1+\xi y/\beta)^{-1/\xi}dy=\beta/(1-\xi)$ para $0<\xi<1$: la primitiva es $-\frac{\beta}{1-\xi}(1+\xi y/\beta)^{1-1/\xi}$, que se anula en el infinito. Vale también para $\xi=0$ (exponencial de media $\beta$) y para $\xi<0$ integrando hasta $\beta/(-\xi)$. Por [Teorema 16.5](https://aaramirez.github.io/mate-teoria-del-riesgo/16-estadistica-de-extremos.html#tr16-estable), los excesos sobre $u$ son GPD de escala $\beta+\xi(u-u_0)$.
 
 ∎
 
@@ -7313,7 +7313,7 @@ $$
 
 **Proposición 16.8** (Hill es máxima verosimilitud para la Pareto simple). Sea $Y_i$ Pareto simple por encima de $u$: $P(Y>y)=(u/y)^{1/\xi}$ para $y\ge u$. El estimador de máxima verosimilitud de $\xi$ es $\hat\xi=\frac1k\sum\ln(Y_i/u)$, que es insesgado, con varianza $\xi^2/k$.
 
-**Demostración · [Proposición 16.8](https://aaramirez.github.io/mate-teoria-del-riesgo/16-estadistica-de-extremos.html#tr16-hill-mv).** $W_i=\ln(Y_i/u)$ cumple $P(W>w)=P(Y>ue^{w})=e^{-w/\xi}$: es exponencial de media $\xi$. La verosimilitud es la de una muestra exponencial, $\ell=-k\ln\xi-\sum W_i/\xi$, con $\ell'=-k/\xi+\sum W_i/\xi^2=0$ en $\hat\xi=\bar W$, que es un máximo. Como media de $k$ exponenciales independientes, $E[\hat\xi]=\xi$ y $\operatorname{Var}(\hat\xi)=\xi^2/k$. $\blacksquare$
+**Demostración · [Proposición 16.8](https://aaramirez.github.io/mate-teoria-del-riesgo/16-estadistica-de-extremos.html#tr16-hill-mv).** $W_i=\ln(Y_i/u)$ cumple $P(W>w)=P(Y>ue^{w})=e^{-w/\xi}$: es exponencial de media $\xi$. La verosimilitud es la de una muestra exponencial, $\ell=-k\ln\xi-\sum W_i/\xi$, con $\ell'=-k/\xi+\sum W_i/\xi^2=0$ en $\hat\xi=\bar W$, que es un máximo. Como media de $k$ exponenciales independientes, $E[\hat\xi]=\xi$ y $\operatorname{Var}(\hat\xi)=\xi^2/k$.
 
 ∎
 
@@ -7331,7 +7331,7 @@ El problema es que solo la Pareto simple tiene esa meseta desde cualquier $k$.
 
 **Proposición 16.9** (Hill está sesgado con una cola desplazada). Sea $X$ Lomax, $\bar F(x)=(\eta/(\eta+x))^{1/\xi}$, con $\eta>0$, y $u>0$. Entonces $E[\ln(X/u)\mid X>u]>\xi$.
 
-**Demostración · [Proposición 16.9](https://aaramirez.github.io/mate-teoria-del-riesgo/16-estadistica-de-extremos.html#tr16-sesgo).** Dado $X>u$, $V=\ln\dfrac{X+\eta}{u+\eta}$ es exponencial de media $\xi$, porque $P(V>v)=\bar F\big((u+\eta)e^v-\eta\big)/\bar F(u)=e^{-v/\xi}$. Y para $x>u$ se cumple $x/u>(x+\eta)/(u+\eta)$, porque $x(u+\eta)-u(x+\eta)=\eta(x-u)>0$. Luego $\ln(X/u)>V$ y la esperanza es mayor que $\xi$. $\blacksquare$
+**Demostración · [Proposición 16.9](https://aaramirez.github.io/mate-teoria-del-riesgo/16-estadistica-de-extremos.html#tr16-sesgo).** Dado $X>u$, $V=\ln\dfrac{X+\eta}{u+\eta}$ es exponencial de media $\xi$, porque $P(V>v)=\bar F\big((u+\eta)e^v-\eta\big)/\bar F(u)=e^{-v/\xi}$. Y para $x>u$ se cumple $x/u>(x+\eta)/(u+\eta)$, porque $x(u+\eta)-u(x+\eta)=\eta(x-u)>0$. Luego $\ln(X/u)>V$ y la esperanza es mayor que $\xi$.
 
 ∎
 
@@ -7364,7 +7364,7 @@ $$
 
 **Demostración · [Teorema 16.10](https://aaramirez.github.io/mate-teoria-del-riesgo/16-estadistica-de-extremos.html#tr16-retorno).** **1.** Hay que resolver $G(x)=1-1/T$, es decir $\exp\{-[1+\xi(x-\mu)/\sigma]^{-1/\xi}\}=e^{-y_T}$. Entonces $1+\xi(x-\mu)/\sigma=y_T^{-\xi}$, de donde sale $x$.
 
-**2.** El número de siniestros por año que superan $x>u$ es Poisson de media $\lambda_u\,\bar H_{\xi,\beta}(x-u)$ (se conserva cada exceso con probabilidad $\bar H$). Se pide que esa media sea $1/T$: $(1+\xi(x-u)/\beta)^{-1/\xi}=1/(\lambda_uT)$, y se despeja. $\blacksquare$
+**2.** El número de siniestros por año que superan $x>u$ es Poisson de media $\lambda_u\,\bar H_{\xi,\beta}(x-u)$ (se conserva cada exceso con probabilidad $\bar H$). Se pide que esa media sea $1/T$: $(1+\xi(x-u)/\beta)^{-1/\xi}=1/(\lambda_uT)$, y se despeja.
 
 ∎
 
@@ -7372,7 +7372,7 @@ Los dos métodos están unidos.
 
 **Proposición 16.11** (Poisson más GPD da GEV). Bajo las hipótesis del punto 2, el máximo anual $M$ cumple, para $x\ge u$, $P(M\le x)=G_{\xi,\mu,\sigma}(x)$ con $\sigma=\beta\lambda_u^{\xi}$ y $\mu=u+\dfrac\beta\xi(\lambda_u^{\xi}-1)$.
 
-**Demostración · [Proposición 16.11](https://aaramirez.github.io/mate-teoria-del-riesgo/16-estadistica-de-extremos.html#tr16-union).** $P(M\le x)$ es la probabilidad de que ningún siniestro supere $x$: $\exp\{-\lambda_u(1+\xi(x-u)/\beta)^{-1/\xi}\}$. Se quiere escribir $\lambda_u(1+\xi(x-u)/\beta)^{-1/\xi}=(1+\xi(x-\mu)/\sigma)^{-1/\xi}$, o sea $1+\xi(x-\mu)/\sigma=\lambda_u^{-\xi}\big(1+\xi(x-u)/\beta\big)$. Con $\sigma=\beta\lambda_u^\xi$, el lado izquierdo es $1+\xi(x-\mu)/(\beta\lambda_u^\xi)$; multiplicando todo por $\lambda_u^\xi$ queda $\lambda_u^\xi+\xi(x-\mu)/\beta=1+\xi(x-u)/\beta$, que se cumple si $\lambda_u^\xi-1=\xi(\mu-u)/\beta$. $\blacksquare$
+**Demostración · [Proposición 16.11](https://aaramirez.github.io/mate-teoria-del-riesgo/16-estadistica-de-extremos.html#tr16-union).** $P(M\le x)$ es la probabilidad de que ningún siniestro supere $x$: $\exp\{-\lambda_u(1+\xi(x-u)/\beta)^{-1/\xi}\}$. Se quiere escribir $\lambda_u(1+\xi(x-u)/\beta)^{-1/\xi}=(1+\xi(x-\mu)/\sigma)^{-1/\xi}$, o sea $1+\xi(x-\mu)/\sigma=\lambda_u^{-\xi}\big(1+\xi(x-u)/\beta\big)$. Con $\sigma=\beta\lambda_u^\xi$, el lado izquierdo es $1+\xi(x-\mu)/(\beta\lambda_u^\xi)$; multiplicando todo por $\lambda_u^\xi$ queda $\lambda_u^\xi+\xi(x-\mu)/\beta=1+\xi(x-u)/\beta$, que se cumple si $\lambda_u^\xi-1=\xi(\mu-u)/\beta$.
 
 ∎
 
@@ -7608,7 +7608,7 @@ $$
 \operatorname{Var}\Bigl(\sum_{i=1}^n X_i\Bigr)=n\sigma^2\bigl[1+(n-1)\rho\bigr].\tag{17.1}
 $$
 
-**Demostración · [Proposición 17.2](https://aaramirez.github.io/mate-teoria-del-riesgo/17-modelos-de-catastrofes.html#tr17-correlacion).** La varianza de una suma es la suma de todas las covarianzas. Hay $n$ términos $\operatorname{Var}(X_i)=\sigma^2$ y $n(n-1)$ pares ordenados $i\ne j$ con $\operatorname{Cov}(X_i,X_j)=\rho\sigma^2$. Sumando, $n\sigma^2+n(n-1)\rho\sigma^2$. $\blacksquare$
+**Demostración · [Proposición 17.2](https://aaramirez.github.io/mate-teoria-del-riesgo/17-modelos-de-catastrofes.html#tr17-correlacion).** La varianza de una suma es la suma de todas las covarianzas. Hay $n$ términos $\operatorname{Var}(X_i)=\sigma^2$ y $n(n-1)$ pares ordenados $i\ne j$ con $\operatorname{Cov}(X_i,X_j)=\rho\sigma^2$. Sumando, $n\sigma^2+n(n-1)\rho\sigma^2$.
 
 ∎
 
@@ -7671,7 +7671,7 @@ $$
 P(M\le x)=\sum_{n=0}^\infty e^{-\lambda}\frac{\lambda^n}{n!}F(x)^n=e^{-\lambda}\sum_{n=0}^\infty\frac{(\lambda F(x))^n}{n!}=e^{-\lambda(1-F(x))}=e^{-\lambda\bar F(x)}.
 $$
 
-Y $\mathrm{OEP}(x)=1-P(M\le x)$. $\blacksquare$
+Y $\mathrm{OEP}(x)=1-P(M\le x)$.
 
 ∎
 
@@ -7683,7 +7683,7 @@ La AEP no tiene fórmula cerrada: es la cola de una Poisson compuesta, que se ca
 
 **Proposición 17.7** (la AEP domina a la OEP). Para todo $x\ge0$, $\mathrm{AEP}(x)\ge\mathrm{OEP}(x)$.
 
-**Demostración · [Proposición 17.7](https://aaramirez.github.io/mate-teoria-del-riesgo/17-modelos-de-catastrofes.html#tr17-aep-oep).** Las pérdidas son no negativas, de modo que la suma no es menor que ninguno de sus sumandos: $S\ge M$ en todos los escenarios (con $N=0$, ambos son 0). Entonces $\{M>x\}\subseteq\{S>x\}$, y de ahí $P(M>x)\le P(S>x)$. $\blacksquare$
+**Demostración · [Proposición 17.7](https://aaramirez.github.io/mate-teoria-del-riesgo/17-modelos-de-catastrofes.html#tr17-aep-oep).** Las pérdidas son no negativas, de modo que la suma no es menor que ninguno de sus sumandos: $S\ge M$ en todos los escenarios (con $N=0$, ambos son 0). Entonces $\{M>x\}\subseteq\{S>x\}$, y de ahí $P(M>x)\le P(S>x)$.
 
 ∎
 
@@ -7785,7 +7785,7 @@ $$
 x_T=\frac{\beta}{\xi}\left[\left(\frac{\lambda}{-\ln(1-1/T)}\right)^{\xi}-1\right].\tag{17.3}
 $$
 
-**Demostración · [Proposición 17.9](https://aaramirez.github.io/mate-teoria-del-riesgo/17-modelos-de-catastrofes.html#tr17-nivel).** Por [Teorema 17.6](https://aaramirez.github.io/mate-teoria-del-riesgo/17-modelos-de-catastrofes.html#tr17-oep) hay que resolver $1-e^{-\lambda\bar F(x)}=1/T$, es decir, $\bar F(x)=-\ln(1-1/T)/\lambda$. Con $\bar F(x)=(1+\xi x/\beta)^{-1/\xi}$, elevando ambos lados a $-\xi$, $1+\xi x/\beta=\bigl(\lambda/(-\ln(1-1/T))\bigr)^{\xi}$. Despejando $x$ sale la fórmula. La condición sobre $\lambda$ asegura que el lado derecho de $\bar F$ sea menor que 1; si no, la probabilidad de algún evento en el año ya es menor que $1/T$ y el nivel es 0. $\blacksquare$
+**Demostración · [Proposición 17.9](https://aaramirez.github.io/mate-teoria-del-riesgo/17-modelos-de-catastrofes.html#tr17-nivel).** Por [Teorema 17.6](https://aaramirez.github.io/mate-teoria-del-riesgo/17-modelos-de-catastrofes.html#tr17-oep) hay que resolver $1-e^{-\lambda\bar F(x)}=1/T$, es decir, $\bar F(x)=-\ln(1-1/T)/\lambda$. Con $\bar F(x)=(1+\xi x/\beta)^{-1/\xi}$, elevando ambos lados a $-\xi$, $1+\xi x/\beta=\bigl(\lambda/(-\ln(1-1/T))\bigr)^{\xi}$. Despejando $x$ sale la fórmula. La condición sobre $\lambda$ asegura que el lado derecho de $\bar F$ sea menor que 1; si no, la probabilidad de algún evento en el año ya es menor que $1/T$ y el nivel es 0.
 
 ∎
 
@@ -7801,7 +7801,7 @@ Las AEP salen de Panjer con malla de 1 000, por eso son múltiplos de 1 000. A $
 
 **Proposición 17.10** (el área bajo las curvas). $\displaystyle\int_0^\infty\mathrm{AEP}(x)\,dx=E[S]$ (la AAL) y $\displaystyle\int_0^\infty\mathrm{OEP}(x)\,dx=E[M]$.
 
-**Demostración · [Proposición 17.10](https://aaramirez.github.io/mate-teoria-del-riesgo/17-modelos-de-catastrofes.html#tr17-aal).** Para una variable $Y\ge0$, $Y=\int_0^\infty\mathbf 1\{x<Y\}\,dx$. Como el integrando es no negativo, se intercambian la esperanza y la integral (Tonelli): $E[Y]=\int_0^\infty P(Y>x)\,dx$. Se aplica a $Y=S$ y a $Y=M$. Además $E[S]=E[N]\,E[X]$, la identidad de Wald del [capítulo 7](https://aaramirez.github.io/mate-teoria-del-riesgo/07-modelo-colectivo.html). $\blacksquare$
+**Demostración · [Proposición 17.10](https://aaramirez.github.io/mate-teoria-del-riesgo/17-modelos-de-catastrofes.html#tr17-aal).** Para una variable $Y\ge0$, $Y=\int_0^\infty\mathbf 1\{x<Y\}\,dx$. Como el integrando es no negativo, se intercambian la esperanza y la integral (Tonelli): $E[Y]=\int_0^\infty P(Y>x)\,dx$. Se aplica a $Y=S$ y a $Y=M$. Además $E[S]=E[N]\,E[X]$, la identidad de Wald del [capítulo 7](https://aaramirez.github.io/mate-teoria-del-riesgo/07-modelo-colectivo.html).
 
 ∎
 
@@ -7835,7 +7835,7 @@ $$
 P=\frac{E\bigl[\min(S_L,(k+1)L)\bigr]}{1+E\bigl[\min(S_L,kL)\bigr]/L}.\tag{17.5}
 $$
 
-**Demostración · [Proposición 17.11](https://aaramirez.github.io/mate-teoria-del-riesgo/17-modelos-de-catastrofes.html#tr17-reinstalacion).** La mutual paga $P+P\min(S_L,kL)/L$ y recibe $R$. Igualando esperanzas, $P\bigl(1+E[\min(S_L,kL)]/L\bigr)=E[R]$, y se despeja $P$, porque el factor entre paréntesis es positivo. $\blacksquare$
+**Demostración · [Proposición 17.11](https://aaramirez.github.io/mate-teoria-del-riesgo/17-modelos-de-catastrofes.html#tr17-reinstalacion).** La mutual paga $P+P\min(S_L,kL)/L$ y recibe $R$. Igualando esperanzas, $P\bigl(1+E[\min(S_L,kL)]/L\bigr)=E[R]$, y se despeja $P$, porque el factor entre paréntesis es positivo.
 
 ∎
 
@@ -7883,7 +7883,7 @@ $$
 
 Si el disparador es todo o nada ($X>u$ pierde todo), la probabilidad anual de perder el principal es $1-e^{-\lambda\bar F(u)}$.
 
-**Demostración · [Proposición 17.12](https://aaramirez.github.io/mate-teoria-del-riesgo/17-modelos-de-catastrofes.html#tr17-el).** La fracción por evento es $\bigl[(X\wedge E)-(X\wedge A)\bigr]/(E-A)$. Como $E[X\wedge d]=\int_0^d\bar F$, la esperanza de la diferencia es $\int_A^E\bar F$. Para el segundo caso, basta [Teorema 17.6](https://aaramirez.github.io/mate-teoria-del-riesgo/17-modelos-de-catastrofes.html#tr17-oep): perder el principal es el suceso $\{M>u\}$. $\blacksquare$
+**Demostración · [Proposición 17.12](https://aaramirez.github.io/mate-teoria-del-riesgo/17-modelos-de-catastrofes.html#tr17-el).** La fracción por evento es $\bigl[(X\wedge E)-(X\wedge A)\bigr]/(E-A)$. Como $E[X\wedge d]=\int_0^d\bar F$, la esperanza de la diferencia es $\int_A^E\bar F$. Para el segundo caso, basta [Teorema 17.6](https://aaramirez.github.io/mate-teoria-del-riesgo/17-modelos-de-catastrofes.html#tr17-oep): perder el principal es el suceso $\{M>u\}$.
 
 ∎
 
@@ -8080,7 +8080,7 @@ Si $F$ es continua y estrictamente creciente, $\operatorname{VaR}_p=F^{-1}(p)$ y
 
 **Proposición 18.3** (propiedades del cuantil). Para todo nivel $p$: (a) si $L_1\le L_2$ siempre, $\operatorname{VaR}_p(L_1)\le\operatorname{VaR}_p(L_2)$; (b) para toda constante $c$, $\operatorname{VaR}_p(L+c)=\operatorname{VaR}_p(L)+c$; (c) para $\lambda>0$, $\operatorname{VaR}_p(\lambda L)=\lambda\operatorname{VaR}_p(L)$; (d) si $g$ es creciente y continua, $\operatorname{VaR}_p(g(L))=g(\operatorname{VaR}_p(L))$.
 
-**Demostración · [Proposición 18.3](https://aaramirez.github.io/mate-teoria-del-riesgo/18-valor-en-riesgo.html#tr18-propiedades).** Sea $q=\operatorname{VaR}_p(L)$; por la continuidad por la derecha de $F$, el ínfimo se alcanza y $q$ es el menor $x$ con $P(L\le x)\ge p$. (a) Si $L_1\le L_2$, $P(L_1\le x)\ge P(L_2\le x)$, así que todo $x$ que sirve para $L_2$ sirve para $L_1$, y el menor para $L_1$ no es mayor. (b) y (c) son casos de (d) con $g(x)=x+c$ y $g(x)=\lambda x$. (d) Como $g$ es creciente, $L\le q$ implica $g(L)\le g(q)$, de donde $P(g(L)\le g(q))\ge p$. Si $y<g(q)$, el conjunto $\{x:g(x)\le y\}$ está contenido en $\{x<q\}$ y, por continuidad de $g$, es un intervalo cerrado a la izquierda de $q$, con un máximo $x_y<q$; entonces $P(g(L)\le y)=P(L\le x_y)<p$. Si el conjunto es vacío, la probabilidad es 0. Luego el menor valor que sirve es $g(q)$. $\blacksquare$
+**Demostración · [Proposición 18.3](https://aaramirez.github.io/mate-teoria-del-riesgo/18-valor-en-riesgo.html#tr18-propiedades).** Sea $q=\operatorname{VaR}_p(L)$; por la continuidad por la derecha de $F$, el ínfimo se alcanza y $q$ es el menor $x$ con $P(L\le x)\ge p$. (a) Si $L_1\le L_2$, $P(L_1\le x)\ge P(L_2\le x)$, así que todo $x$ que sirve para $L_2$ sirve para $L_1$, y el menor para $L_1$ no es mayor. (b) y (c) son casos de (d) con $g(x)=x+c$ y $g(x)=\lambda x$. (d) Como $g$ es creciente, $L\le q$ implica $g(L)\le g(q)$, de donde $P(g(L)\le g(q))\ge p$. Si $y<g(q)$, el conjunto $\{x:g(x)\le y\}$ está contenido en $\{x<q\}$ y, por continuidad de $g$, es un intervalo cerrado a la izquierda de $q$, con un máximo $x_y<q$; entonces $P(g(L)\le y)=P(L\le x_y)<p$. Si el conjunto es vacío, la probabilidad es 0. Luego el menor valor que sirve es $g(q)$.
 
 ∎
 
@@ -8112,7 +8112,7 @@ $$
 
 donde $z_p=\Phi^{-1}(p)$.
 
-**Demostración · [Teorema 18.5](https://aaramirez.github.io/mate-teoria-del-riesgo/18-valor-en-riesgo.html#tr18-delta-normal).** Una combinación lineal de un vector normal es normal: $L\sim N(m,s^2)$ con $m=-w^\top\mu$ y $s^2=w^\top\Sigma w$. Si $s>0$, $(L-m)/s\sim N(0,1)$ y, por [Proposición 18.3](https://aaramirez.github.io/mate-teoria-del-riesgo/18-valor-en-riesgo.html#tr18-propiedades)(b) y (c), $\operatorname{VaR}_p(L)=m+s\,\operatorname{VaR}_p(Z)=m+s\,z_p$. Si $s=0$, $L=m$ y la fórmula sigue valiendo. $\blacksquare$
+**Demostración · [Teorema 18.5](https://aaramirez.github.io/mate-teoria-del-riesgo/18-valor-en-riesgo.html#tr18-delta-normal).** Una combinación lineal de un vector normal es normal: $L\sim N(m,s^2)$ con $m=-w^\top\mu$ y $s^2=w^\top\Sigma w$. Si $s>0$, $(L-m)/s\sim N(0,1)$ y, por [Proposición 18.3](https://aaramirez.github.io/mate-teoria-del-riesgo/18-valor-en-riesgo.html#tr18-propiedades)(b) y (c), $\operatorname{VaR}_p(L)=m+s\,\operatorname{VaR}_p(Z)=m+s\,z_p$. Si $s=0$, $L=m$ y la fórmula sigue valiendo.
 
 ∎
 
@@ -8158,7 +8158,7 @@ $$
 P\bigl(L_{(j)}\le q_p<L_{(k)}\bigr)=P(j\le B<k).\tag{18.3}
 $$
 
-**Demostración · [Proposición 18.6](https://aaramirez.github.io/mate-teoria-del-riesgo/18-valor-en-riesgo.html#tr18-orden).** El $k$-ésimo menor es $\le q_p$ exactamente cuando al menos $k$ observaciones son $\le q_p$. Cada una cae ahí con probabilidad $F(q_p)=p$, de forma independiente: su número $B$ es Binomial($n,p$). La segunda igualdad resta las dos probabilidades. $\blacksquare$
+**Demostración · [Proposición 18.6](https://aaramirez.github.io/mate-teoria-del-riesgo/18-valor-en-riesgo.html#tr18-orden).** El $k$-ésimo menor es $\le q_p$ exactamente cuando al menos $k$ observaciones son $\le q_p$. Cada una cae ahí con probabilidad $F(q_p)=p$, de forma independiente: su número $B$ es Binomial($n,p$). La segunda igualdad resta las dos probabilidades.
 
 ∎
 
@@ -8294,7 +8294,7 @@ $$
 \operatorname{PM}_A=c\sqrt{w^\top\Sigma w},\qquad r^\star=-\frac{c\,\Sigma w}{\sqrt{w^\top\Sigma w}}.\tag{18.4}
 $$
 
-**Demostración · [Teorema 18.8](https://aaramirez.github.io/mate-teoria-del-riesgo/18-valor-en-riesgo.html#tr18-pm-elipse).** Con $\Sigma=BB^\top$ y $r=Bz$, $z\sim N(0,I_d)$ y $r^\top\Sigma^{-1}r=z^\top z\sim\chi^2_d$, lo que da $P(r\in A)=p$. Ahora $L=-(B^\top w)^\top z$ con $\|z\|\le c$. Por Cauchy-Schwarz, $-(B^\top w)^\top z\le\|B^\top w\|\,\|z\|\le c\,\|B^\top w\|$, y $\|B^\top w\|^2=w^\top\Sigma w$. La igualdad se alcanza con $z^\star=-c\,B^\top w/\|B^\top w\|$, es decir, $r^\star=Bz^\star=-c\,\Sigma w/\sqrt{w^\top\Sigma w}$. $\blacksquare$
+**Demostración · [Teorema 18.8](https://aaramirez.github.io/mate-teoria-del-riesgo/18-valor-en-riesgo.html#tr18-pm-elipse).** Con $\Sigma=BB^\top$ y $r=Bz$, $z\sim N(0,I_d)$ y $r^\top\Sigma^{-1}r=z^\top z\sim\chi^2_d$, lo que da $P(r\in A)=p$. Ahora $L=-(B^\top w)^\top z$ con $\|z\|\le c$. Por Cauchy-Schwarz, $-(B^\top w)^\top z\le\|B^\top w\|\,\|z\|\le c\,\|B^\top w\|$, y $\|B^\top w\|^2=w^\top\Sigma w$. La igualdad se alcanza con $z^\star=-c\,B^\top w/\|B^\top w\|$, es decir, $r^\star=Bz^\star=-c\,\Sigma w/\sqrt{w^\top\Sigma w}$.
 
 ∎
 
@@ -8304,7 +8304,7 @@ En el caso, $d=2$ y $p=0{,}99$: $c=3{,}0349$, $\operatorname{PM}=3{,}0349\cdot1\
 
 **Corolario 18.9** (la pérdida máxima no baja del VaR). En las condiciones de [Teorema 18.8](https://aaramirez.github.io/mate-teoria-del-riesgo/18-valor-en-riesgo.html#tr18-pm-elipse) y para $p>1/2$, $c\ge z_p$: la PM es mayor o igual que el VaR delta-normal de nivel $p$, y $c$ crece con $d$.
 
-**Demostración · [Corolario 18.9](https://aaramirez.github.io/mate-teoria-del-riesgo/18-valor-en-riesgo.html#tr18-pm-var).** Sea $Z$ normal estándar en $\mathbb R^d$ y $Z_1$ su primera coordenada. La bola $\{\|Z\|\le c\}$ está contenida en $\{Z_1\le c\}$, así que $p=P(\|Z\|\le c)\le\Phi(c)$, de donde $c\ge z_p$. Además, al agregar una coordenada, $\|Z\|^2$ solo puede crecer, de modo que su cuantil $p$ no disminuye. $\blacksquare$
+**Demostración · [Corolario 18.9](https://aaramirez.github.io/mate-teoria-del-riesgo/18-valor-en-riesgo.html#tr18-pm-var).** Sea $Z$ normal estándar en $\mathbb R^d$ y $Z_1$ su primera coordenada. La bola $\{\|Z\|\le c\}$ está contenida en $\{Z_1\le c\}$, así que $p=P(\|Z\|\le c)\le\Phi(c)$, de donde $c\ge z_p$. Además, al agregar una coordenada, $\|Z\|^2$ solo puede crecer, de modo que su cuantil $p$ no disminuye.
 
 ∎
 
@@ -8326,7 +8326,7 @@ La cifra cambia con el **horizonte**. La regla más usada es la de la raíz cuad
 
 **Proposición 18.10** (regla de la raíz del tiempo). Si las pérdidas diarias $L_1,\dots,L_h$ son independientes, normales de media cero y varianza $\sigma^2$, entonces $\operatorname{VaR}_p(L_1+\dots+L_h)=\sqrt h\,\operatorname{VaR}_p(L_1)$.
 
-**Demostración · [Proposición 18.10](https://aaramirez.github.io/mate-teoria-del-riesgo/18-valor-en-riesgo.html#tr18-raiz).** La suma es $N(0,h\sigma^2)$, de modo que su cuantil es $z_p\sigma\sqrt h$, y $z_p\sigma=\operatorname{VaR}_p(L_1)$. $\blacksquare$
+**Demostración · [Proposición 18.10](https://aaramirez.github.io/mate-teoria-del-riesgo/18-valor-en-riesgo.html#tr18-raiz).** La suma es $N(0,h\sigma^2)$, de modo que su cuantil es $z_p\sigma\sqrt h$, y $z_p\sigma=\operatorname{VaR}_p(L_1)$.
 
 ∎
 
@@ -8345,8 +8345,6 @@ $$
 $$
 P(S_h\ge x)\ge\sum_{k=1}^hP(\tau=k)\,P(S_h-S_k\ge0)\ge\tfrac12P(\tau\le h).
 $$
-
-$\blacksquare$
 
 ∎
 
@@ -8521,7 +8519,7 @@ Restar $m$ a la pérdida es lo mismo que sumar $m$ de dinero a la posición. La 
 
 **Proposición 19.3** (ida y vuelta). Si $\rho(L+c)=\rho(L)+c$ para toda constante $c$, entonces $\rho_{\mathcal A_\rho}=\rho$.
 
-**Demostración · [Proposición 19.3](https://aaramirez.github.io/mate-teoria-del-riesgo/19-medidas-coherentes.html#tr19-ida-vuelta).** $\rho_{\mathcal A_\rho}(L)=\inf\{m:\rho(L-m)\le 0\}=\inf\{m:\rho(L)-m\le0\}=\inf\{m: m\ge\rho(L)\}=\rho(L)$. $\blacksquare$
+**Demostración · [Proposición 19.3](https://aaramirez.github.io/mate-teoria-del-riesgo/19-medidas-coherentes.html#tr19-ida-vuelta).** $\rho_{\mathcal A_\rho}(L)=\inf\{m:\rho(L-m)\le 0\}=\inf\{m:\rho(L)-m\le0\}=\inf\{m: m\ge\rho(L)\}=\rho(L)$.
 
 ∎
 
@@ -8567,7 +8565,7 @@ El valor esperado es coherente y aun así no sirve como capital: no cobra nada p
 
 **Demostración · [Teorema 19.5](https://aaramirez.github.io/mate-teoria-del-riesgo/19-medidas-coherentes.html#tr19-conjuntos).** (1) Un **cono convexo** es un conjunto cerrado por sumas y por multiplicación por $\lambda\ge0$. Si $\rho(L_1),\rho(L_2)\le0$, S da $\rho(L_1+L_2)\le0$; y H, $\rho(\lambda L)=\lambda\rho(L)\le0$. Si $L\le0$, M da $\rho(L)\le\rho(0)=0$. Una constante $c>0$ tiene $\rho(c)=c>0$.
 
-(2) Primero, $\mathcal A$ es monótono: si $L\in\mathcal A$ y $L'\le L$, entonces $L'-L\le0$ está en $\mathcal A$ y, por la suma, $L'=L+(L'-L)\in\mathcal A$. Segundo, $\rho_{\mathcal A}$ es finita: si $m\ge\max L$, entonces $L-m\le0\in\mathcal A$; y si $L-m\in\mathcal A$ con $\min L-m=c>0$, como $c\le L-m$ la monotonía pondría la constante $c$ en $\mathcal A$, lo que no puede ser. Luego $m\ge\min L$, y como $\mathcal A$ es cerrado el ínfimo se alcanza. Ahora los axiomas. **M:** si $L_1\le L_2$ y $L_2-m\in\mathcal A$, entonces $L_1-m\le L_2-m$ está en $\mathcal A$. **T:** $L+c-m\in\mathcal A$ equivale a $L-(m-c)\in\mathcal A$. **H:** para $\lambda>0$, $L-m\in\mathcal A$ si y solo si $\lambda L-\lambda m\in\mathcal A$; para $\lambda=0$, $\rho_{\mathcal A}(0)=\inf\{m:-m\in\mathcal A\}=0$. **S:** si $L_1-m_1$ y $L_2-m_2$ están en $\mathcal A$, su suma también. $\blacksquare$
+(2) Primero, $\mathcal A$ es monótono: si $L\in\mathcal A$ y $L'\le L$, entonces $L'-L\le0$ está en $\mathcal A$ y, por la suma, $L'=L+(L'-L)\in\mathcal A$. Segundo, $\rho_{\mathcal A}$ es finita: si $m\ge\max L$, entonces $L-m\le0\in\mathcal A$; y si $L-m\in\mathcal A$ con $\min L-m=c>0$, como $c\le L-m$ la monotonía pondría la constante $c$ en $\mathcal A$, lo que no puede ser. Luego $m\ge\min L$, y como $\mathcal A$ es cerrado el ínfimo se alcanza. Ahora los axiomas. **M:** si $L_1\le L_2$ y $L_2-m\in\mathcal A$, entonces $L_1-m\le L_2-m$ está en $\mathcal A$. **T:** $L+c-m\in\mathcal A$ equivale a $L-(m-c)\in\mathcal A$. **H:** para $\lambda>0$, $L-m\in\mathcal A$ si y solo si $\lambda L-\lambda m\in\mathcal A$; para $\lambda=0$, $\rho_{\mathcal A}(0)=\inf\{m:-m\in\mathcal A\}=0$. **S:** si $L_1-m_1$ y $L_2-m_2$ están en $\mathcal A$, su suma también.
 
 ∎
 
@@ -8577,13 +8575,13 @@ Recordemos la definición: $\operatorname{VaR}_p(L)=\inf\{x:P(L\le x)\ge p\}$, e
 
 **Proposición 19.6** (lo que sí cumple el VaR). $\operatorname{VaR}_p$ cumple M, T y H.
 
-**Demostración · [Proposición 19.6](https://aaramirez.github.io/mate-teoria-del-riesgo/19-medidas-coherentes.html#tr19-var-mth).** Si $L_1\le L_2$, el suceso $\{L_2\le x\}$ está contenido en $\{L_1\le x\}$, así que $P(L_1\le x)\ge P(L_2\le x)$: todo $x$ que sirve para $L_2$ sirve para $L_1$. Para T, $P(L+c\le x)=P(L\le x-c)$, y el conjunto de valores admisibles se desplaza en $c$. Para H con $\lambda>0$, $P(\lambda L\le x)=P(L\le x/\lambda)$, y el conjunto se escala en $\lambda$; con $\lambda=0$ la pérdida es 0 y su VaR es 0. $\blacksquare$
+**Demostración · [Proposición 19.6](https://aaramirez.github.io/mate-teoria-del-riesgo/19-medidas-coherentes.html#tr19-var-mth).** Si $L_1\le L_2$, el suceso $\{L_2\le x\}$ está contenido en $\{L_1\le x\}$, así que $P(L_1\le x)\ge P(L_2\le x)$: todo $x$ que sirve para $L_2$ sirve para $L_1$. Para T, $P(L+c\le x)=P(L\le x-c)$, y el conjunto de valores admisibles se desplaza en $c$. Para H con $\lambda>0$, $P(\lambda L\le x)=P(L\le x/\lambda)$, y el conjunto se escala en $\lambda$; con $\lambda=0$ la pérdida es 0 y su VaR es 0.
 
 ∎
 
 **Teorema 19.7** (el VaR no es subaditivo). Existen pérdidas $L_1,L_2$ independientes e idénticamente distribuidas con $\operatorname{VaR}_{0,95}(L_1+L_2)>\operatorname{VaR}_{0,95}(L_1)+\operatorname{VaR}_{0,95}(L_2)$.
 
-**Demostración · [Teorema 19.7](https://aaramirez.github.io/mate-teoria-del-riesgo/19-medidas-coherentes.html#tr19-var-no-s).** Dos bonos de 100, cada uno con probabilidad de impago 0,04, independientes; $L_i=100$ si el bono $i$ impaga y 0 si no. Para uno solo, $P(L_i\le0)=0{,}96\ge0{,}95$, así que $\operatorname{VaR}_{0,95}(L_i)=0$. Para la suma, $P(L_1+L_2\le0)=0{,}96^2=0{,}9216<0{,}95$, mientras que $P(L_1+L_2\le100)=1-0{,}04^2=0{,}9984\ge0{,}95$. Así $\operatorname{VaR}_{0,95}(L_1+L_2)=100>0+0$. $\blacksquare$
+**Demostración · [Teorema 19.7](https://aaramirez.github.io/mate-teoria-del-riesgo/19-medidas-coherentes.html#tr19-var-no-s).** Dos bonos de 100, cada uno con probabilidad de impago 0,04, independientes; $L_i=100$ si el bono $i$ impaga y 0 si no. Para uno solo, $P(L_i\le0)=0{,}96\ge0{,}95$, así que $\operatorname{VaR}_{0,95}(L_i)=0$. Para la suma, $P(L_1+L_2\le0)=0{,}96^2=0{,}9216<0{,}95$, mientras que $P(L_1+L_2\le100)=1-0{,}04^2=0{,}9984\ge0{,}95$. Así $\operatorname{VaR}_{0,95}(L_1+L_2)=100>0+0$.
 
 ∎
 
@@ -8633,8 +8631,6 @@ $$
 g_L(c)\ge c+\operatorname{ES}_p(L)-c=\operatorname{ES}_p(L).
 $$
 
-$\blacksquare$
-
 ∎
 
 **Corolario 19.10** (la fórmula con átomos). Para $0<p<1$, con $q=\operatorname{VaR}_p(L)$,
@@ -8645,7 +8641,7 @@ $$
 
 Si $P(L=q)=0$ y $F$ es continua en $q$, es $E[L\mid L>q]$.
 
-**Demostración · [Corolario 19.10](https://aaramirez.github.io/mate-teoria-del-riesgo/19-medidas-coherentes.html#tr19-formula).** La primera igualdad es $g_L(q)$. Para la segunda, $E[(L-q)_+]=E[L\mathbf 1\{L>q\}]-qP(L>q)$, y $q+\bigl(E[L\mathbf 1\{L>q\}]-qP(L>q)\bigr)/(1-p)$ junta los términos con $q(1-p-P(L>q))=q(P(L\le q)-p)$. Si $F$ es continua en $q$, $P(L\le q)=p$ y $P(L>q)=1-p$. $\blacksquare$
+**Demostración · [Corolario 19.10](https://aaramirez.github.io/mate-teoria-del-riesgo/19-medidas-coherentes.html#tr19-formula).** La primera igualdad es $g_L(q)$. Para la segunda, $E[(L-q)_+]=E[L\mathbf 1\{L>q\}]-qP(L>q)$, y $q+\bigl(E[L\mathbf 1\{L>q\}]-qP(L>q)\bigr)/(1-p)$ junta los términos con $q(1-p-P(L>q))=q(P(L\le q)-p)$. Si $F$ es continua en $q$, $P(L\le q)=p$ y $P(L>q)=1-p$.
 
 ∎
 
@@ -8661,7 +8657,7 @@ $$
 
 de modo que $g_{L_1+L_2}(c_1+c_2)\le g_{L_1}(c_1)+g_{L_2}(c_2)$. El ES de la suma es el mínimo sobre todos los $c$, que no supera el valor en $c_1+c_2$: $\operatorname{ES}_p(L_1+L_2)\le\operatorname{ES}_p(L_1)+\operatorname{ES}_p(L_2)$.
 
-**M:** si $L_1\le L_2$, $(L_1-c)_+\le(L_2-c)_+$, así que $g_{L_1}\le g_{L_2}$ y también sus mínimos. **T:** $g_{L+k}(c)=g_L(c-k)+k$, y el mínimo sube en $k$. **H:** para $\lambda>0$, $g_{\lambda L}(\lambda c)=\lambda g_L(c)$; para $\lambda=0$ es evidente que ambos lados son 0. $\blacksquare$
+**M:** si $L_1\le L_2$, $(L_1-c)_+\le(L_2-c)_+$, así que $g_{L_1}\le g_{L_2}$ y también sus mínimos. **T:** $g_{L+k}(c)=g_L(c-k)+k$, y el mínimo sube en $k$. **H:** para $\lambda>0$, $g_{\lambda L}(\lambda c)=\lambda g_L(c)$; para $\lambda=0$ es evidente que ambos lados son 0.
 
 ∎
 
@@ -8759,7 +8755,7 @@ $$
 
 ($\Rightarrow$) Fija una pérdida $L_0$ y define sobre la recta $\{tL_0\}$ el funcional $\ell(tL_0)=t\,\rho(L_0)$. Para $t\ge0$, $\ell(tL_0)=\rho(tL_0)$ por H. Para $t<0$, S y $\rho(0)=0$ dan $0\le\rho(tL_0)+\rho(-tL_0)$, o sea $\rho(tL_0)\ge-\rho(-tL_0)=-(-t)\rho(L_0)=t\rho(L_0)$. Así $\ell\le\rho$ sobre la recta. Como $\rho$ es **sublineal** (H y S), el teorema de Hahn-Banach extiende $\ell$ a un funcional lineal sobre $\mathbb R^n$ con $\ell\le\rho$ en todas partes: $\ell(L)=\sum_iq_iL_i$, y $\ell(L_0)=\rho(L_0)$.
 
-Ahora $q$ es un vector de probabilidad. Sea $e_i$ la pérdida de 1 en el estado $i$ y 0 en los demás. Como $-e_i\le0$, M da $\rho(-e_i)\le0$, así que $-q_i=\ell(-e_i)\le0$. Además, $\sum q_i=\ell(\mathbf 1)\le\rho(1)=1$ y $-\sum q_i=\ell(-\mathbf 1)\le\rho(-1)=-1$: suman 1. Juntando los $q$ obtenidos para cada $L_0$ se forma $\mathcal Q$: cada uno cumple $E_q[L]\le\rho(L)$ para toda $L$, y para $L_0$ hay igualdad. $\blacksquare$
+Ahora $q$ es un vector de probabilidad. Sea $e_i$ la pérdida de 1 en el estado $i$ y 0 en los demás. Como $-e_i\le0$, M da $\rho(-e_i)\le0$, así que $-q_i=\ell(-e_i)\le0$. Además, $\sum q_i=\ell(\mathbf 1)\le\rho(1)=1$ y $-\sum q_i=\ell(-\mathbf 1)\le\rho(-1)=-1$: suman 1. Juntando los $q$ obtenidos para cada $L_0$ se forma $\mathcal Q$: cada uno cumple $E_q[L]\le\rho(L)$ para toda $L$, y para $L_0$ hay igualdad.
 
 ∎
 
@@ -8779,7 +8775,7 @@ $$
 
 Tomando el mínimo en $c$, $E[ZL]\le\operatorname{ES}_p(L)$.
 
-**Se alcanza.** Si $p=0$, $Z\le1$ y $E[Z]=1$ obligan a $Z=1$, y $E[ZL]=E[L]=\operatorname{ES}_0(L)$. Si $0<p<1$, con $q=\operatorname{VaR}_p(L)$, sea $Z=\frac{1}{1-p}$ donde $L>q$, $Z=\kappa$ donde $L=q$ y $Z=0$ donde $L<q$, con $\kappa=\frac{P(L\le q)-p}{(1-p)\,P(L=q)}$ (y $\kappa=0$ si $P(L=q)=0$, en cuyo caso $P(L\le q)=p$). Se tiene $0\le\kappa\le\frac1{1-p}$, porque $P(L<q)\le p\le P(L\le q)$. Además $E[Z]=\bigl(P(L>q)+P(L\le q)-p\bigr)/(1-p)=1$, y $E[ZL]$ es el miembro derecho de [(19.4)](https://aaramirez.github.io/mate-teoria-del-riesgo/19-medidas-coherentes.html#eq:tr19-atomo). $\blacksquare$
+**Se alcanza.** Si $p=0$, $Z\le1$ y $E[Z]=1$ obligan a $Z=1$, y $E[ZL]=E[L]=\operatorname{ES}_0(L)$. Si $0<p<1$, con $q=\operatorname{VaR}_p(L)$, sea $Z=\frac{1}{1-p}$ donde $L>q$, $Z=\kappa$ donde $L=q$ y $Z=0$ donde $L<q$, con $\kappa=\frac{P(L\le q)-p}{(1-p)\,P(L=q)}$ (y $\kappa=0$ si $P(L=q)=0$, en cuyo caso $P(L\le q)=p$). Se tiene $0\le\kappa\le\frac1{1-p}$, porque $P(L<q)\le p\le P(L\le q)$. Además $E[Z]=\bigl(P(L>q)+P(L\le q)-p\bigr)/(1-p)=1$, y $E[ZL]$ es el miembro derecho de [(19.4)](https://aaramirez.github.io/mate-teoria-del-riesgo/19-medidas-coherentes.html#eq:tr19-atomo).
 
 ∎
 
@@ -8825,7 +8821,7 @@ $$
 
 **$g$ lineal a trozos.** Si $g$ es cóncava con quiebres $0=t_0<t_1<\dots<t_m=1$ y pendientes $m_1\ge m_2\ge\dots\ge m_m\ge0$, entonces $g(s)=\sum_{k=1}^{m}(m_k-m_{k+1})\,t_k\,\min(s/t_k,1)$, con $m_{m+1}=0$: ambos lados valen 0 en 0, y en $(t_{j-1},t_j)$ la derivada del derecho es $\sum_{k\ge j}(m_k-m_{k+1})=m_j$. Los pesos $w_k=(m_k-m_{k+1})t_k$ son no negativos y suman $g(1)=1$. Luego $\rho_g=\sum_kw_k\operatorname{ES}_{1-t_k}$, una media de medidas coherentes, que es coherente.
 
-**$g$ general.** Las interpoladas lineales $g_j$ de $g$ en los puntos $i2^{-j}$ son cóncavas, crecen con $j$ (por la concavidad) y convergen a $g$ en todo $[0,1]$. Por convergencia monótona, $\rho_{g_j}(L)\uparrow\rho_g(L)$ y los axiomas, que son desigualdades e igualdades, pasan al límite. $\blacksquare$
+**$g$ general.** Las interpoladas lineales $g_j$ de $g$ en los puntos $i2^{-j}$ son cóncavas, crecen con $j$ (por la concavidad) y convergen a $g$ en todo $[0,1]$. Por convergencia monótona, $\rho_{g_j}(L)\uparrow\rho_g(L)$ y los axiomas, que son desigualdades e igualdades, pasan al límite.
 
 ∎
 
@@ -9045,7 +9041,7 @@ La raíz cuadrática no es arbitraria: es la desviación típica de una suma, y 
 
 **Lema 20.5** (proyección de un esférico). Si $Y$ es esférico, para todo vector $a$ se cumple $a^\top Y\stackrel{d}{=}\lVert a\rVert\,Y_1$, con $Y_1$ la primera coordenada.
 
-**Demostración · [Lema 20.5](https://aaramirez.github.io/mate-teoria-del-riesgo/20-agregacion-del-capital.html#tr20-lema).** Si $a=0$ es evidente. Si no, existe una matriz ortogonal $O$ cuya primera columna es $u=a/\lVert a\rVert$ (se completa a una base ortonormal). Entonces $O^\top u=e_1$ y $u^\top Y=(Oe_1)^\top Y=e_1^\top(O^\top Y)$. Como $O^\top$ es ortogonal, $O^\top Y\stackrel{d}{=}Y$, así que $u^\top Y\stackrel{d}{=}Y_1$. Se multiplica por $\lVert a\rVert$. $\blacksquare$
+**Demostración · [Lema 20.5](https://aaramirez.github.io/mate-teoria-del-riesgo/20-agregacion-del-capital.html#tr20-lema).** Si $a=0$ es evidente. Si no, existe una matriz ortogonal $O$ cuya primera columna es $u=a/\lVert a\rVert$ (se completa a una base ortonormal). Entonces $O^\top u=e_1$ y $u^\top Y=(Oe_1)^\top Y=e_1^\top(O^\top Y)$. Como $O^\top$ es ortogonal, $O^\top Y\stackrel{d}{=}Y$, así que $u^\top Y\stackrel{d}{=}Y_1$. Se multiplica por $\lVert a\rVert$.
 
 ∎
 
@@ -9062,8 +9058,6 @@ $Y_1$ es simétrica (con $O=-I$), así que para $p>\frac12$ su cuantil $v=\opera
 $$
 \operatorname{VaR}_p\Bigl(\sum(X_i-\mu_i)\Bigr)=v\sqrt{\sum_{i,j}\Sigma_{ij}}=\sqrt{\sum_{i,j}\rho_{ij}\,(\sqrt{\Sigma_{ii}}v)(\sqrt{\Sigma_{jj}}v)}=\sqrt{\sum_{i,j}\rho_{ij}s_is_j}.
 $$
-
-$\blacksquare$
 
 ∎
 
@@ -9083,7 +9077,7 @@ Fuera de la familia no hay garantía. Con dos bonos de 100 independientes, cada 
 
 **Proposición 20.7** (nunca más que la suma). Si $s_i\ge0$ y $\rho_{ij}\le1$, entonces $\sqrt{s^\top Rs}\le\sum_is_i$, con igualdad si y solo si $\rho_{ij}=1$ para todo par con $s_i s_j>0$.
 
-**Demostración · [Proposición 20.7](https://aaramirez.github.io/mate-teoria-del-riesgo/20-agregacion-del-capital.html#tr20-suma).** $\bigl(\sum s_i\bigr)^2-s^\top Rs=\sum_{i,j}(1-\rho_{ij})s_is_j$, una suma de términos no negativos (se supone $s^\top Rs\ge0$ para que la raíz exista). Es cero exactamente cuando todos son cero. $\blacksquare$
+**Demostración · [Proposición 20.7](https://aaramirez.github.io/mate-teoria-del-riesgo/20-agregacion-del-capital.html#tr20-suma).** $\bigl(\sum s_i\bigr)^2-s^\top Rs=\sum_{i,j}(1-\rho_{ij})s_is_j$, una suma de términos no negativos (se supone $s^\top Rs\ge0$ para que la raíz exista). Es cero exactamente cuando todos son cero.
 
 ∎
 
@@ -9098,8 +9092,6 @@ Pero $R$ no puede ser cualquiera.
 $$
 a^\top Ra=E\Bigl[\Bigl(\sum_ia_iZ_i\Bigr)^2\Bigr]\ge0.
 $$
-
-$\blacksquare$
 
 ∎
 

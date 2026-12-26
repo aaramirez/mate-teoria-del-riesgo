@@ -49,7 +49,7 @@ La pregunta práctica no es si recargar, sino cuánto. Un criterio a un año: fi
 
 **Proposición 3.3** (recargo para un nivel de insuficiencia). Si $S$ es aproximadamente normal, el recargo que deja $P(S>(1+\theta)E[S])=\varepsilon$ es $\theta=z_{1-\varepsilon}\,\sigma_S/E[S]$. Con $S$ **Poisson compuesta** (*compound Poisson*: la suma de un número Poisson de montos independientes), $\theta=z_{1-\varepsilon}\sqrt{E[X^2]}\big/(\mu\sqrt{\lambda})$, que decrece como $1/\sqrt{\lambda}$.
 
-**Demostración · [Proposición 3.3](https://aaramirez.github.io/mate-teoria-del-riesgo/03-principios-de-prima.html#tr03-recargo).** $P(S>(1+\theta)E[S])=P\bigl((S-E[S])/\sigma_S>\theta E[S]/\sigma_S\bigr)$. Con la aproximación normal es $1-\Phi(\theta E[S]/\sigma_S)$; igualando a $\varepsilon$ resulta $\theta E[S]/\sigma_S=z_{1-\varepsilon}$. Para la Poisson compuesta, $E[S]=\lambda\mu$ y $\operatorname{Var}S=\lambda E[X^2]$ (se demuestra en el [cap. 7](https://aaramirez.github.io/mate-teoria-del-riesgo/07-modelo-colectivo.html)), así que $\sigma_S/E[S]=\sqrt{E[X^2]}/(\mu\sqrt\lambda)$. $\blacksquare$
+**Demostración · [Proposición 3.3](https://aaramirez.github.io/mate-teoria-del-riesgo/03-principios-de-prima.html#tr03-recargo).** $P(S>(1+\theta)E[S])=P\bigl((S-E[S])/\sigma_S>\theta E[S]/\sigma_S\bigr)$. Con la aproximación normal es $1-\Phi(\theta E[S]/\sigma_S)$; igualando a $\varepsilon$ resulta $\theta E[S]/\sigma_S=z_{1-\varepsilon}$. Para la Poisson compuesta, $E[S]=\lambda\mu$ y $\operatorname{Var}S=\lambda E[X^2]$ (se demuestra en el [cap. 7](https://aaramirez.github.io/mate-teoria-del-riesgo/07-modelo-colectivo.html)), así que $\sigma_S/E[S]=\sqrt{E[X^2]}/(\mu\sqrt\lambda)$.
 
 ∎
 
@@ -97,7 +97,7 @@ $$
 
 **Proposición 3.7** (la utilidad cero recarga). Si $v$ es estrictamente creciente, a lo sumo un $\pi$ cumple [(3.2)](https://aaramirez.github.io/mate-teoria-del-riesgo/03-principios-de-prima.html#eq:tr03-uc); si además es cóncava, ese $\pi$ cumple $\pi\ge E[X]$.
 
-**Demostración · [Proposición 3.7](https://aaramirez.github.io/mate-teoria-del-riesgo/03-principios-de-prima.html#tr03-uc-pura).** El lado izquierdo crece estrictamente con $\pi$ porque $v$ crece: de ahí la unicidad. Por la desigualdad de Jensen ([cap. 1](https://aaramirez.github.io/mate-teoria-del-riesgo/01-utilidad-esperada.html)), $v(w)=E[v(w+\pi-X)]\le v(w+\pi-E[X])$, y como $v$ es creciente, $w\le w+\pi-E[X]$. $\blacksquare$
+**Demostración · [Proposición 3.7](https://aaramirez.github.io/mate-teoria-del-riesgo/03-principios-de-prima.html#tr03-uc-pura).** El lado izquierdo crece estrictamente con $\pi$ porque $v$ crece: de ahí la unicidad. Por la desigualdad de Jensen ([cap. 1](https://aaramirez.github.io/mate-teoria-del-riesgo/01-utilidad-esperada.html)), $v(w)=E[v(w+\pi-X)]\le v(w+\pi-E[X])$, y como $v$ es creciente, $w\le w+\pi-E[X]$.
 
 ∎
 
@@ -119,7 +119,7 @@ no depende de la riqueza $w$, es aditiva para pérdidas independientes, es creci
 
 **Creciente en $a$ y límite.** Sea $K(a)=\ln M_X(a)$ la **generatriz de cumulantes** (*cumulant generating function*), que es convexa (lo prueba [Teorema 3.12](https://aaramirez.github.io/mate-teoria-del-riesgo/03-principios-de-prima.html#tr03-esscher), donde $K''=\operatorname{Var}_h\ge0$) con $K(0)=0$. Para una función convexa que vale 0 en 0, la pendiente de la cuerda $K(a)/a$ es creciente. Y $\lim_{a\downarrow0}K(a)/a=K'(0)=E[X]$.
 
-**No excesiva.** Si $X\le m$, $M_X(a)\le e^{am}$ y $\pi_a[X]\le m$. $\blacksquare$
+**No excesiva.** Si $X\le m$, $M_X(a)\le e^{am}$ y $\pi_a[X]\le m$.
 
 ∎
 
@@ -155,7 +155,7 @@ $$
 \frac{d}{dh}\frac{M'(h)}{M(h)}=\frac{M''(h)}{M(h)}-\left(\frac{M'(h)}{M(h)}\right)^{\!2}=E_h[X^2]-E_h[X]^2=\operatorname{Var}_h(X),
 $$
 
-que es $\ge0$ y solo vale 0 si $X$ es constante bajo $f_h$, que tiene el mismo soporte que $f$. $\blacksquare$
+que es $\ge0$ y solo vale 0 si $X$ es constante bajo $f_h$, que tiene el mismo soporte que $f$.
 
 ∎
 
@@ -272,7 +272,7 @@ La aditividad solo tiene sentido con independencia: si $X=Y$, el riesgo no se di
 
 **No excesiva.** El exponencial es [Teorema 3.9](https://aaramirez.github.io/mate-teoria-del-riesgo/03-principios-de-prima.html#tr03-exp); Esscher es un promedio de valores de $X$ ponderados por $e^{hX}$, así que no pasa del mayor. Contraejemplos: sea $X$ igual a $20\,000$ con probabilidad $q$ y 0 si no. El valor esperado cobra $1{,}2\cdot20\,000q>20\,000$ si $q>0{,}834$; la varianza, $20\,000q+10^{-4}\cdot20\,000^2q(1-q)>20\,000$ si $q>0{,}5$; la desviación, $20\,000\bigl(q+0{,}2\sqrt{q(1-q)}\bigr)>20\,000$ si $q>25/26\approx0{,}962$.
 
-**Monotonía.** El valor esperado y el exponencial la heredan de $E$ y de $M_X$. Varianza y desviación la violan: con $Y=20\,000$ fija se tiene $X\le Y$ pero $\pi[X]>\pi[Y]$ cuando $X$ es excesiva. Para Esscher ver [Ejemplo 3.15](https://aaramirez.github.io/mate-teoria-del-riesgo/03-principios-de-prima.html#tr03-nomono). $\blacksquare$
+**Monotonía.** El valor esperado y el exponencial la heredan de $E$ y de $M_X$. Varianza y desviación la violan: con $Y=20\,000$ fija se tiene $X\le Y$ pero $\pi[X]>\pi[Y]$ cuando $X$ es excesiva. Para Esscher ver [Ejemplo 3.15](https://aaramirez.github.io/mate-teoria-del-riesgo/03-principios-de-prima.html#tr03-nomono).
 
 ∎
 

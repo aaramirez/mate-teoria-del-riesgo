@@ -35,7 +35,7 @@ La fórmula es exacta, pero poco útil como aproximación. Sea $x_F=\sup\{x:F(x)
 
 **Proposición 15.2** (sin normalizar, el máximo degenera). $M_n$ converge en probabilidad a $x_F$ (es decir, se va a $+\infty$ si $x_F=\infty$).
 
-**Demostración · [Proposición 15.2](https://aaramirez.github.io/mate-teoria-del-riesgo/15-valores-extremos.html#tr15-degenera).** Si $x<x_F$, entonces $F(x)<1$ y $P(M_n\le x)=F(x)^n\to0$. Si $x\ge x_F$, $F(x)^n=1$ para todo $n$. Por lo tanto toda la masa termina en $x_F$. $\blacksquare$
+**Demostración · [Proposición 15.2](https://aaramirez.github.io/mate-teoria-del-riesgo/15-valores-extremos.html#tr15-degenera).** Si $x<x_F$, entonces $F(x)<1$ y $P(M_n\le x)=F(x)^n\to0$. Si $x\ge x_F$, $F(x)^n=1$ para todo $n$. Por lo tanto toda la masa termina en $x_F$.
 
 ∎
 
@@ -55,7 +55,7 @@ La herramienta que hace casi todo el trabajo es esta.
 
 **Lema 15.4** (contar excedencias). Sea $u_n$ una sucesión y $0\le\tau<\infty$. Entonces $F(u_n)^n\to e^{-\tau}$ **si y solo si** $n\,\bar F(u_n)\to\tau$, donde $\bar F=1-F$.
 
-**Demostración · [Lema 15.4](https://aaramirez.github.io/mate-teoria-del-riesgo/15-valores-extremos.html#tr15-tau).** Sea $p_n=\bar F(u_n)$, de modo que $F(u_n)^n=(1-p_n)^n$. Si $np_n\to\tau$, entonces $p_n\to0$ y, como $\ln(1-p)=-p\,(1+o(1))$ cuando $p\to0$, $n\ln(1-p_n)=-np_n(1+o(1))\to-\tau$. Al revés: si $(1-p_n)^n\to e^{-\tau}>0$ y $p_n$ no tendiera a 0, habría una subsucesión con $p_n\ge\varepsilon>0$ y allí $(1-p_n)^n\le(1-\varepsilon)^n\to0$, imposible. Luego $p_n\to0$, $n\ln(1-p_n)=-np_n(1+o(1))\to-\tau$ y por tanto $np_n\to\tau$. $\blacksquare$
+**Demostración · [Lema 15.4](https://aaramirez.github.io/mate-teoria-del-riesgo/15-valores-extremos.html#tr15-tau).** Sea $p_n=\bar F(u_n)$, de modo que $F(u_n)^n=(1-p_n)^n$. Si $np_n\to\tau$, entonces $p_n\to0$ y, como $\ln(1-p)=-p\,(1+o(1))$ cuando $p\to0$, $n\ln(1-p_n)=-np_n(1+o(1))\to-\tau$. Al revés: si $(1-p_n)^n\to e^{-\tau}>0$ y $p_n$ no tendiera a 0, habría una subsucesión con $p_n\ge\varepsilon>0$ y allí $(1-p_n)^n\le(1-\varepsilon)^n\to0$, imposible. Luego $p_n\to0$, $n\ln(1-p_n)=-np_n(1+o(1))\to-\tau$ y por tanto $np_n\to\tau$.
 
 ∎
 
@@ -85,7 +85,7 @@ $$
 
 Si $x\le0$, $a_nx+b_n<0$, así que $F=0$ y el límite es 0, que coincide con $\Phi_\alpha(x)$.
 
-**Uniforme.** $a_n=1/n$, $b_n=1$. Si $x<0$, $1+x/n\in(0,1)$ para $n$ grande y $n\bar F=n(-x/n)=-x$, luego el límite es $e^{x}$. Si $x\ge0$, $F(1+x/n)=1$. $\blacksquare$
+**Uniforme.** $a_n=1/n$, $b_n=1$. Si $x<0$, $1+x/n\in(0,1)$ para $n$ grande y $n\bar F=n(-x/n)=-x$, luego el límite es $e^{x}$. Si $x\ge0$, $F(1+x/n)=1$.
 
 ∎
 
@@ -111,7 +111,7 @@ $$
 
 Por otra parte, $M_{nk}$ es el máximo de una muestra de tamaño $nk$, y $(M_{nk}-b_{nk})/a_{nk}\to G$. La sucesión $M_{nk}$ tiene, pues, dos normalizaciones con límites no degenerados, $G^k$ y $G$. Por [Lema 15.6](https://aaramirez.github.io/mate-teoria-del-riesgo/15-valores-extremos.html#tr15-tipos), $G(x)^k=G(A_kx+B_k)$.
 
-**Segundo paso (se cita).** Las soluciones no degeneradas de esa ecuación funcional son exactamente las tres familias. La resolución se apoya en que $k\mapsto(A_k,B_k)$ respeta el producto de enteros ($G^{kj}=(G^k)^j$), y eso obliga a $A_k=k^{-\xi}$ para un número real $\xi$: el caso $\xi=0$ da Gumbel, $\xi>0$ Fréchet y $\xi<0$ Weibull inversa. La prueba completa está en el libro de Embrechts, Klüppelberg y Mikosch. $\blacksquare$
+**Segundo paso (se cita).** Las soluciones no degeneradas de esa ecuación funcional son exactamente las tres familias. La resolución se apoya en que $k\mapsto(A_k,B_k)$ respeta el producto de enteros ($G^{kj}=(G^k)^j$), y eso obliga a $A_k=k^{-\xi}$ para un número real $\xi$: el caso $\xi=0$ da Gumbel, $\xi>0$ Fréchet y $\xi<0$ Weibull inversa. La prueba completa está en el libro de Embrechts, Klüppelberg y Mikosch.
 
 ∎
 
@@ -157,7 +157,7 @@ El signo de $\xi$ decide la cola:
 
 **Proposición 15.11** (las familias clásicas dentro de la GEV). Si $Y$ tiene distribución $\Phi_\alpha$, entonces $Y\sim G_{1/\alpha,\,1,\,1/\alpha}$. Si $Y$ tiene distribución $\Psi_\alpha$, entonces $Y\sim G_{-1/\alpha,\,-1,\,1/\alpha}$.
 
-**Demostración · [Proposición 15.11](https://aaramirez.github.io/mate-teoria-del-riesgo/15-valores-extremos.html#tr15-conversion).** En el primer caso $\xi=1/\alpha=\sigma$ y $\mu=1$, así que $1+\xi(x-\mu)/\sigma=x$ y [(15.2)](https://aaramirez.github.io/mate-teoria-del-riesgo/15-valores-extremos.html#eq:tr15-gev) da $\exp(-x^{-\alpha})$ para $x>0$. En el segundo, $\xi=-1/\alpha$, $\sigma=1/\alpha$, $\mu=-1$: $1+\xi(x-\mu)/\sigma=1-(x+1)=-x$ y $-1/\xi=\alpha$, lo que da $\exp(-(-x)^\alpha)$ para $x<0$. $\blacksquare$
+**Demostración · [Proposición 15.11](https://aaramirez.github.io/mate-teoria-del-riesgo/15-valores-extremos.html#tr15-conversion).** En el primer caso $\xi=1/\alpha=\sigma$ y $\mu=1$, así que $1+\xi(x-\mu)/\sigma=x$ y [(15.2)](https://aaramirez.github.io/mate-teoria-del-riesgo/15-valores-extremos.html#eq:tr15-gev) da $\exp(-x^{-\alpha})$ para $x>0$. En el segundo, $\xi=-1/\alpha$, $\sigma=1/\alpha$, $\mu=-1$: $1+\xi(x-\mu)/\sigma=1-(x+1)=-x$ y $-1/\xi=\alpha$, lo que da $\exp(-(-x)^\alpha)$ para $x<0$.
 
 ∎
 
@@ -179,7 +179,7 @@ $$
 1+\xi\,\frac{x-\mu_k}{\sigma k^\xi}=\frac{\sigma k^\xi+\xi(x-\mu)-\sigma(k^\xi-1)}{\sigma k^\xi}=k^{-\xi}\,(1+\xi z).
 $$
 
-El soporte se transforma igual. Si $\xi=0$, $G(x)^k=\exp\{-ke^{-z}\}=\exp\{-e^{-(z-\ln k)}\}$, que es Gumbel con posición $\mu+\sigma\ln k$. $\blacksquare$
+El soporte se transforma igual. Si $\xi=0$, $G(x)^k=\exp\{-ke^{-z}\}=\exp\{-e^{-(z-\ln k)}\}$, que es Gumbel con posición $\mu+\sigma\ln k$.
 
 ∎
 
@@ -197,7 +197,7 @@ Dicho en la moneda de la mutual: ¿qué distribución tiene **el mayor siniestro
 
 **Proposición 15.13** (el máximo de un número Poisson de siniestros). Si $N$ es Poisson de media $\lambda$ e independiente de los montos, entonces $P(\max_{i\le N}X_i\le y)=e^{-\lambda\bar F(y)}$ para $y\ge0$ (con el máximo de ningún siniestro igual a 0).
 
-**Demostración · [Proposición 15.13](https://aaramirez.github.io/mate-teoria-del-riesgo/15-valores-extremos.html#tr15-poisson).** Condicionando en $N$, $P(\max\le y)=E[F(y)^N]=\sum_{n\ge0}e^{-\lambda}\dfrac{(\lambda F(y))^n}{n!}=e^{-\lambda(1-F(y))}$. $\blacksquare$
+**Demostración · [Proposición 15.13](https://aaramirez.github.io/mate-teoria-del-riesgo/15-valores-extremos.html#tr15-poisson).** Condicionando en $N$, $P(\max\le y)=E[F(y)^N]=\sum_{n\ge0}e^{-\lambda}\dfrac{(\lambda F(y))^n}{n!}=e^{-\lambda(1-F(y))}$.
 
 ∎
 
@@ -291,7 +291,7 @@ $$
 n\,\bar F(a_nx)=n\,\bar F(a_n)\cdot\frac{\bar F(a_nx)}{\bar F(a_n)}\;\longrightarrow\;1\cdot x^{-\alpha},
 $$
 
-y [Lema 15.4](https://aaramirez.github.io/mate-teoria-del-riesgo/15-valores-extremos.html#tr15-tau) da $F(a_nx)^n\to e^{-x^{-\alpha}}$. Para $x\le0$, $F(a_nx)\le F(0)<1$, así que $F(a_nx)^n\to0=\Phi_\alpha(x)$. $\blacksquare$
+y [Lema 15.4](https://aaramirez.github.io/mate-teoria-del-riesgo/15-valores-extremos.html#tr15-tau) da $F(a_nx)^n\to e^{-x^{-\alpha}}$. Para $x\le0$, $F(a_nx)\le F(0)<1$, así que $F(a_nx)^n\to0=\Phi_\alpha(x)$.
 
 ∎
 
@@ -303,7 +303,7 @@ $$
 n\,\bar F(x_F+a_nx)=\frac{\kappa\big((1/a_n)(-x)^{-1}\big)}{\kappa(1/a_n)}\;\longrightarrow\;\big((-x)^{-1}\big)^{-\alpha}=(-x)^{\alpha}.
 $$
 
-Por [Lema 15.4](https://aaramirez.github.io/mate-teoria-del-riesgo/15-valores-extremos.html#tr15-tau) el límite es $\exp(-(-x)^\alpha)$. Para $x\ge0$, $F(x_F+a_nx)=1$. $\blacksquare$
+Por [Lema 15.4](https://aaramirez.github.io/mate-teoria-del-riesgo/15-valores-extremos.html#tr15-tau) el límite es $\exp(-(-x)^\alpha)$. Para $x\ge0$, $F(x_F+a_nx)=1$.
 
 ∎
 
@@ -317,7 +317,7 @@ $$
 \frac{\bar F(b_n+a_nx)}{\bar F(b_n)}=\exp\!\left(-\int_{b_n}^{b_n+a_nx}\frac{dt}{a(t)}\right)=\exp\!\left(-\int_0^x\frac{a(b_n)}{a(b_n+s\,a(b_n))}\,ds\right),
 $$
 
-con $t=b_n+s\,a_n$. Falta ver que el cociente tiende a 1 uniformemente en $|s|\le K$. Como $a'\to0$, se tiene $a(t)/t\to0$, así que $b_n+s\,a(b_n)=b_n(1+o(1))\to\infty$. Por el teorema del valor medio, $|a(b_n+s\,a_n)-a(b_n)|\le|s|\,a_n\cdot\sup|a'|$, con el supremo en el intervalo entre ambos puntos, que se va a infinito; el supremo tiende a 0. Luego $a(b_n+sa_n)/a(b_n)\to1$, la integral tiende a $x$ y $n\bar F(b_n+a_nx)=\bar F(b_n+a_nx)/\bar F(b_n)\to e^{-x}$. Se aplica [Lema 15.4](https://aaramirez.github.io/mate-teoria-del-riesgo/15-valores-extremos.html#tr15-tau). $\blacksquare$
+con $t=b_n+s\,a_n$. Falta ver que el cociente tiende a 1 uniformemente en $|s|\le K$. Como $a'\to0$, se tiene $a(t)/t\to0$, así que $b_n+s\,a(b_n)=b_n(1+o(1))\to\infty$. Por el teorema del valor medio, $|a(b_n+s\,a_n)-a(b_n)|\le|s|\,a_n\cdot\sup|a'|$, con el supremo en el intervalo entre ambos puntos, que se va a infinito; el supremo tiende a 0. Luego $a(b_n+sa_n)/a(b_n)\to1$, la integral tiende a $x$ y $n\bar F(b_n+a_nx)=\bar F(b_n+a_nx)/\bar F(b_n)\to e^{-x}$. Se aplica [Lema 15.4](https://aaramirez.github.io/mate-teoria-del-riesgo/15-valores-extremos.html#tr15-tau).
 
 ∎
 
@@ -343,7 +343,7 @@ Antes de ver las respuestas, pon a prueba los criterios de la sección anterior.
 
 **Normal estándar.** $a(t)=\bar\Phi(t)/\varphi(t)$. Como $\varphi'=-t\varphi$, $a'(t)=-1+t\,a(t)$. Ahora $\bar\Phi(t)\le\int_t^\infty(s/t)\varphi(s)\,ds=\varphi(t)/t$. Por abajo, $-\dfrac{d}{ds}\dfrac{s\varphi(s)}{1+s^2}=\varphi(s)\,\dfrac{s^4+2s^2-1}{(1+s^2)^2}\le\varphi(s)$, y al integrar de $t$ a $\infty$ da $\bar\Phi(t)\ge t\varphi(t)/(1+t^2)$. Así $t^2/(1+t^2)\le t\,a(t)\le1$, de donde $a'\to0$.
 
-**Lognormal** de parámetros $\mu_\ell,\sigma_\ell$. Con $z=(\ln t-\mu_\ell)/\sigma_\ell$ y $M(z)=\bar\Phi(z)/\varphi(z)$, se tiene $a(t)=\sigma_\ell\,t\,M(z)$ y $a'(t)=\sigma_\ell M(z)+M'(z)$. Las cotas anteriores dan $M(z)\to0$ y $M'(z)=zM(z)-1\to0$. $\blacksquare$
+**Lognormal** de parámetros $\mu_\ell,\sigma_\ell$. Con $z=(\ln t-\mu_\ell)/\sigma_\ell$ y $M(z)=\bar\Phi(z)/\varphi(z)$, se tiene $a(t)=\sigma_\ell\,t\,M(z)$ y $a'(t)=\sigma_\ell M(z)+M'(z)$. Las cotas anteriores dan $M(z)\to0$ y $M'(z)=zM(z)-1\to0$.
 
 ∎
 
@@ -353,7 +353,7 @@ Las discretas pueden no tener límite.
 
 **Proposición 15.21** (la geométrica no está en ningún dominio). Si $\bar F(y)=q^{\lfloor y\rfloor+1}$ para $y\ge0$, con $0<q<1$, no hay $a_n,b_n$ que den un límite no degenerado.
 
-**Demostración · [Proposición 15.21](https://aaramirez.github.io/mate-teoria-del-riesgo/15-valores-extremos.html#tr15-geo).** Si lo hubiera, sería una GEV ([Teorema 15.8](https://aaramirez.github.io/mate-teoria-del-riesgo/15-valores-extremos.html#tr15-ftg)), continua y estrictamente creciente en su soporte, y por [Lema 15.4](https://aaramirez.github.io/mate-teoria-del-riesgo/15-valores-extremos.html#tr15-tau) $n\bar F(a_nx+b_n)\to-\ln G(x)$ en el interior del soporte. Elige $x_1<x_2$ allí con $r=\ln G(x_1)/\ln G(x_2)$ estrictamente entre 1 y $1/q$, lo que es posible por continuidad. Entonces $\bar F(a_nx_1+b_n)/\bar F(a_nx_2+b_n)\to r$. Pero ese cociente es siempre una potencia entera de $1/q$, y esas potencias no tienen puntos de acumulación dentro de $(1,1/q)$. Contradicción. $\blacksquare$
+**Demostración · [Proposición 15.21](https://aaramirez.github.io/mate-teoria-del-riesgo/15-valores-extremos.html#tr15-geo).** Si lo hubiera, sería una GEV ([Teorema 15.8](https://aaramirez.github.io/mate-teoria-del-riesgo/15-valores-extremos.html#tr15-ftg)), continua y estrictamente creciente en su soporte, y por [Lema 15.4](https://aaramirez.github.io/mate-teoria-del-riesgo/15-valores-extremos.html#tr15-tau) $n\bar F(a_nx+b_n)\to-\ln G(x)$ en el interior del soporte. Elige $x_1<x_2$ allí con $r=\ln G(x_1)/\ln G(x_2)$ estrictamente entre 1 y $1/q$, lo que es posible por continuidad. Entonces $\bar F(a_nx_1+b_n)/\bar F(a_nx_2+b_n)\to r$. Pero ese cociente es siempre una potencia entera de $1/q$, y esas potencias no tienen puntos de acumulación dentro de $(1,1/q)$. Contradicción.
 
 ∎
 

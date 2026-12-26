@@ -89,7 +89,7 @@ La raíz cuadrática no es arbitraria: es la desviación típica de una suma, y 
 
 **Lema 20.5** (proyección de un esférico). Si $Y$ es esférico, para todo vector $a$ se cumple $a^\top Y\stackrel{d}{=}\lVert a\rVert\,Y_1$, con $Y_1$ la primera coordenada.
 
-**Demostración · [Lema 20.5](https://aaramirez.github.io/mate-teoria-del-riesgo/20-agregacion-del-capital.html#tr20-lema).** Si $a=0$ es evidente. Si no, existe una matriz ortogonal $O$ cuya primera columna es $u=a/\lVert a\rVert$ (se completa a una base ortonormal). Entonces $O^\top u=e_1$ y $u^\top Y=(Oe_1)^\top Y=e_1^\top(O^\top Y)$. Como $O^\top$ es ortogonal, $O^\top Y\stackrel{d}{=}Y$, así que $u^\top Y\stackrel{d}{=}Y_1$. Se multiplica por $\lVert a\rVert$. $\blacksquare$
+**Demostración · [Lema 20.5](https://aaramirez.github.io/mate-teoria-del-riesgo/20-agregacion-del-capital.html#tr20-lema).** Si $a=0$ es evidente. Si no, existe una matriz ortogonal $O$ cuya primera columna es $u=a/\lVert a\rVert$ (se completa a una base ortonormal). Entonces $O^\top u=e_1$ y $u^\top Y=(Oe_1)^\top Y=e_1^\top(O^\top Y)$. Como $O^\top$ es ortogonal, $O^\top Y\stackrel{d}{=}Y$, así que $u^\top Y\stackrel{d}{=}Y_1$. Se multiplica por $\lVert a\rVert$.
 
 ∎
 
@@ -106,8 +106,6 @@ $Y_1$ es simétrica (con $O=-I$), así que para $p>\frac12$ su cuantil $v=\opera
 $$
 \operatorname{VaR}_p\Bigl(\sum(X_i-\mu_i)\Bigr)=v\sqrt{\sum_{i,j}\Sigma_{ij}}=\sqrt{\sum_{i,j}\rho_{ij}\,(\sqrt{\Sigma_{ii}}v)(\sqrt{\Sigma_{jj}}v)}=\sqrt{\sum_{i,j}\rho_{ij}s_is_j}.
 $$
-
-$\blacksquare$
 
 ∎
 
@@ -127,7 +125,7 @@ Fuera de la familia no hay garantía. Con dos bonos de 100 independientes, cada 
 
 **Proposición 20.7** (nunca más que la suma). Si $s_i\ge0$ y $\rho_{ij}\le1$, entonces $\sqrt{s^\top Rs}\le\sum_is_i$, con igualdad si y solo si $\rho_{ij}=1$ para todo par con $s_i s_j>0$.
 
-**Demostración · [Proposición 20.7](https://aaramirez.github.io/mate-teoria-del-riesgo/20-agregacion-del-capital.html#tr20-suma).** $\bigl(\sum s_i\bigr)^2-s^\top Rs=\sum_{i,j}(1-\rho_{ij})s_is_j$, una suma de términos no negativos (se supone $s^\top Rs\ge0$ para que la raíz exista). Es cero exactamente cuando todos son cero. $\blacksquare$
+**Demostración · [Proposición 20.7](https://aaramirez.github.io/mate-teoria-del-riesgo/20-agregacion-del-capital.html#tr20-suma).** $\bigl(\sum s_i\bigr)^2-s^\top Rs=\sum_{i,j}(1-\rho_{ij})s_is_j$, una suma de términos no negativos (se supone $s^\top Rs\ge0$ para que la raíz exista). Es cero exactamente cuando todos son cero.
 
 ∎
 
@@ -142,8 +140,6 @@ Pero $R$ no puede ser cualquiera.
 $$
 a^\top Ra=E\Bigl[\Bigl(\sum_ia_iZ_i\Bigr)^2\Bigr]\ge0.
 $$
-
-$\blacksquare$
 
 ∎
 

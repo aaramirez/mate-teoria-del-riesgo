@@ -57,7 +57,7 @@ En la **cuota parte** (*quota share*) la cedente conserva la fracción $\alpha\i
 
 **Proposición 11.4** (la cuota parte encoge sin cambiar la forma). Con $R=\alpha S$, $\alpha>0$: $E[R]=\alpha E[S]$, $\operatorname{Var}(R)=\alpha^2\operatorname{Var}(S)$, y el coeficiente de variación y la asimetría de $R$ son los de $S$. Además $P(R>\alpha x)=P(S>x)$.
 
-**Demostración · [Proposición 11.4](https://aaramirez.github.io/mate-teoria-del-riesgo/11-reaseguro.html#tr11-cuota).** $E[\alpha S]=\alpha E[S]$ y $\operatorname{Var}(\alpha S)=\alpha^2\operatorname{Var}(S)$. El coeficiente de variación es $\sqrt{\operatorname{Var}}/E$, y los factores $\alpha$ se cancelan; la asimetría es $E[(R-E R)^3]/\operatorname{Var}(R)^{3/2}$, donde se cancela $\alpha^3$. Por último, $\alpha S>\alpha x$ si y solo si $S>x$. $\blacksquare$
+**Demostración · [Proposición 11.4](https://aaramirez.github.io/mate-teoria-del-riesgo/11-reaseguro.html#tr11-cuota).** $E[\alpha S]=\alpha E[S]$ y $\operatorname{Var}(\alpha S)=\alpha^2\operatorname{Var}(S)$. El coeficiente de variación es $\sqrt{\operatorname{Var}}/E$, y los factores $\alpha$ se cancelan; la asimetría es $E[(R-E R)^3]/\operatorname{Var}(R)^{3/2}$, donde se cancela $\alpha^3$. Por último, $\alpha S>\alpha x$ si y solo si $S>x$.
 
 ∎
 
@@ -73,7 +73,7 @@ donde $n$ es el número de **plenos** (*lines*) que admite el contrato y $(y)_+=
 
 **Proposición 11.5** (el excedente iguala las sumas retenidas). La suma retenida de la póliza $i$ es $S_i(1-c_i)=S_i-\min\bigl((S_i-M)_+,nM\bigr)$. Si $S_i\le(n+1)M$, vale $\min(S_i,M)$; si todas las sumas son iguales, el excedente es una cuota parte.
 
-**Demostración · [Proposición 11.5](https://aaramirez.github.io/mate-teoria-del-riesgo/11-reaseguro.html#tr11-excedente).** La primera igualdad es [(11.2)](https://aaramirez.github.io/mate-teoria-del-riesgo/11-reaseguro.html#eq:tr11-excedente) multiplicada por $S_i$. Si $S_i\le M$ el mínimo es cero y queda $S_i$. Si $M<S_i\le(n+1)M$, entonces $S_i-M\le nM$, el mínimo es $S_i-M$ y queda $M$. Con sumas iguales, $c_i$ es el mismo para todas y $R=(1-c)X$. $\blacksquare$
+**Demostración · [Proposición 11.5](https://aaramirez.github.io/mate-teoria-del-riesgo/11-reaseguro.html#tr11-excedente).** La primera igualdad es [(11.2)](https://aaramirez.github.io/mate-teoria-del-riesgo/11-reaseguro.html#eq:tr11-excedente) multiplicada por $S_i$. Si $S_i\le M$ el mínimo es cero y queda $S_i$. Si $M<S_i\le(n+1)M$, entonces $S_i-M\le nM$, el mínimo es $S_i-M$ y queda $M$. Con sumas iguales, $c_i$ es el mismo para todas y $R=(1-c)X$.
 
 ∎
 
@@ -116,7 +116,7 @@ Para la severidad gamma de forma 2 y escala $\beta$, $E[(X-M)_+]=e^{-M/\beta}(M+
 **Demostración · [Proposición 11.8](https://aaramirez.github.io/mate-teoria-del-riesgo/11-reaseguro.html#tr11-prima-xl).** La cedida anual es $\sum_{i\le N}(X_i-M)_+$, y por el teorema de momentos de una suma aleatoria del [capítulo 7](https://aaramirez.github.io/mate-teoria-del-riesgo/07-modelo-colectivo.html) su media es $E[N]E[(X-M)_+]$. Para la fórmula, $(x-M)_+=\int_M^\infty\mathbf 1\{t<x\}\,dt$; al tomar esperanzas y cambiar el orden (todo es positivo) queda $\int_M^\infty P(X>t)\,dt$. Para la gamma de forma 2, $\bar F(x)=e^{-x/\beta}(1+x/\beta)$ (derivando se recupera la densidad $xe^{-x/\beta}/\beta^2$), y
 
 $$
-\int_M^\infty e^{-x/\beta}\Bigl(1+\frac x\beta\Bigr)dx=\beta e^{-M/\beta}+\beta e^{-M/\beta}\Bigl(\frac M\beta+1\Bigr)=e^{-M/\beta}(M+2\beta).\qquad\blacksquare
+\int_M^\infty e^{-x/\beta}\Bigl(1+\frac x\beta\Bigr)dx=\beta e^{-M/\beta}+\beta e^{-M/\beta}\Bigl(\frac M\beta+1\Bigr)=e^{-M/\beta}(M+2\beta).
 $$
 
 ∎
@@ -129,7 +129,7 @@ $$
 \pi(d+h)=\pi(d)-h\,P(S>d).\tag{11.4}
 $$
 
-**Demostración · [Proposición 11.9](https://aaramirez.github.io/mate-teoria-del-riesgo/11-reaseguro.html#tr11-prima-sl).** La primera igualdad es [(11.3)](https://aaramirez.github.io/mate-teoria-del-riesgo/11-reaseguro.html#eq:tr11-exceso) con $S$. La integral de $x\mapsto P(S>x)\ge0$ desde $d$ es decreciente en $d$; como $P(S>x)$ es no creciente y continua por la derecha, la derivada por la derecha es $-P(S>d)$, que crece con $d$, y por eso $\pi$ es convexa. Si $S$ solo toma múltiplos de $h$, $P(S>x)=P(S>d)$ para $x\in[d,d+h)$, y $\pi(d)-\pi(d+h)=\int_d^{d+h}P(S>x)\,dx=hP(S>d)$. $\blacksquare$
+**Demostración · [Proposición 11.9](https://aaramirez.github.io/mate-teoria-del-riesgo/11-reaseguro.html#tr11-prima-sl).** La primera igualdad es [(11.3)](https://aaramirez.github.io/mate-teoria-del-riesgo/11-reaseguro.html#eq:tr11-exceso) con $S$. La integral de $x\mapsto P(S>x)\ge0$ desde $d$ es decreciente en $d$; como $P(S>x)$ es no creciente y continua por la derecha, la derivada por la derecha es $-P(S>d)$, que crece con $d$, y por eso $\pi$ es convexa. Si $S$ solo toma múltiplos de $h$, $P(S>x)=P(S>d)$ para $x\in[d,d+h)$, y $\pi(d)-\pi(d+h)=\int_d^{d+h}P(S>x)\,dx=hP(S>d)$.
 
 ∎
 
@@ -167,7 +167,7 @@ $$
 
 En los tres casos la covarianza es no negativa, así que $\operatorname{Var}(R)+\operatorname{Var}(Z)\le\operatorname{Var}(S)$.
 
-**Demostración · [Teorema 11.10](https://aaramirez.github.io/mate-teoria-del-riesgo/11-reaseguro.html#tr11-cov).** (1) Sale de la bilinealidad de la covarianza. (2) $R=\sum(X_i\wedge M)$ y $Z=\sum(X_i-M)_+$ son sumas aleatorias de los mismos $N$. Para una Poisson compuesta con un vector $(U_i,V_i)$ por siniestro, condicionando en $N$: $E[\operatorname{Cov}(R,Z\mid N)]=E[N]\operatorname{Cov}(U,V)$ y $\operatorname{Cov}\bigl(E[R\mid N],E[Z\mid N]\bigr)=\operatorname{Var}(N)E[U]E[V]$; la suma es $\lambda E[UV]$ porque $E[N]=\operatorname{Var}(N)=\lambda$. Con $U=V$ sale cada varianza. Para la covarianza, $(x\wedge M)(x-M)_+$ vale $M(x-M)$ si $x>M$ y cero si no: es $M(x-M)_+$. (3) $(s\wedge d)(s-d)_+=d\,(s-d)_+$ por la misma razón, así que $E[RZ]=dE[Z]$ y se resta $E[R]E[Z]$. Como $E[S\wedge d]\le d$, el signo es el que se afirma. $\blacksquare$
+**Demostración · [Teorema 11.10](https://aaramirez.github.io/mate-teoria-del-riesgo/11-reaseguro.html#tr11-cov).** (1) Sale de la bilinealidad de la covarianza. (2) $R=\sum(X_i\wedge M)$ y $Z=\sum(X_i-M)_+$ son sumas aleatorias de los mismos $N$. Para una Poisson compuesta con un vector $(U_i,V_i)$ por siniestro, condicionando en $N$: $E[\operatorname{Cov}(R,Z\mid N)]=E[N]\operatorname{Cov}(U,V)$ y $\operatorname{Cov}\bigl(E[R\mid N],E[Z\mid N]\bigr)=\operatorname{Var}(N)E[U]E[V]$; la suma es $\lambda E[UV]$ porque $E[N]=\operatorname{Var}(N)=\lambda$. Con $U=V$ sale cada varianza. Para la covarianza, $(x\wedge M)(x-M)_+$ vale $M(x-M)$ si $x>M$ y cero si no: es $M(x-M)_+$. (3) $(s\wedge d)(s-d)_+=d\,(s-d)_+$ por la misma razón, así que $E[RZ]=dE[Z]$ y se resta $E[R]E[Z]$. Como $E[S\wedge d]\le d$, el signo es el que se afirma.
 
 ∎
 
@@ -191,7 +191,7 @@ Por eso las varianzas de las dos partes no suman la total: lo que falta es $2\op
 
 **Proposición 11.12** (el XL es el mejor contrato por siniestro). Sea la cartera Poisson compuesta. Entre los contratos que se aplican a cada siniestro, $R_i=r(X_i)$ con $0\le r(x)\le x$, y que tienen la misma prima pura que el XL de prioridad $M$, el XL minimiza $\operatorname{Var}(R)$.
 
-**Demostración · [Proposición 11.12](https://aaramirez.github.io/mate-teoria-del-riesgo/11-reaseguro.html#tr11-xl-optimo).** Por el [Teorema 11.10](https://aaramirez.github.io/mate-teoria-del-riesgo/11-reaseguro.html#tr11-cov), $\operatorname{Var}(R)=\lambda E[r(X)^2]$. La prima pura igual significa $E[r(X)]=E[X\wedge M]$. Como $E[r^2]=E[(r-M)^2]+2M\,E[r]-M^2$, con $E[r]$ fija basta minimizar $E[(r(X)-M)^2]$. Si $x\le M$: $0\le r(x)\le x\le M$, así que $M-r(x)\ge M-x\ge0$ y $(r(x)-M)^2\ge(x-M)^2=(x\wedge M-M)^2$. Si $x>M$: $(x\wedge M-M)^2=0\le(r(x)-M)^2$. Se toma esperanza. $\blacksquare$
+**Demostración · [Proposición 11.12](https://aaramirez.github.io/mate-teoria-del-riesgo/11-reaseguro.html#tr11-xl-optimo).** Por el [Teorema 11.10](https://aaramirez.github.io/mate-teoria-del-riesgo/11-reaseguro.html#tr11-cov), $\operatorname{Var}(R)=\lambda E[r(X)^2]$. La prima pura igual significa $E[r(X)]=E[X\wedge M]$. Como $E[r^2]=E[(r-M)^2]+2M\,E[r]-M^2$, con $E[r]$ fija basta minimizar $E[(r(X)-M)^2]$. Si $x\le M$: $0\le r(x)\le x\le M$, así que $M-r(x)\ge M-x\ge0$ y $(r(x)-M)^2\ge(x-M)^2=(x\wedge M-M)^2$. Si $x>M$: $(x\wedge M-M)^2=0\le(r(x)-M)^2$. Se toma esperanza.
 
 ∎
 
@@ -289,7 +289,7 @@ El reparto puede depender de todo lo que ocurra en el año: cada siniestro por s
 - Si $S\le d$: $0\le R\le S\le d$, así que $d-R\ge d-S\ge0$ y $(R-d)^2\ge(S-d)^2$.
 - Si $S>d$: $S\wedge d=d$ y el miembro derecho es cero.
 
-Tomando esperanzas sale [(11.6)](https://aaramirez.github.io/mate-teoria-del-riesgo/11-reaseguro.html#eq:tr11-optimo). Para la igualdad, la diferencia $(R-d)^2-(S\wedge d-d)^2\ge0$ tiene esperanza cero, así que es cero casi siempre: cuando $S\le d$ exige $d-R=d-S$, es decir, $R=S$; cuando $S>d$ exige $R=d$. En los dos casos, $R=S\wedge d$. $\blacksquare$
+Tomando esperanzas sale [(11.6)](https://aaramirez.github.io/mate-teoria-del-riesgo/11-reaseguro.html#eq:tr11-optimo). Para la igualdad, la diferencia $(R-d)^2-(S\wedge d-d)^2\ge0$ tiene esperanza cero, así que es cero casi siempre: cuando $S\le d$ exige $d-R=d-S$, es decir, $R=S$; cuando $S>d$ exige $R=d$. En los dos casos, $R=S\wedge d$.
 
 ∎
 

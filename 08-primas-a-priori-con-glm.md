@@ -67,7 +67,7 @@ El término $\ln e_i$ entra en el predictor con coeficiente fijo en 1: es el **o
 
 **Proposición 8.3** (el offset equivale a modelar la tasa con pesos). La verosimilitud de $N_i\sim\text{Poisson}(e_i\lambda_i)$ con $\ln\lambda_i=x_i^\top\beta$ tiene las mismas ecuaciones de puntaje que la de la frecuencia observada $y_i=N_i/e_i$, como Poisson con media $\lambda_i$ y peso $e_i$.
 
-**Demostración · [Proposición 8.3](https://aaramirez.github.io/mate-teoria-del-riesgo/08-primas-a-priori-con-glm.html#tr08-offset-peso).** La log-verosimilitud del conteo es $\sum_i\bigl[N_i\ln(e_i\lambda_i)-e_i\lambda_i-\ln N_i!\bigr]=\sum_i e_i\bigl[y_i\ln\lambda_i-\lambda_i\bigr]+\text{constante}$, con $y_i=N_i/e_i$. El término entre corchetes es la log-verosimilitud de una observación Poisson de media $\lambda_i$, con peso $e_i$. Como la constante no depende de $\beta$, las derivadas respecto de $\beta$ coinciden. $\blacksquare$
+**Demostración · [Proposición 8.3](https://aaramirez.github.io/mate-teoria-del-riesgo/08-primas-a-priori-con-glm.html#tr08-offset-peso).** La log-verosimilitud del conteo es $\sum_i\bigl[N_i\ln(e_i\lambda_i)-e_i\lambda_i-\ln N_i!\bigr]=\sum_i e_i\bigl[y_i\ln\lambda_i-\lambda_i\bigr]+\text{constante}$, con $y_i=N_i/e_i$. El término entre corchetes es la log-verosimilitud de una observación Poisson de media $\lambda_i$, con peso $e_i$. Como la constante no depende de $\beta$, las derivadas respecto de $\beta$ coinciden.
 
 ∎
 
@@ -135,7 +135,7 @@ $$
 E[e^{tY}]=\exp\bigl(\lambda\bigl[(1-\eta t)^{-\alpha}-1\bigr]\bigr),
 $$
 
-que es la generatriz de la Poisson compuesta del [cap. 7](https://aaramirez.github.io/mate-teoria-del-riesgo/07-modelo-colectivo.html), con $M_X(t)=(1-\eta t)^{-\alpha}$. La generatriz es finita en un entorno de cero, así que determina la distribución. Queda por ver que ese miembro de la familia exponencial de dispersión exista, y lo construye la propia Poisson compuesta: $\lambda\eta^{-\alpha}$ no depende de $\mu$ y $-y/\eta=y\theta/\phi$, de modo que su densidad para $y>0$, y la masa $e^{-\lambda}$ en cero, tienen la forma [(8.1)](https://aaramirez.github.io/mate-teoria-del-riesgo/08-primas-a-priori-con-glm.html#eq:tr08-edf). $\blacksquare$
+que es la generatriz de la Poisson compuesta del [cap. 7](https://aaramirez.github.io/mate-teoria-del-riesgo/07-modelo-colectivo.html), con $M_X(t)=(1-\eta t)^{-\alpha}$. La generatriz es finita en un entorno de cero, así que determina la distribución. Queda por ver que ese miembro de la familia exponencial de dispersión exista, y lo construye la propia Poisson compuesta: $\lambda\eta^{-\alpha}$ no depende de $\mu$ y $-y/\eta=y\theta/\phi$, de modo que su densidad para $y>0$, y la masa $e^{-\lambda}$ en cero, tienen la forma [(8.1)](https://aaramirez.github.io/mate-teoria-del-riesgo/08-primas-a-priori-con-glm.html#eq:tr08-edf).
 
 ∎
 
@@ -181,7 +181,7 @@ $$
 \frac{\partial\ell}{\partial\beta_j}=\frac1\phi\sum_iw_i\bigl(y_i-b'(\theta_i)\bigr)x_{ij}=\frac1\phi\sum_iw_i(y_i-\mu_i)x_{ij}.
 $$
 
-En el máximo las derivadas son cero. La columna de unos da el total; la ficticia de un nivel, el total del nivel. En los niveles base, que no tienen ficticia, se resta del total lo de los demás niveles de esa variable. $\blacksquare$
+En el máximo las derivadas son cero. La columna de unos da el total; la ficticia de un nivel, el total del nivel. En los niveles base, que no tienen ficticia, se resta del total lo de los demás niveles de esa variable.
 
 ∎
 

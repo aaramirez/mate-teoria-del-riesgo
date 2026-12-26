@@ -50,7 +50,7 @@ El capital requerido al 0,5 % es $111\,200-90\,000=21\,200$: faltan 1 200. La ap
 
 **Proposición 12.3** (capital requerido con pérdidas normales). Si $S$ es normal de media $\mu$ y desviación $\sigma$ y la prima es $(1+\theta)\mu$, el capital requerido es $u^*=z\sigma-\theta\mu$, con $z=\Phi^{-1}(1-\varepsilon^*)$ y $\Phi$ la distribución normal estándar.
 
-**Demostración · [Proposición 12.3](https://aaramirez.github.io/mate-teoria-del-riesgo/12-solvencia-y-retencion.html#tr12-capital-normal).** $P(S>u+(1+\theta)\mu)=P\bigl(Z>(u+\theta\mu)/\sigma\bigr)$ con $Z$ normal estándar. La condición $\le\varepsilon^*$ es $(u+\theta\mu)/\sigma\ge z$. $\blacksquare$
+**Demostración · [Proposición 12.3](https://aaramirez.github.io/mate-teoria-del-riesgo/12-solvencia-y-retencion.html#tr12-capital-normal).** $P(S>u+(1+\theta)\mu)=P\bigl(Z>(u+\theta\mu)/\sigma\bigr)$ con $Z$ normal estándar. La condición $\le\varepsilon^*$ es $(u+\theta\mu)/\sigma\ge z$.
 
 ∎
 
@@ -76,7 +76,7 @@ $$
 
 y se maximiza en $\alpha^*=\min\bigl(1,\;\theta_R\mu/(a\sigma^2)\bigr)$.
 
-**Demostración · [Proposición 12.4](https://aaramirez.github.io/mate-teoria-del-riesgo/12-solvencia-y-retencion.html#tr12-utilidad).** La riqueza final es $W=u+(1+\theta)\mu-(1+\theta_R)(1-\alpha)\mu-\alpha S$, normal de media $u+(\theta-\theta_R)\mu+\theta_R\mu\alpha$ y varianza $\alpha^2\sigma^2$. Para $W$ normal, $E[-e^{-aW}]=-e^{-a E W+a^2\operatorname{Var}W/2}$, así que el equivalente cierto, el valor seguro con la misma utilidad, es $E W-\frac a2\operatorname{Var}W$: eso es [(12.2)](https://aaramirez.github.io/mate-teoria-del-riesgo/12-solvencia-y-retencion.html#eq:tr12-ce). Es una parábola cóncava en $\alpha$ con vértice en $\theta_R\mu/(a\sigma^2)$, y si cae a la derecha de 1 el máximo en $[0,1]$ es 1. $\blacksquare$
+**Demostración · [Proposición 12.4](https://aaramirez.github.io/mate-teoria-del-riesgo/12-solvencia-y-retencion.html#tr12-utilidad).** La riqueza final es $W=u+(1+\theta)\mu-(1+\theta_R)(1-\alpha)\mu-\alpha S$, normal de media $u+(\theta-\theta_R)\mu+\theta_R\mu\alpha$ y varianza $\alpha^2\sigma^2$. Para $W$ normal, $E[-e^{-aW}]=-e^{-a E W+a^2\operatorname{Var}W/2}$, así que el equivalente cierto, el valor seguro con la misma utilidad, es $E W-\frac a2\operatorname{Var}W$: eso es [(12.2)](https://aaramirez.github.io/mate-teoria-del-riesgo/12-solvencia-y-retencion.html#eq:tr12-ce). Es una parábola cóncava en $\alpha$ con vértice en $\theta_R\mu/(a\sigma^2)$, y si cae a la derecha de 1 el máximo en $[0,1]$ es 1.
 
 ∎
 
@@ -118,7 +118,7 @@ $$
 \sum\sigma_i^2a_i(b_i-a_i)\ge\lambda\sum g_i(b_i-a_i)=\lambda(G-G)=0 .
 $$
 
-Luego $\sum\sigma_i^2b_i^2\ge\sum\sigma_i^2a_i^2+\sum\sigma_i^2(b_i-a_i)^2$, con igualdad solo si $b=a$. $\blacksquare$
+Luego $\sum\sigma_i^2b_i^2\ge\sum\sigma_i^2a_i^2+\sum\sigma_i^2(b_i-a_i)^2$, con igualdad solo si $b=a$.
 
 ∎
 
@@ -154,7 +154,7 @@ $$
 
 **Teorema 12.7** (retención óptima bajo restricción de solvencia). Sea $\sigma^*(G)$ la desviación mínima del [Teorema 12.6](https://aaramirez.github.io/mate-teoria-del-riesgo/12-solvencia-y-retencion.html#tr12-dft) y $u\ge0$. La ganancia máxima cumpliendo [(12.4)](https://aaramirez.github.io/mate-teoria-del-riesgo/12-solvencia-y-retencion.html#eq:tr12-restriccion) es el mayor $G^*\in[0,\sum g_i]$ con $z\sigma^*(G^*)-G^*\le u$, y se alcanza con las retenciones de De Finetti de $G^*$.
 
-**Demostración · [Teorema 12.7](https://aaramirez.github.io/mate-teoria-del-riesgo/12-solvencia-y-retencion.html#tr12-solvencia).** Para cualquier $b$ admisible con ganancia $G$, $\sqrt{\sum b_i^2\sigma_i^2}\ge\sigma^*(G)$; si $b$ cumple la restricción, también la cumple $a(G)$. Así basta buscar en la frontera. La función $\sigma^*$ es convexa: dados $G_1,G_2$ y $t\in[0,1]$, el vector $b=ta(G_1)+(1-t)a(G_2)$ es admisible con ganancia $tG_1+(1-t)G_2$, y la desviación es una norma ponderada, convexa, así que $\sigma^*(tG_1+(1-t)G_2)\le t\sigma^*(G_1)+(1-t)\sigma^*(G_2)$. Por tanto $h(G)=z\sigma^*(G)-G$ es convexa, con $h(0)=0$. El conjunto $\{h\le u\}$, con $u\ge0$, es un intervalo que empieza en 0, y su extremo derecho $G^*$ es la mayor ganancia factible. $\blacksquare$
+**Demostración · [Teorema 12.7](https://aaramirez.github.io/mate-teoria-del-riesgo/12-solvencia-y-retencion.html#tr12-solvencia).** Para cualquier $b$ admisible con ganancia $G$, $\sqrt{\sum b_i^2\sigma_i^2}\ge\sigma^*(G)$; si $b$ cumple la restricción, también la cumple $a(G)$. Así basta buscar en la frontera. La función $\sigma^*$ es convexa: dados $G_1,G_2$ y $t\in[0,1]$, el vector $b=ta(G_1)+(1-t)a(G_2)$ es admisible con ganancia $tG_1+(1-t)G_2$, y la desviación es una norma ponderada, convexa, así que $\sigma^*(tG_1+(1-t)G_2)\le t\sigma^*(G_1)+(1-t)\sigma^*(G_2)$. Por tanto $h(G)=z\sigma^*(G)-G$ es convexa, con $h(0)=0$. El conjunto $\{h\le u\}$, con $u\ge0$, es un intervalo que empieza en 0, y su extremo derecho $G^*$ es la mayor ganancia factible.
 
 ∎
 
@@ -265,7 +265,7 @@ $$
 
 lineal en $\alpha$. Si $q>(1+\theta_R)\mu$, cada unidad cedida libera $q-(1+\theta_R)\mu$ de capital a un costo esperado de $\theta_R\mu$; ceder es más barato que aportar capital de costo $k$ cuando $\theta_R\mu\,/\,\bigl(q-(1+\theta_R)\mu\bigr)<k$.
 
-**Demostración · [Proposición 12.9](https://aaramirez.github.io/mate-teoria-del-riesgo/12-solvencia-y-retencion.html#tr12-cp).** La insuficiencia es $\alpha S>u+P-(1+\theta_R)(1-\alpha)\mu$, o sea $S>(u+P-(1+\theta_R)(1-\alpha)\mu)/\alpha$. Como el cuantil de $\alpha S$ es $\alpha q$, el menor $u$ es el de [(12.5)](https://aaramirez.github.io/mate-teoria-del-riesgo/12-solvencia-y-retencion.html#eq:tr12-cp). La derivada respecto de $\alpha$ es $q-(1+\theta_R)\mu$, y el costo esperado de ceder una fracción $1-\alpha$ es $\theta_R\mu(1-\alpha)$. $\blacksquare$
+**Demostración · [Proposición 12.9](https://aaramirez.github.io/mate-teoria-del-riesgo/12-solvencia-y-retencion.html#tr12-cp).** La insuficiencia es $\alpha S>u+P-(1+\theta_R)(1-\alpha)\mu$, o sea $S>(u+P-(1+\theta_R)(1-\alpha)\mu)/\alpha$. Como el cuantil de $\alpha S$ es $\alpha q$, el menor $u$ es el de [(12.5)](https://aaramirez.github.io/mate-teoria-del-riesgo/12-solvencia-y-retencion.html#eq:tr12-cp). La derivada respecto de $\alpha$ es $q-(1+\theta_R)\mu$, y el costo esperado de ceder una fracción $1-\alpha$ es $\theta_R\mu(1-\alpha)$.
 
 ∎
 

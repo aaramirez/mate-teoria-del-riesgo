@@ -85,7 +85,7 @@ $$
 P\bigl(|T_n-nK|>\varepsilon\, n\log_2 n\bigr)\le\frac{2n^2\log_2 n}{\varepsilon^2n^2\log_2^2 n}=\frac{2}{\varepsilon^2\log_2 n}\to0.
 $$
 
-Así, $T_n/(n\log_2 n)\to 1$ en probabilidad, y como $P(S_n\neq T_n)\to0$, lo mismo vale para $S_n$. $\blacksquare$
+Así, $T_n/(n\log_2 n)\to 1$ en probabilidad, y como $P(S_n\neq T_n)\to0$, lo mismo vale para $S_n$.
 
 ∎
 
@@ -233,7 +233,7 @@ $$
 u(x)=E_{L_{v(x)}}[u]=v(x)\,u(b)+(1-v(x))\,u(w)=\underbrace{\bigl(u(b)-u(w)\bigr)}_{\alpha}v(x)+\underbrace{u(w)}_{\beta}.
 $$
 
-Como $\delta_b\succ\delta_w$, $\alpha>0$. $\blacksquare$
+Como $\delta_b\succ\delta_w$, $\alpha>0$.
 
 ∎
 
@@ -259,7 +259,7 @@ Muchas personas eligen $A$ sobre $B$ y $D$ sobre $C$.
 
 **Proposición 1.8** ($A\succ B$ y $D\succ C$ contradicen la utilidad esperada). No existe función $v$ que dé a la vez $E\,v(A)>E\,v(B)$ y $E\,v(D)>E\,v(C)$.
 
-**Demostración · [Proposición 1.8](https://aaramirez.github.io/mate-teoria-del-riesgo/01-utilidad-esperada.html#tr01-allais).** $E\,v(A)-E\,v(B)=v_1-\bigl(0{,}89v_1+0{,}10v_5+0{,}01v_0\bigr)=0{,}11v_1-0{,}10v_5-0{,}01v_0$, con $v_1=v(1\text{ M})$, etc. Y $E\,v(C)-E\,v(D)=(0{,}11v_1+0{,}89v_0)-(0{,}10v_5+0{,}90v_0)=0{,}11v_1-0{,}10v_5-0{,}01v_0$. Las dos diferencias son la **misma**: $E\,v(A)>E\,v(B)$ equivale a $E\,v(C)>E\,v(D)$. $\blacksquare$
+**Demostración · [Proposición 1.8](https://aaramirez.github.io/mate-teoria-del-riesgo/01-utilidad-esperada.html#tr01-allais).** $E\,v(A)-E\,v(B)=v_1-\bigl(0{,}89v_1+0{,}10v_5+0{,}01v_0\bigr)=0{,}11v_1-0{,}10v_5-0{,}01v_0$, con $v_1=v(1\text{ M})$, etc. Y $E\,v(C)-E\,v(D)=(0{,}11v_1+0{,}89v_0)-(0{,}10v_5+0{,}90v_0)=0{,}11v_1-0{,}10v_5-0{,}01v_0$. Las dos diferencias son la **misma**: $E\,v(A)>E\,v(B)$ equivale a $E\,v(C)>E\,v(D)$.
 
 ∎
 
@@ -309,13 +309,13 @@ $$
 v(x)\le v(m)+c\,(x-m),\tag{1.4}
 $$
 
-la **recta de apoyo** en $m$. Aplicando la esperanza a [(1.4)](https://aaramirez.github.io/mate-teoria-del-riesgo/01-utilidad-esperada.html#eq:tr01-apoyo) con $x=X$: $E[v(X)]\le v(m)+c\,(E[X]-m)=v(m)$. Si $v$ es estrictamente cóncava, [(1.4)](https://aaramirez.github.io/mate-teoria-del-riesgo/01-utilidad-esperada.html#eq:tr01-apoyo) es estricta para $x\ne m$; y como $X$ no es constante, $P(X\ne m)>0$, así que la esperanza de la diferencia es positiva. $\blacksquare$
+la **recta de apoyo** en $m$. Aplicando la esperanza a [(1.4)](https://aaramirez.github.io/mate-teoria-del-riesgo/01-utilidad-esperada.html#eq:tr01-apoyo) con $x=X$: $E[v(X)]\le v(m)+c\,(E[X]-m)=v(m)$. Si $v$ es estrictamente cóncava, [(1.4)](https://aaramirez.github.io/mate-teoria-del-riesgo/01-utilidad-esperada.html#eq:tr01-apoyo) es estricta para $x\ne m$; y como $X$ no es constante, $P(X\ne m)>0$, así que la esperanza de la diferencia es positiva.
 
 ∎
 
 **Corolario 1.13** (la concavidad es aversión al riesgo). Si $v$ es creciente y estrictamente cóncava, para toda lotería no degenerada el equivalente cierto es menor que la media: la persona prefiere recibir $E[X]$ seguro antes que $X$.
 
-**Demostración · [Corolario 1.13](https://aaramirez.github.io/mate-teoria-del-riesgo/01-utilidad-esperada.html#tr01-aversion).** Por [Teorema 1.12](https://aaramirez.github.io/mate-teoria-del-riesgo/01-utilidad-esperada.html#tr01-jensen), $v(\text{EC})=E[v(X)]<v(E[X])$, y como $v$ es creciente, $\text{EC}<E[X]$. $\blacksquare$
+**Demostración · [Corolario 1.13](https://aaramirez.github.io/mate-teoria-del-riesgo/01-utilidad-esperada.html#tr01-aversion).** Por [Teorema 1.12](https://aaramirez.github.io/mate-teoria-del-riesgo/01-utilidad-esperada.html#tr01-jensen), $v(\text{EC})=E[v(X)]<v(E[X])$, y como $v$ es creciente, $\text{EC}<E[X]$.
 
 ∎
 

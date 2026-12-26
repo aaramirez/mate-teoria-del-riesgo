@@ -70,7 +70,7 @@ El cociente no cambia con $v\mapsto\alpha v+\beta$, $\alpha>0$. Es positivo si $
 
 **Proposición 2.5** (las utilidades de aversión absoluta constante). $r(w)=a$ para todo $w$ si y solo si, salvo transformación afín creciente, $v(w)=-e^{-aw}$ (si $a>0$), $v(w)=w$ (si $a=0$) o $v(w)=e^{-aw}$ (si $a<0$).
 
-**Demostración · [Proposición 2.5](https://aaramirez.github.io/mate-teoria-del-riesgo/02-aversion-al-riesgo-y-seguro.html#tr02-cara).** La condición es $v''/v'=-a$, es decir, $(\ln v')'=-a$. Integrando, $v'(w)=C e^{-aw}$ con $C>0$ (porque $v'>0$). Integrando otra vez: si $a\ne0$, $v(w)=-\dfrac Ca e^{-aw}+D$, que es $\alpha(-e^{-aw})+D$ con $\alpha=C/a$ si $a>0$, y $(C/|a|)\,e^{-aw}+D$ si $a<0$; si $a=0$, $v(w)=Cw+D$. El recíproco es una derivada directa. $\blacksquare$
+**Demostración · [Proposición 2.5](https://aaramirez.github.io/mate-teoria-del-riesgo/02-aversion-al-riesgo-y-seguro.html#tr02-cara).** La condición es $v''/v'=-a$, es decir, $(\ln v')'=-a$. Integrando, $v'(w)=C e^{-aw}$ con $C>0$ (porque $v'>0$). Integrando otra vez: si $a\ne0$, $v(w)=-\dfrac Ca e^{-aw}+D$, que es $\alpha(-e^{-aw})+D$ con $\alpha=C/a$ si $a>0$, y $(C/|a|)\,e^{-aw}+D$ si $a<0$; si $a=0$, $v(w)=Cw+D$. El recíproco es una derivada directa.
 
 ∎
 
@@ -111,7 +111,7 @@ $$
 Igualando, $\delta\bigl(v'(m)-\tfrac12 v''(\eta)\delta\bigr)=-\tfrac12v''(m)t^2\sigma^2+O(t^3)$. El paréntesis tiende a $v'(m)>0$, así que $\delta=O(t^2)$; entonces $\delta^2=O(t^4)$ y
 
 $$
-\delta=-\frac{v''(m)}{2v'(m)}t^2\sigma^2+O(t^3)=\tfrac12 r(m)\,t^2\sigma^2+O(t^3).\qquad\blacksquare
+\delta=-\frac{v''(m)}{2v'(m)}t^2\sigma^2+O(t^3)=\tfrac12 r(m)\,t^2\sigma^2+O(t^3).
 $$
 
 ∎
@@ -132,7 +132,7 @@ $$
 v_1(w-\pi_1^{+})=E\bigl[h(v_2(w-X))\bigr]\le h\bigl(E[v_2(w-X)]\bigr)=h\bigl(v_2(w-\pi_2^{+})\bigr)=v_1(w-\pi_2^{+}).
 $$
 
-Como $v_1$ es creciente, $w-\pi_1^{+}\le w-\pi_2^{+}$. $\blacksquare$
+Como $v_1$ es creciente, $w-\pi_1^{+}\le w-\pi_2^{+}$.
 
 ∎
 
@@ -144,7 +144,7 @@ La ecuación [(2.1)](https://aaramirez.github.io/mate-teoria-del-riesgo/02-avers
 
 **Proposición 2.9** (la prima máxima es al menos la pérdida esperada). Si $v$ es creciente y cóncava, $\pi^{+}\ge E[X]$, con desigualdad estricta si $v$ es estrictamente cóncava y $X$ no es constante.
 
-**Demostración · [Proposición 2.9](https://aaramirez.github.io/mate-teoria-del-riesgo/02-aversion-al-riesgo-y-seguro.html#tr02-cota).** Por [Jensen](https://aaramirez.github.io/mate-teoria-del-riesgo/01-utilidad-esperada.html), $E[v(w-X)]\le v(w-E[X])$, es decir, $v(w-\pi^{+})\le v(w-E[X])$. Como $v$ crece, $w-\pi^{+}\le w-E[X]$. Las estrictas salen de la versión estricta. $\blacksquare$
+**Demostración · [Proposición 2.9](https://aaramirez.github.io/mate-teoria-del-riesgo/02-aversion-al-riesgo-y-seguro.html#tr02-cota).** Por [Jensen](https://aaramirez.github.io/mate-teoria-del-riesgo/01-utilidad-esperada.html), $E[v(w-X)]\le v(w-E[X])$, es decir, $v(w-\pi^{+})\le v(w-E[X])$. Como $v$ crece, $w-\pi^{+}\le w-E[X]$. Las estrictas salen de la versión estricta.
 
 ∎
 
@@ -154,7 +154,7 @@ $$
 \pi^{+}=\frac1a\ln M_X(a).\tag{2.3}
 $$
 
-**Demostración · [Proposición 2.10](https://aaramirez.github.io/mate-teoria-del-riesgo/02-aversion-al-riesgo-y-seguro.html#tr02-exp).** $-e^{-a(w-\pi)}=-E\bigl[e^{-a(w-X)}\bigr]=-e^{-aw}M_X(a)$. Se cancela $e^{-aw}>0$ y queda $e^{a\pi}=M_X(a)$. $\blacksquare$
+**Demostración · [Proposición 2.10](https://aaramirez.github.io/mate-teoria-del-riesgo/02-aversion-al-riesgo-y-seguro.html#tr02-exp).** $-e^{-a(w-\pi)}=-E\bigl[e^{-a(w-X)}\bigr]=-e^{-aw}M_X(a)$. Se cancela $e^{-aw}>0$ y queda $e^{a\pi}=M_X(a)$.
 
 ∎
 
@@ -274,7 +274,7 @@ $$
 
 **Proposición 2.12** (la prima mínima y la zona de negociación). (a) $\pi^{-}\ge E[X]$. (b) Con $u$ exponencial de aversión $a$, $\pi^{-}=\frac1a\ln M_X(a)$, la misma fórmula que la del asegurado, y es creciente en $a$. (c) Hay una **zona de negociación** (*bargaining range*), primas que ambos aceptan, si y solo si $\pi^{-}\le\pi^{+}$.
 
-**Demostración · [Proposición 2.12](https://aaramirez.github.io/mate-teoria-del-riesgo/02-aversion-al-riesgo-y-seguro.html#tr02-min-cota).** (a) Por Jensen, $u(W)=E[u(W+\pi^{-}-X)]\le u(W+\pi^{-}-E[X])$, y como $u$ crece, $\pi^{-}\ge E[X]$. (b) $-e^{-aW}=-e^{-a(W+\pi)}E[e^{aX}]$ da $e^{a\pi}=M_X(a)$. Para $0<a<b$, Jensen con la función convexa $y\mapsto y^{b/a}$ da $E[e^{bX}]=E\bigl[(e^{aX})^{b/a}\bigr]\ge\bigl(E[e^{aX}]\bigr)^{b/a}$, así que $\frac1b\ln M_X(b)\ge\frac1a\ln M_X(a)$. (c) Las dos partes aceptan las primas de $(-\infty,\pi^{+}]$ y de $[\pi^{-},\infty)$; la intersección es no vacía cuando $\pi^{-}\le\pi^{+}$. $\blacksquare$
+**Demostración · [Proposición 2.12](https://aaramirez.github.io/mate-teoria-del-riesgo/02-aversion-al-riesgo-y-seguro.html#tr02-min-cota).** (a) Por Jensen, $u(W)=E[u(W+\pi^{-}-X)]\le u(W+\pi^{-}-E[X])$, y como $u$ crece, $\pi^{-}\ge E[X]$. (b) $-e^{-aW}=-e^{-a(W+\pi)}E[e^{aX}]$ da $e^{a\pi}=M_X(a)$. Para $0<a<b$, Jensen con la función convexa $y\mapsto y^{b/a}$ da $E[e^{bX}]=E\bigl[(e^{aX})^{b/a}\bigr]\ge\bigl(E[e^{aX}]\bigr)^{b/a}$, así que $\frac1b\ln M_X(b)\ge\frac1a\ln M_X(a)$. (c) Las dos partes aceptan las primas de $(-\infty,\pi^{+}]$ y de $[\pi^{-},\infty)$; la intersección es no vacía cuando $\pi^{-}\le\pi^{+}$.
 
 ∎
 
@@ -321,7 +321,7 @@ $$
 E\,v(y)\le E\,v(y_d)+v'(w-\pi-d)\,E[y-y_d]=E\,v(y_d),
 $$
 
-porque $E[y-y_d]=E[I(X)]-E[(X-d)_+]=P-P=0$. Si $v$ es estrictamente cóncava y $y\ne y_d$ con probabilidad positiva, [(2.5)](https://aaramirez.github.io/mate-teoria-del-riesgo/02-aversion-al-riesgo-y-seguro.html#eq:tr02-tangente) es estricta en ese conjunto. $\blacksquare$
+porque $E[y-y_d]=E[I(X)]-E[(X-d)_+]=P-P=0$. Si $v$ es estrictamente cóncava y $y\ne y_d$ con probabilidad positiva, [(2.5)](https://aaramirez.github.io/mate-teoria-del-riesgo/02-aversion-al-riesgo-y-seguro.html#eq:tr02-tangente) es estricta en ese conjunto.
 
 ∎
 
@@ -331,7 +331,7 @@ No hizo falta suponer una familia de utilidad: **toda** persona aversa prefiere 
 
 **Proposición 2.16** (el deducible minimiza la varianza retenida). Si $E[I(X)]=E[(X-d)_+]$ y $X$ tiene varianza finita, $\operatorname{Var}\bigl(X-I(X)\bigr)\ge\operatorname{Var}(X\wedge d)$.
 
-**Demostración · [Proposición 2.16](https://aaramirez.github.io/mate-teoria-del-riesgo/02-aversion-al-riesgo-y-seguro.html#tr02-varianza).** Sea $R=X-I(X)$, con $E[R]=E[X\wedge d]$. Para cualquier variable, $\operatorname{Var}(R)=E[(R-d)^2]-(E[R]-d)^2$, y el último término es igual para $R$ y para $X\wedge d$. Basta ver $(R-d)^2\ge(X\wedge d-d)^2$ en cada resultado. Si $X\le d$, $0\le R\le X\le d$, así que $d-R\ge d-X\ge0$. Si $X>d$, el lado derecho es cero. $\blacksquare$
+**Demostración · [Proposición 2.16](https://aaramirez.github.io/mate-teoria-del-riesgo/02-aversion-al-riesgo-y-seguro.html#tr02-varianza).** Sea $R=X-I(X)$, con $E[R]=E[X\wedge d]$. Para cualquier variable, $\operatorname{Var}(R)=E[(R-d)^2]-(E[R]-d)^2$, y el último término es igual para $R$ y para $X\wedge d$. Basta ver $(R-d)^2\ge(X\wedge d-d)^2$ en cada resultado. Si $X\le d$, $0\le R\le X\le d$, así que $d-R\ge d-X\ge0$. Si $X>d$, el lado derecho es cero.
 
 ∎
 

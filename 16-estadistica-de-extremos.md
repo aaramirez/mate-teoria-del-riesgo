@@ -69,7 +69,7 @@ $$
 
 es decir, los excesos sobre $b_n$, medidos en unidades $a_n$, tienden a una GPD de forma $\xi$.
 
-**Demostración · [Teorema 16.3](https://aaramirez.github.io/mate-teoria-del-riesgo/16-estadistica-de-extremos.html#tr16-pot).** Por hipótesis, $F(a_ny+b_n)^n\to G_\xi(y)$. El lema de excedencias del [cap. 15](https://aaramirez.github.io/mate-teoria-del-riesgo/15-valores-extremos.html) lo traduce en $n\bar F(a_ny+b_n)\to-\ln G_\xi(y)=(1+\xi y)^{-1/\xi}$. En $y=0$ el límite es 1, así que $n\bar F(b_n)\to1$. Dividiendo las dos expresiones se cancela $n$. Para $\xi=0$ el límite es $e^{-y}$. $\blacksquare$
+**Demostración · [Teorema 16.3](https://aaramirez.github.io/mate-teoria-del-riesgo/16-estadistica-de-extremos.html#tr16-pot).** Por hipótesis, $F(a_ny+b_n)^n\to G_\xi(y)$. El lema de excedencias del [cap. 15](https://aaramirez.github.io/mate-teoria-del-riesgo/15-valores-extremos.html) lo traduce en $n\bar F(a_ny+b_n)\to-\ln G_\xi(y)=(1+\xi y)^{-1/\xi}$. En $y=0$ el límite es 1, así que $n\bar F(b_n)\to1$. Dividiendo las dos expresiones se cancela $n$. Para $\xi=0$ el límite es $e^{-y}$.
 
 ∎
 
@@ -95,7 +95,7 @@ $$
 P(Y-v>y\mid Y>v)=\left(\frac{1+\xi(v+y)/\beta}{1+\xi v/\beta}\right)^{-1/\xi}=\left(\frac{\beta+\xi v+\xi y}{\beta+\xi v}\right)^{-1/\xi}=\left(1+\frac{\xi y}{\beta+\xi v}\right)^{-1/\xi}.
 $$
 
-Para $\xi=0$, el cociente es $e^{-(v+y)/\beta}/e^{-v/\beta}=e^{-y/\beta}$: la falta de memoria. $\blacksquare$
+Para $\xi=0$, el cociente es $e^{-(v+y)/\beta}/e^{-v/\beta}=e^{-y/\beta}$: la falta de memoria.
 
 ∎
 
@@ -131,7 +131,7 @@ $$
 e(u)=\frac{\beta+\xi\,(u-u_0)}{1-\xi} .
 $$
 
-**Demostración · [Proposición 16.7](https://aaramirez.github.io/mate-teoria-del-riesgo/16-estadistica-de-extremos.html#tr16-emedio).** La media de $H_{\xi,\beta}$ es $\int_0^\infty(1+\xi y/\beta)^{-1/\xi}dy=\beta/(1-\xi)$ para $0<\xi<1$: la primitiva es $-\frac{\beta}{1-\xi}(1+\xi y/\beta)^{1-1/\xi}$, que se anula en el infinito. Vale también para $\xi=0$ (exponencial de media $\beta$) y para $\xi<0$ integrando hasta $\beta/(-\xi)$. Por [Teorema 16.5](https://aaramirez.github.io/mate-teoria-del-riesgo/16-estadistica-de-extremos.html#tr16-estable), los excesos sobre $u$ son GPD de escala $\beta+\xi(u-u_0)$. $\blacksquare$
+**Demostración · [Proposición 16.7](https://aaramirez.github.io/mate-teoria-del-riesgo/16-estadistica-de-extremos.html#tr16-emedio).** La media de $H_{\xi,\beta}$ es $\int_0^\infty(1+\xi y/\beta)^{-1/\xi}dy=\beta/(1-\xi)$ para $0<\xi<1$: la primitiva es $-\frac{\beta}{1-\xi}(1+\xi y/\beta)^{1-1/\xi}$, que se anula en el infinito. Vale también para $\xi=0$ (exponencial de media $\beta$) y para $\xi<0$ integrando hasta $\beta/(-\xi)$. Por [Teorema 16.5](https://aaramirez.github.io/mate-teoria-del-riesgo/16-estadistica-de-extremos.html#tr16-estable), los excesos sobre $u$ son GPD de escala $\beta+\xi(u-u_0)$.
 
 ∎
 
@@ -177,7 +177,7 @@ $$
 
 **Proposición 16.8** (Hill es máxima verosimilitud para la Pareto simple). Sea $Y_i$ Pareto simple por encima de $u$: $P(Y>y)=(u/y)^{1/\xi}$ para $y\ge u$. El estimador de máxima verosimilitud de $\xi$ es $\hat\xi=\frac1k\sum\ln(Y_i/u)$, que es insesgado, con varianza $\xi^2/k$.
 
-**Demostración · [Proposición 16.8](https://aaramirez.github.io/mate-teoria-del-riesgo/16-estadistica-de-extremos.html#tr16-hill-mv).** $W_i=\ln(Y_i/u)$ cumple $P(W>w)=P(Y>ue^{w})=e^{-w/\xi}$: es exponencial de media $\xi$. La verosimilitud es la de una muestra exponencial, $\ell=-k\ln\xi-\sum W_i/\xi$, con $\ell'=-k/\xi+\sum W_i/\xi^2=0$ en $\hat\xi=\bar W$, que es un máximo. Como media de $k$ exponenciales independientes, $E[\hat\xi]=\xi$ y $\operatorname{Var}(\hat\xi)=\xi^2/k$. $\blacksquare$
+**Demostración · [Proposición 16.8](https://aaramirez.github.io/mate-teoria-del-riesgo/16-estadistica-de-extremos.html#tr16-hill-mv).** $W_i=\ln(Y_i/u)$ cumple $P(W>w)=P(Y>ue^{w})=e^{-w/\xi}$: es exponencial de media $\xi$. La verosimilitud es la de una muestra exponencial, $\ell=-k\ln\xi-\sum W_i/\xi$, con $\ell'=-k/\xi+\sum W_i/\xi^2=0$ en $\hat\xi=\bar W$, que es un máximo. Como media de $k$ exponenciales independientes, $E[\hat\xi]=\xi$ y $\operatorname{Var}(\hat\xi)=\xi^2/k$.
 
 ∎
 
@@ -195,7 +195,7 @@ El problema es que solo la Pareto simple tiene esa meseta desde cualquier $k$.
 
 **Proposición 16.9** (Hill está sesgado con una cola desplazada). Sea $X$ Lomax, $\bar F(x)=(\eta/(\eta+x))^{1/\xi}$, con $\eta>0$, y $u>0$. Entonces $E[\ln(X/u)\mid X>u]>\xi$.
 
-**Demostración · [Proposición 16.9](https://aaramirez.github.io/mate-teoria-del-riesgo/16-estadistica-de-extremos.html#tr16-sesgo).** Dado $X>u$, $V=\ln\dfrac{X+\eta}{u+\eta}$ es exponencial de media $\xi$, porque $P(V>v)=\bar F\big((u+\eta)e^v-\eta\big)/\bar F(u)=e^{-v/\xi}$. Y para $x>u$ se cumple $x/u>(x+\eta)/(u+\eta)$, porque $x(u+\eta)-u(x+\eta)=\eta(x-u)>0$. Luego $\ln(X/u)>V$ y la esperanza es mayor que $\xi$. $\blacksquare$
+**Demostración · [Proposición 16.9](https://aaramirez.github.io/mate-teoria-del-riesgo/16-estadistica-de-extremos.html#tr16-sesgo).** Dado $X>u$, $V=\ln\dfrac{X+\eta}{u+\eta}$ es exponencial de media $\xi$, porque $P(V>v)=\bar F\big((u+\eta)e^v-\eta\big)/\bar F(u)=e^{-v/\xi}$. Y para $x>u$ se cumple $x/u>(x+\eta)/(u+\eta)$, porque $x(u+\eta)-u(x+\eta)=\eta(x-u)>0$. Luego $\ln(X/u)>V$ y la esperanza es mayor que $\xi$.
 
 ∎
 
@@ -228,7 +228,7 @@ $$
 
 **Demostración · [Teorema 16.10](https://aaramirez.github.io/mate-teoria-del-riesgo/16-estadistica-de-extremos.html#tr16-retorno).** **1.** Hay que resolver $G(x)=1-1/T$, es decir $\exp\{-[1+\xi(x-\mu)/\sigma]^{-1/\xi}\}=e^{-y_T}$. Entonces $1+\xi(x-\mu)/\sigma=y_T^{-\xi}$, de donde sale $x$.
 
-**2.** El número de siniestros por año que superan $x>u$ es Poisson de media $\lambda_u\,\bar H_{\xi,\beta}(x-u)$ (se conserva cada exceso con probabilidad $\bar H$). Se pide que esa media sea $1/T$: $(1+\xi(x-u)/\beta)^{-1/\xi}=1/(\lambda_uT)$, y se despeja. $\blacksquare$
+**2.** El número de siniestros por año que superan $x>u$ es Poisson de media $\lambda_u\,\bar H_{\xi,\beta}(x-u)$ (se conserva cada exceso con probabilidad $\bar H$). Se pide que esa media sea $1/T$: $(1+\xi(x-u)/\beta)^{-1/\xi}=1/(\lambda_uT)$, y se despeja.
 
 ∎
 
@@ -236,7 +236,7 @@ Los dos métodos están unidos.
 
 **Proposición 16.11** (Poisson más GPD da GEV). Bajo las hipótesis del punto 2, el máximo anual $M$ cumple, para $x\ge u$, $P(M\le x)=G_{\xi,\mu,\sigma}(x)$ con $\sigma=\beta\lambda_u^{\xi}$ y $\mu=u+\dfrac\beta\xi(\lambda_u^{\xi}-1)$.
 
-**Demostración · [Proposición 16.11](https://aaramirez.github.io/mate-teoria-del-riesgo/16-estadistica-de-extremos.html#tr16-union).** $P(M\le x)$ es la probabilidad de que ningún siniestro supere $x$: $\exp\{-\lambda_u(1+\xi(x-u)/\beta)^{-1/\xi}\}$. Se quiere escribir $\lambda_u(1+\xi(x-u)/\beta)^{-1/\xi}=(1+\xi(x-\mu)/\sigma)^{-1/\xi}$, o sea $1+\xi(x-\mu)/\sigma=\lambda_u^{-\xi}\big(1+\xi(x-u)/\beta\big)$. Con $\sigma=\beta\lambda_u^\xi$, el lado izquierdo es $1+\xi(x-\mu)/(\beta\lambda_u^\xi)$; multiplicando todo por $\lambda_u^\xi$ queda $\lambda_u^\xi+\xi(x-\mu)/\beta=1+\xi(x-u)/\beta$, que se cumple si $\lambda_u^\xi-1=\xi(\mu-u)/\beta$. $\blacksquare$
+**Demostración · [Proposición 16.11](https://aaramirez.github.io/mate-teoria-del-riesgo/16-estadistica-de-extremos.html#tr16-union).** $P(M\le x)$ es la probabilidad de que ningún siniestro supere $x$: $\exp\{-\lambda_u(1+\xi(x-u)/\beta)^{-1/\xi}\}$. Se quiere escribir $\lambda_u(1+\xi(x-u)/\beta)^{-1/\xi}=(1+\xi(x-\mu)/\sigma)^{-1/\xi}$, o sea $1+\xi(x-\mu)/\sigma=\lambda_u^{-\xi}\big(1+\xi(x-u)/\beta\big)$. Con $\sigma=\beta\lambda_u^\xi$, el lado izquierdo es $1+\xi(x-\mu)/(\beta\lambda_u^\xi)$; multiplicando todo por $\lambda_u^\xi$ queda $\lambda_u^\xi+\xi(x-\mu)/\beta=1+\xi(x-u)/\beta$, que se cumple si $\lambda_u^\xi-1=\xi(\mu-u)/\beta$.
 
 ∎
 

@@ -53,7 +53,7 @@ donde $S$ es la pérdida total del grupo. Ese umbral es el **estándar de credib
 
 **Proposición 9.2** (el número de siniestros que exige la credibilidad completa). Sea $S=X_1+\dots+X_N$ con $N$ de Poisson de media $\lambda$, montos $X_i$ independientes de $N$ y entre sí, media $\mu_X$ y coeficiente de variación $c_X=\sigma_X/\mu_X$. Con la aproximación normal de $S$, la condición equivale a $\lambda\ge n_F=(z/k)^2(1+c_X^2)$, con $z=\Phi^{-1}\bigl((1+p)/2\bigr)$. Para la frecuencia sola, $n_F=(z/k)^2$.
 
-**Demostración · [Proposición 9.2](https://aaramirez.github.io/mate-teoria-del-riesgo/09-teoria-de-la-credibilidad.html#tr09-completa).** En la Poisson compuesta, $E[S]=\lambda\mu_X$ y $\operatorname{Var}S=\lambda E[X^2]=\lambda\mu_X^2(1+c_X^2)$. Estandarizando, $P(|S-E[S]|\le kE[S])\approx 2\Phi\!\left(kE[S]/\sqrt{\operatorname{Var}S}\right)-1=2\Phi\!\left(k\sqrt{\lambda/(1+c_X^2)}\right)-1$. Que sea al menos $p$ es $k\sqrt{\lambda/(1+c_X^2)}\ge z$, es decir, $\lambda\ge (z/k)^2(1+c_X^2)$. Para el conteo $N$, $c_X=0$. $\blacksquare$
+**Demostración · [Proposición 9.2](https://aaramirez.github.io/mate-teoria-del-riesgo/09-teoria-de-la-credibilidad.html#tr09-completa).** En la Poisson compuesta, $E[S]=\lambda\mu_X$ y $\operatorname{Var}S=\lambda E[X^2]=\lambda\mu_X^2(1+c_X^2)$. Estandarizando, $P(|S-E[S]|\le kE[S])\approx 2\Phi\!\left(kE[S]/\sqrt{\operatorname{Var}S}\right)-1=2\Phi\!\left(k\sqrt{\lambda/(1+c_X^2)}\right)-1$. Que sea al menos $p$ es $k\sqrt{\lambda/(1+c_X^2)}\ge z$, es decir, $\lambda\ge (z/k)^2(1+c_X^2)$. Para el conteo $N$, $c_X=0$.
 
 ∎
 
@@ -63,7 +63,7 @@ Con la elección habitual, $p=90\,\%$ y $k=5\,\%$, $z=1{,}6449$ y $n_F=1\,082{,}
 
 **Proposición 9.3** (regla de la raíz cuadrada). Si la media de $n$ observaciones tiene varianza proporcional a $1/n$ y con $n_F$ observaciones se alcanza el estándar, el mayor $Z$ para el que la contribución propia $Z\bar X_n$ no fluctúa más que la experiencia con credibilidad completa es $Z=\min\bigl(1,\sqrt{n/n_F}\bigr)$.
 
-**Demostración · [Proposición 9.3](https://aaramirez.github.io/mate-teoria-del-riesgo/09-teoria-de-la-credibilidad.html#tr09-raiz).** Con $\operatorname{Var}\bar X_n=v/n$, la varianza admitida es la de $\bar X_{n_F}$, es decir, $v/n_F$. La parte propia de la prima es $Z\bar X_n$, con varianza $Z^2v/n$. Exigir $Z^2v/n\le v/n_F$ da $Z\le\sqrt{n/n_F}$; como además $Z\le1$, el mayor valor es $\min(1,\sqrt{n/n_F})$. $\blacksquare$
+**Demostración · [Proposición 9.3](https://aaramirez.github.io/mate-teoria-del-riesgo/09-teoria-de-la-credibilidad.html#tr09-raiz).** Con $\operatorname{Var}\bar X_n=v/n$, la varianza admitida es la de $\bar X_{n_F}$, es decir, $v/n_F$. La parte propia de la prima es $Z\bar X_n$, con varianza $Z^2v/n$. Exigir $Z^2v/n\le v/n_F$ da $Z\le\sqrt{n/n_F}$; como además $Z\le1$, el mayor valor es $\min(1,\sqrt{n/n_F})$.
 
 ∎
 
@@ -105,7 +105,7 @@ $$
 E[\mu(\Theta)\mid x_1,\dots,x_n]=Z\bar x+(1-Z)\,x_0,\qquad Z=\frac{n}{n+n_0}.
 $$
 
-**Demostración · [Teorema 9.4](https://aaramirez.github.io/mate-teoria-del-riesgo/09-teoria-de-la-credibilidad.html#tr09-conjugada).** La idea: la derivada de la previa contiene a $\mu(\theta)$. En efecto, $\pi'(\theta)=n_0\bigl(x_0-b'(\theta)\bigr)\pi(\theta)$. Al integrar sobre $I$, el lado izquierdo es la diferencia de los valores de $\pi$ en los extremos, que es cero; luego $\int\bigl(x_0-b'(\theta)\bigr)\pi(\theta)\,d\theta=0$, es decir, $E[\mu(\Theta)]=x_0$. Ahora la posterior es proporcional a $\pi(\theta)\prod_ie^{\theta x_i-b(\theta)}=\exp\bigl\{(n_0x_0+n\bar x)\theta-(n_0+n)b(\theta)\bigr\}$, que tiene la misma forma con $n_0'=n_0+n$ y $x_0'=(n_0x_0+n\bar x)/(n_0+n)$. Como por hipótesis la posterior también se anula en los extremos, el paso anterior, aplicado a ella, da $E[\mu(\Theta)\mid x]=x_0'$, que es $Z\bar x+(1-Z)x_0$ con $Z=n/(n+n_0)$. $\blacksquare$
+**Demostración · [Teorema 9.4](https://aaramirez.github.io/mate-teoria-del-riesgo/09-teoria-de-la-credibilidad.html#tr09-conjugada).** La idea: la derivada de la previa contiene a $\mu(\theta)$. En efecto, $\pi'(\theta)=n_0\bigl(x_0-b'(\theta)\bigr)\pi(\theta)$. Al integrar sobre $I$, el lado izquierdo es la diferencia de los valores de $\pi$ en los extremos, que es cero; luego $\int\bigl(x_0-b'(\theta)\bigr)\pi(\theta)\,d\theta=0$, es decir, $E[\mu(\Theta)]=x_0$. Ahora la posterior es proporcional a $\pi(\theta)\prod_ie^{\theta x_i-b(\theta)}=\exp\bigl\{(n_0x_0+n\bar x)\theta-(n_0+n)b(\theta)\bigr\}$, que tiene la misma forma con $n_0'=n_0+n$ y $x_0'=(n_0x_0+n\bar x)/(n_0+n)$. Como por hipótesis la posterior también se anula en los extremos, el paso anterior, aplicado a ella, da $E[\mu(\Theta)\mid x]=x_0'$, que es $Z\bar x+(1-Z)x_0$ con $Z=n/(n+n_0)$.
 
 ∎
 
@@ -141,13 +141,13 @@ $$
 a-2aC+aC^2+s^2\sum c_i^2=a(1-C)^2+s^2\sum c_i^2.
 $$
 
-Para $C$ fijo, la desigualdad de Cauchy-Schwarz da $\sum c_i^2\ge C^2/n$, con igualdad solo si todos los $c_i$ valen $C/n$: conviene tratar igual a todos los años. Queda $V(C)=a(1-C)^2+s^2C^2/n$, una parábola convexa, con mínimo donde $V'(C)=-2a(1-C)+2s^2C/n=0$, o sea $C=na/(na+s^2)=n/(n+k)=Z$. Por tanto $L^{\star}=Z\bar X+(1-Z)m$ y $V(Z)=a(1-Z)^2+s^2Z^2/n=a(1-Z)$, usando $s^2Z/n=a(1-Z)$. $\blacksquare$
+Para $C$ fijo, la desigualdad de Cauchy-Schwarz da $\sum c_i^2\ge C^2/n$, con igualdad solo si todos los $c_i$ valen $C/n$: conviene tratar igual a todos los años. Queda $V(C)=a(1-C)^2+s^2C^2/n$, una parábola convexa, con mínimo donde $V'(C)=-2a(1-C)+2s^2C/n=0$, o sea $C=na/(na+s^2)=n/(n+k)=Z$. Por tanto $L^{\star}=Z\bar X+(1-Z)m$ y $V(Z)=a(1-Z)^2+s^2Z^2/n=a(1-Z)$, usando $s^2Z/n=a(1-Z)$.
 
 ∎
 
 **Corolario 9.8** (mejor aproximación a la prima bayesiana). Si $B=E[\mu(\Theta)\mid X_1,\dots,X_n]$ es la prima bayesiana, entonces $L^{\star}$ es también la función lineal que minimiza $E[(B-L)^2]$.
 
-**Demostración · [Corolario 9.8](https://aaramirez.github.io/mate-teoria-del-riesgo/09-teoria-de-la-credibilidad.html#tr09-proyeccion).** Como $B$ es la esperanza condicional, el error $\mu-B$ es ortogonal a toda función de los datos, en particular a $B-L$. Luego $E[(\mu-L)^2]=E[(\mu-B)^2]+E[(B-L)^2]$. El primer término no depende de $L$, así que minimizar cualquiera de los dos es lo mismo. $\blacksquare$
+**Demostración · [Corolario 9.8](https://aaramirez.github.io/mate-teoria-del-riesgo/09-teoria-de-la-credibilidad.html#tr09-proyeccion).** Como $B$ es la esperanza condicional, el error $\mu-B$ es ortogonal a toda función de los datos, en particular a $B-L$. Luego $E[(\mu-L)^2]=E[(\mu-B)^2]+E[(B-L)^2]$. El primer término no depende de $L$, así que minimizar cualquiera de los dos es lo mismo.
 
 ∎
 
@@ -167,7 +167,7 @@ Las flotas no tienen el mismo tamaño ni el mismo cada año. El modelo de **Büh
 
 **Teorema 9.9** (prima de Bühlmann-Straub). Con $w_i=\sum_jw_{ij}$ y $\bar X_i=\sum_jw_{ij}X_{ij}/w_i$, la mejor prima lineal para la flota $i$ es $Z_i\bar X_i+(1-Z_i)m$, con $Z_i=w_i/(w_i+k)$ y $k=s^2/a$.
 
-**Demostración · [Teorema 9.9](https://aaramirez.github.io/mate-teoria-del-riesgo/09-teoria-de-la-credibilidad.html#tr09-bs).** Es la demostración del teorema [Teorema 9.7](https://aaramirez.github.io/mate-teoria-del-riesgo/09-teoria-de-la-credibilidad.html#tr09-buhlmann) con $\operatorname{Var}X_{ij}=a+s^2/w_{ij}$. La varianza del error es $a(1-C)^2+s^2\sum_jc_j^2/w_{ij}$. Para $C$ fijo, Cauchy-Schwarz da $C^2=\bigl(\sum_j c_j/\sqrt{w_{ij}}\cdot\sqrt{w_{ij}}\bigr)^2\le\bigl(\sum_jc_j^2/w_{ij}\bigr)w_i$, con igualdad solo si $c_j\propto w_{ij}$. Entonces $c_j=Cw_{ij}/w_i$ y el dato relevante es $\bar X_i$. Queda $a(1-C)^2+s^2C^2/w_i$, mínimo en $C=w_i/(w_i+k)$. $\blacksquare$
+**Demostración · [Teorema 9.9](https://aaramirez.github.io/mate-teoria-del-riesgo/09-teoria-de-la-credibilidad.html#tr09-bs).** Es la demostración del teorema [Teorema 9.7](https://aaramirez.github.io/mate-teoria-del-riesgo/09-teoria-de-la-credibilidad.html#tr09-buhlmann) con $\operatorname{Var}X_{ij}=a+s^2/w_{ij}$. La varianza del error es $a(1-C)^2+s^2\sum_jc_j^2/w_{ij}$. Para $C$ fijo, Cauchy-Schwarz da $C^2=\bigl(\sum_j c_j/\sqrt{w_{ij}}\cdot\sqrt{w_{ij}}\bigr)^2\le\bigl(\sum_jc_j^2/w_{ij}\bigr)w_i$, con igualdad solo si $c_j\propto w_{ij}$. Entonces $c_j=Cw_{ij}/w_i$ y el dato relevante es $\bar X_i$. Queda $a(1-C)^2+s^2C^2/w_i$, mínimo en $C=w_i/(w_i+k)$.
 
 ∎
 
@@ -185,7 +185,7 @@ $$
 E\Bigl[\sum w_i(\bar X_i-\bar X)^2\Bigr]=\sum w_i\operatorname{Var}\bar X_i-w\operatorname{Var}\bar X=a\Bigl(w-\frac{\sum w_i^2}{w}\Bigr)+(I-1)s^2.
 $$
 
-Despejando y usando $E[\hat s^2]=s^2$ sale $E[\hat a]=a$. $\blacksquare$
+Despejando y usando $E[\hat s^2]=s^2$ sale $E[\hat a]=a$.
 
 ∎
 
@@ -272,7 +272,7 @@ La **matriz de transición** (*transition matrix*) $Q$ tiene en la fila $i$ la p
 
 **Teorema 9.11** (existencia de la distribución estacionaria). La cadena del *bonus-malus* con $0<\lambda<\infty$ es finita, irreducible y aperiódica; por el teorema de convergencia de cadenas de Markov existe una única distribución $\pi$ con $\pi=\pi Q$, y la distribución al año $t$ tiende a $\pi$ desde cualquier nivel de entrada.
 
-**Demostración · [Teorema 9.11](https://aaramirez.github.io/mate-teoria-del-riesgo/09-teoria-de-la-credibilidad.html#tr09-estacionaria).** Desde cualquier nivel se llega al 1 con varios años sin siniestros, y desde el 1 se va al 6 con un año de dos o más; del 6 se baja a todos. Así, la cadena es irreducible. Además, el nivel 1 se queda en sí mismo con probabilidad $p_0>0$, de modo que el período es 1. El teorema de existencia, unicidad y convergencia para cadenas finitas irreducibles y aperiódicas, demostrado en [Procesos estocásticos](https://aaramirez.github.io/mate-procesos-estocasticos/08-distribucion-estacionaria.html), concluye. $\blacksquare$
+**Demostración · [Teorema 9.11](https://aaramirez.github.io/mate-teoria-del-riesgo/09-teoria-de-la-credibilidad.html#tr09-estacionaria).** Desde cualquier nivel se llega al 1 con varios años sin siniestros, y desde el 1 se va al 6 con un año de dos o más; del 6 se baja a todos. Así, la cadena es irreducible. Además, el nivel 1 se queda en sí mismo con probabilidad $p_0>0$, de modo que el período es 1. El teorema de existencia, unicidad y convergencia para cadenas finitas irreducibles y aperiódicas, demostrado en [Procesos estocásticos](https://aaramirez.github.io/mate-procesos-estocasticos/08-distribucion-estacionaria.html), concluye.
 
 ∎
 

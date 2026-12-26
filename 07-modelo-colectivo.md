@@ -64,7 +64,7 @@ $$
 K_S'''=K_N'''\,(K_X')^3+3K_N''\,K_X'\,K_X''+K_N'\,K_X''',
 $$
 
-y al evaluar en $r=0$, donde $K_X(0)=0$, sale la fórmula. $\blacksquare$
+y al evaluar en $r=0$, donde $K_X(0)=0$, sale la fórmula.
 
 ∎
 
@@ -102,7 +102,7 @@ $$
 \varphi_S(t)=\prod_{i}e^{\lambda_i(\varphi_{X_i}(t)-1)}=\exp\Bigl(\lambda\Bigl(\sum_i\tfrac{\lambda_i}{\lambda}\varphi_{X_i}(t)-1\Bigr)\Bigr).
 $$
 
-La suma $\sum(\lambda_i/\lambda)\varphi_{X_i}$ es la función característica de la mezcla $F=\sum(\lambda_i/\lambda)F_i$. Así, $\varphi_S$ es la de una $\text{CP}(\lambda,F)$. $\blacksquare$
+La suma $\sum(\lambda_i/\lambda)\varphi_{X_i}$ es la función característica de la mezcla $F=\sum(\lambda_i/\lambda)F_i$. Así, $\varphi_S$ es la de una $\text{CP}(\lambda,F)$.
 
 ∎
 
@@ -132,7 +132,7 @@ $$
 M_S(s)=\Bigl(1-\frac{\lambda}{r}\bigl(M_X(s)-1\bigr)\Bigr)^{-r}=\Bigl(\frac{r}{r+\lambda-\lambda M_X(s)}\Bigr)^{r}=\Bigl(\frac{p}{1-qM_X(s)}\Bigr)^{r}.
 $$
 
-El miembro derecho es $P_N(M_X(s))$ con $N$ binomial negativa de parámetros $r$ y $p$, de modo que $S$ tiene la distribución de una suma aleatoria con esa $N$. $\blacksquare$
+El miembro derecho es $P_N(M_X(s))$ con $N$ binomial negativa de parámetros $r$ y $p$, de modo que $S$ tiene la distribución de una suma aleatoria con esa $N$.
 
 ∎
 
@@ -158,7 +158,7 @@ $$
 \sum_{j=0}^{s}j\,f_j\,f^{*(n-1)}_{s-j}=\frac sn\,f^{*n}_s.
 $$
 
-**Demostración · [Lema 7.6](https://aaramirez.github.io/mate-teoria-del-riesgo/07-modelo-colectivo.html#tr07-simetria).** El miembro izquierdo es $E\bigl[X_1\,\mathbf 1\{X_1+\dots+X_n=s\}\bigr]$ (en unidades de $h$), al separar $X_1=j$ del resto. Por simetría, ese número es igual para $X_2,\dots,X_n$. La suma de los $n$ es $E\bigl[(X_1+\dots+X_n)\mathbf 1\{\cdot=s\}\bigr]=s\,f^{*n}_s$, de donde cada uno vale $s\,f^{*n}_s/n$. $\blacksquare$
+**Demostración · [Lema 7.6](https://aaramirez.github.io/mate-teoria-del-riesgo/07-modelo-colectivo.html#tr07-simetria).** El miembro izquierdo es $E\bigl[X_1\,\mathbf 1\{X_1+\dots+X_n=s\}\bigr]$ (en unidades de $h$), al separar $X_1=j$ del resto. Por simetría, ese número es igual para $X_2,\dots,X_n$. La suma de los $n$ es $E\bigl[(X_1+\dots+X_n)\mathbf 1\{\cdot=s\}\bigr]=s\,f^{*n}_s$, de donde cada uno vale $s\,f^{*n}_s/n$.
 
 ∎
 
@@ -186,7 +186,7 @@ $$
 g_s=\sum_{j=0}^{s}\Bigl(a+\frac{bj}{s}\Bigr)f_j\,g_{s-j}=a f_0\,g_s+\sum_{j=1}^{s}\Bigl(a+\frac{bj}{s}\Bigr)f_j\,g_{s-j}.
 $$
 
-El término $j=0$ contiene $g_s$, con coeficiente $af_0<1$: se despeja. $\blacksquare$
+El término $j=0$ contiene $g_s$, con coeficiente $af_0<1$: se despeja.
 
 ∎
 
@@ -230,7 +230,7 @@ $$
 \tilde g_t=\frac1n\sum_{k=0}^{n-1}\omega^{kt}\,\hat g_k=\sum_{s\ge0}g_s\,\frac1n\sum_{k=0}^{n-1}\omega^{k(t-s)}.
 $$
 
-La suma interior es una serie geométrica de razón $\omega^{t-s}$: si $t-s$ es múltiplo de $n$, cada término vale 1 y el promedio es 1; si no, la suma es $(1-\omega^{n(t-s)})/(1-\omega^{t-s})=0$. Por lo tanto sobreviven exactamente los $s\equiv t\pmod n$, es decir, $s=t+mn$. El error es $\tilde g_t-g_t=\sum_{m\ge1}g_{t+mn}\ge0$, y al sumar sobre $t$ aparecen todos los $s\ge n$ una sola vez: $P(S\ge nh)$. $\blacksquare$
+La suma interior es una serie geométrica de razón $\omega^{t-s}$: si $t-s$ es múltiplo de $n$, cada término vale 1 y el promedio es 1; si no, la suma es $(1-\omega^{n(t-s)})/(1-\omega^{t-s})=0$. Por lo tanto sobreviven exactamente los $s\equiv t\pmod n$, es decir, $s=t+mn$. El error es $\tilde g_t-g_t=\sum_{m\ge1}g_{t+mn}\ge0$, y al sumar sobre $t$ aparecen todos los $s\ge n$ una sola vez: $P(S\ge nh)$.
 
 ∎
 
@@ -341,7 +341,7 @@ $$
 \alpha=\frac{4}{\gamma^2},\qquad\eta=\frac{\sigma_S\,\gamma}{2},\qquad k=m-\frac{2\sigma_S}{\gamma}.\tag{7.8}
 $$
 
-**Demostración · [Proposición 7.9](https://aaramirez.github.io/mate-teoria-del-riesgo/07-modelo-colectivo.html#tr07-gamma).** La traslación no cambia la varianza ni el tercer momento central. La asimetría de la gamma es $2/\sqrt\alpha$, así que $\gamma=2/\sqrt\alpha$ da $\alpha=4/\gamma^2$. La varianza es $\alpha\eta^2=\sigma_S^2$, de donde $\eta=\sigma_S/\sqrt\alpha=\sigma_S\gamma/2$. Por último, la media es $k+\alpha\eta=m$, con $\alpha\eta=2\sigma_S/\gamma$. $\blacksquare$
+**Demostración · [Proposición 7.9](https://aaramirez.github.io/mate-teoria-del-riesgo/07-modelo-colectivo.html#tr07-gamma).** La traslación no cambia la varianza ni el tercer momento central. La asimetría de la gamma es $2/\sqrt\alpha$, así que $\gamma=2/\sqrt\alpha$ da $\alpha=4/\gamma^2$. La varianza es $\alpha\eta^2=\sigma_S^2$, de donde $\eta=\sigma_S/\sqrt\alpha=\sigma_S\gamma/2$. Por último, la media es $k+\alpha\eta=m$, con $\alpha\eta=2\sigma_S/\gamma$.
 
 ∎
 

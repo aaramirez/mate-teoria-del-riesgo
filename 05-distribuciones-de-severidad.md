@@ -45,7 +45,7 @@ La exponencial es el caso $\alpha=1$ de la gamma y el caso $\tau=1$ de la Weibul
 **Demostración · [Proposición 5.3](https://aaramirez.github.io/mate-teoria-del-riesgo/05-distribuciones-de-severidad.html#tr05-momentos-ln).** En el primer caso $E[X^k]=E[e^{kY}]$ con $Y=\ln X\sim N(\mu_\ell,\sigma_\ell^2)$, que es la generatriz de momentos de una normal evaluada en $k$: $e^{k\mu_\ell+k^2\sigma_\ell^2/2}$. En el segundo, $T=(X/\eta)^\tau$ cumple $P(T>t)=P(X>\eta t^{1/\tau})=e^{-t}$: es exponencial de media 1. Luego $X=\eta T^{1/\tau}$ y
 
 $$
-E[X^k]=\eta^k\int_0^\infty t^{k/\tau}e^{-t}\,dt=\eta^k\,\Gamma(1+k/\tau).\qquad\blacksquare
+E[X^k]=\eta^k\int_0^\infty t^{k/\tau}e^{-t}\,dt=\eta^k\,\Gamma(1+k/\tau).
 $$
 
 ∎
@@ -75,7 +75,7 @@ $$
 E[e^{-\Theta x}]=\int_0^\infty e^{-\theta x}\,\frac{\eta^\alpha\theta^{\alpha-1}e^{-\eta\theta}}{\Gamma(\alpha)}\,d\theta=\frac{\eta^\alpha}{(\eta+x)^{\alpha}}\int_0^\infty\frac{(\eta+x)^\alpha\theta^{\alpha-1}e^{-(\eta+x)\theta}}{\Gamma(\alpha)}\,d\theta=\left(\frac{\eta}{\eta+x}\right)^{\alpha}.
 $$
 
-La última integral vale 1 porque es la de una densidad gamma. $\blacksquare$
+La última integral vale 1 porque es la de una densidad gamma.
 
 ∎
 
@@ -97,7 +97,7 @@ $$
 M_X(r)=\int_{-\infty}^{\infty}\frac{1}{\sqrt{2\pi}\,\sigma_\ell}\exp\!\left(re^{y}-\frac{(y-\mu_\ell)^2}{2\sigma_\ell^2}\right)dy .
 $$
 
-El exponente es $re^y-(y-\mu_\ell)^2/(2\sigma_\ell^2)$. Como $e^y$ crece más rápido que cualquier polinomio, para $r>0$ el exponente tiende a $+\infty$ cuando $y\to\infty$: el integrando no tiende a cero y la integral diverge. $\blacksquare$
+El exponente es $re^y-(y-\mu_\ell)^2/(2\sigma_\ell^2)$. Como $e^y$ crece más rápido que cualquier polinomio, para $r>0$ el exponente tiende a $+\infty$ cuando $y\to\infty$: el integrando no tiende a cero y la integral diverge.
 
 ∎
 
@@ -117,7 +117,7 @@ $$
 B(k+1,\alpha-k)=\frac{\Gamma(k+1)\,\Gamma(\alpha-k)}{\Gamma(\alpha+1)}.
 $$
 
-Como $\Gamma(\alpha+1)=\alpha\Gamma(\alpha)$, queda la fórmula. $\blacksquare$
+Como $\Gamma(\alpha+1)=\alpha\Gamma(\alpha)$, queda la fórmula.
 
 ∎
 
@@ -153,13 +153,13 @@ Si un siniestro ya superó $d$, ¿cuánto más va a costar en promedio? Esa es l
 
 **Lema 5.9** (el exceso medio como integral de la cola). Si $E[X]<\infty$ y $\bar F(d)>0$, entonces $e(d)=\dfrac{\int_d^\infty\bar F(x)\,dx}{\bar F(d)}$.
 
-**Demostración · [Lema 5.9](https://aaramirez.github.io/mate-teoria-del-riesgo/05-distribuciones-de-severidad.html#tr05-lema-e).** Para $X>d$, $X-d=\int_d^\infty\mathbf 1\{x<X\}\,dx$. Como el integrando es no negativo, se intercambia la esperanza y la integral (Tonelli): $E[(X-d)_+]=\int_d^\infty P(X>x)\,dx=\int_d^\infty\bar F(x)\,dx$. Y $E[X-d\mid X>d]=E[(X-d)_+]/P(X>d)$. $\blacksquare$
+**Demostración · [Lema 5.9](https://aaramirez.github.io/mate-teoria-del-riesgo/05-distribuciones-de-severidad.html#tr05-lema-e).** Para $X>d$, $X-d=\int_d^\infty\mathbf 1\{x<X\}\,dx$. Como el integrando es no negativo, se intercambia la esperanza y la integral (Tonelli): $E[(X-d)_+]=\int_d^\infty P(X>x)\,dx=\int_d^\infty\bar F(x)\,dx$. Y $E[X-d\mid X>d]=E[(X-d)_+]/P(X>d)$.
 
 ∎
 
 **Teorema 5.10** (exceso medio de la exponencial, la Pareto y la gamma de forma 2). Exponencial de escala $\eta$: $e(d)=\eta$, constante. Lomax con $\alpha>1$: $e(d)=\dfrac{\eta+d}{\alpha-1}$, lineal creciente. Gamma de forma 2 y escala $\eta$: $e(d)=\dfrac{\eta(2\eta+d)}{\eta+d}$, decreciente hacia $\eta$.
 
-**Demostración · [Teorema 5.10](https://aaramirez.github.io/mate-teoria-del-riesgo/05-distribuciones-de-severidad.html#tr05-e-formas).** Exponencial: $\int_d^\infty e^{-x/\eta}dx=\eta e^{-d/\eta}$, y al dividir por $\bar F(d)=e^{-d/\eta}$ queda $\eta$. Pareto: $\int_d^\infty\left(\tfrac{\eta}{\eta+x}\right)^{\alpha}dx=\dfrac{\eta^\alpha(\eta+d)^{1-\alpha}}{\alpha-1}$, y al dividir por $\eta^\alpha(\eta+d)^{-\alpha}$ queda $(\eta+d)/(\alpha-1)$. Gamma de forma 2: $\bar F(x)=(1+x/\eta)e^{-x/\eta}$ y, con $t=x/\eta$, $\int_d^\infty\bar F=\eta\int_{d/\eta}^\infty(1+t)e^{-t}dt=\eta(2+d/\eta)e^{-d/\eta}$. Al dividir por $(1+d/\eta)e^{-d/\eta}$ resulta $\eta(2\eta+d)/(\eta+d)$. $\blacksquare$
+**Demostración · [Teorema 5.10](https://aaramirez.github.io/mate-teoria-del-riesgo/05-distribuciones-de-severidad.html#tr05-e-formas).** Exponencial: $\int_d^\infty e^{-x/\eta}dx=\eta e^{-d/\eta}$, y al dividir por $\bar F(d)=e^{-d/\eta}$ queda $\eta$. Pareto: $\int_d^\infty\left(\tfrac{\eta}{\eta+x}\right)^{\alpha}dx=\dfrac{\eta^\alpha(\eta+d)^{1-\alpha}}{\alpha-1}$, y al dividir por $\eta^\alpha(\eta+d)^{-\alpha}$ queda $(\eta+d)/(\alpha-1)$. Gamma de forma 2: $\bar F(x)=(1+x/\eta)e^{-x/\eta}$ y, con $t=x/\eta$, $\int_d^\infty\bar F=\eta\int_{d/\eta}^\infty(1+t)e^{-t}dt=\eta(2+d/\eta)e^{-d/\eta}$. Al dividir por $(1+d/\eta)e^{-d/\eta}$ resulta $\eta(2\eta+d)/(\eta+d)$.
 
 ∎
 
@@ -182,7 +182,7 @@ Se escribe $X\wedge d=\min(X,d)$, de modo que $X=(X\wedge d)+(X-d)_+$: lo que re
 
 **Proposición 5.11** (la esperanza limitada). $E[X\wedge d]=\int_0^d\bar F(x)\,dx$, y por tanto $E[(X-d)_+]=E[X]-E[X\wedge d]$ y $e(d)=E[(X-d)_+]/\bar F(d)$. La **razón de eliminación de pérdidas** (LER, *loss elimination ratio*) es $E[X\wedge d]/E[X]$.
 
-**Demostración · [Proposición 5.11](https://aaramirez.github.io/mate-teoria-del-riesgo/05-distribuciones-de-severidad.html#tr05-lev).** Como $X\wedge d=\int_0^d\mathbf 1\{x<X\}\,dx$, por Tonelli $E[X\wedge d]=\int_0^d P(X>x)\,dx$. La segunda igualdad es la identidad $X=(X\wedge d)+(X-d)_+$ y la tercera es [Lema 5.9](https://aaramirez.github.io/mate-teoria-del-riesgo/05-distribuciones-de-severidad.html#tr05-lema-e). $\blacksquare$
+**Demostración · [Proposición 5.11](https://aaramirez.github.io/mate-teoria-del-riesgo/05-distribuciones-de-severidad.html#tr05-lev).** Como $X\wedge d=\int_0^d\mathbf 1\{x<X\}\,dx$, por Tonelli $E[X\wedge d]=\int_0^d P(X>x)\,dx$. La segunda igualdad es la identidad $X=(X\wedge d)+(X-d)_+$ y la tercera es [Lema 5.9](https://aaramirez.github.io/mate-teoria-del-riesgo/05-distribuciones-de-severidad.html#tr05-lema-e).
 
 ∎
 
@@ -214,7 +214,7 @@ $$
 E[Y_L]=\kappa\int_d^{u_{\max}}\bar F(x)\,dx,\qquad E[Y_L^2]=2\kappa^2\int_d^{u_{\max}}(x-d)\,\bar F(x)\,dx .
 $$
 
-**Demostración · [Proposición 5.12](https://aaramirez.github.io/mate-teoria-del-riesgo/05-distribuciones-de-severidad.html#tr05-capa).** La primera sale de [Proposición 5.11](https://aaramirez.github.io/mate-teoria-del-riesgo/05-distribuciones-de-severidad.html#tr05-lev) aplicada dos veces. Para la segunda, con $Z=(X\wedge u_{\max})-(X\wedge d)$, se tiene $Z^2=\int_0^{Z}2z\,dz=\int_0^{u_{\max}-d}2z\,\mathbf 1\{Z>z\}\,dz$. Para $0\le z<u_{\max}-d$, $Z>z$ equivale a $X>d+z$. Por Tonelli, $E[Z^2]=\int_0^{u_{\max}-d}2z\,\bar F(d+z)\,dz$, y el cambio $x=d+z$ da la fórmula. $\blacksquare$
+**Demostración · [Proposición 5.12](https://aaramirez.github.io/mate-teoria-del-riesgo/05-distribuciones-de-severidad.html#tr05-capa).** La primera sale de [Proposición 5.11](https://aaramirez.github.io/mate-teoria-del-riesgo/05-distribuciones-de-severidad.html#tr05-lev) aplicada dos veces. Para la segunda, con $Z=(X\wedge u_{\max})-(X\wedge d)$, se tiene $Z^2=\int_0^{Z}2z\,dz=\int_0^{u_{\max}-d}2z\,\mathbf 1\{Z>z\}\,dz$. Para $0\le z<u_{\max}-d$, $Z>z$ equivale a $X>d+z$. Por Tonelli, $E[Z^2]=\int_0^{u_{\max}-d}2z\,\bar F(d+z)\,dz$, y el cambio $x=d+z$ da la fórmula.
 
 ∎
 
@@ -224,7 +224,7 @@ Un detalle que la práctica olvida: **la inflación**. Si los montos suben un 10
 
 **Proposición 5.13** (inflación con deducible fijo). Si $X'=(1+i)X$, entonces $E[(X'-d)_+]=(1+i)\,E\!\left[\left(X-\tfrac{d}{1+i}\right)_+\right]$.
 
-**Demostración · [Proposición 5.13](https://aaramirez.github.io/mate-teoria-del-riesgo/05-distribuciones-de-severidad.html#tr05-inflacion).** $((1+i)X-d)_+=(1+i)\left(X-\frac{d}{1+i}\right)_+$ porque $1+i>0$; se toma esperanza. $\blacksquare$
+**Demostración · [Proposición 5.13](https://aaramirez.github.io/mate-teoria-del-riesgo/05-distribuciones-de-severidad.html#tr05-inflacion).** $((1+i)X-d)_+=(1+i)\left(X-\frac{d}{1+i}\right)_+$ porque $1+i>0$; se toma esperanza.
 
 ∎
 
@@ -244,7 +244,7 @@ Se tienen $x_1,\dots,x_n$ y una familia con parámetros $\phi$. La **máxima ver
 
 **Proposición 5.14** (máxima verosimilitud de la exponencial y la lognormal). Para la exponencial, $\hat\eta=\bar x$. Para la lognormal, con $y_i=\ln x_i$, $\hat\mu_\ell=\bar y$ y $\hat\sigma_\ell^2=\frac1n\sum(y_i-\bar y)^2$.
 
-**Demostración · [Proposición 5.14](https://aaramirez.github.io/mate-teoria-del-riesgo/05-distribuciones-de-severidad.html#tr05-mv).** Exponencial: $\ell=-n\ln\eta-\sum x_i/\eta$; $\ell'(\eta)=-n/\eta+\sum x_i/\eta^2=0$ da $\eta=\bar x$, y $\ell'$ cambia de positiva a negativa, así que es un máximo. Lognormal: la densidad es $\frac{1}{x\sigma_\ell\sqrt{2\pi}}e^{-(\ln x-\mu_\ell)^2/(2\sigma_\ell^2)}$, así que $\ell=-\sum y_i-\frac n2\ln(2\pi\sigma_\ell^2)-\frac{1}{2\sigma_\ell^2}\sum(y_i-\mu_\ell)^2$. El primer sumando no depende de los parámetros: es la verosimilitud normal de los logaritmos, cuyo máximo está en la media y la varianza (dividida por $n$) de los $y_i$. $\blacksquare$
+**Demostración · [Proposición 5.14](https://aaramirez.github.io/mate-teoria-del-riesgo/05-distribuciones-de-severidad.html#tr05-mv).** Exponencial: $\ell=-n\ln\eta-\sum x_i/\eta$; $\ell'(\eta)=-n/\eta+\sum x_i/\eta^2=0$ da $\eta=\bar x$, y $\ell'$ cambia de positiva a negativa, así que es un máximo. Lognormal: la densidad es $\frac{1}{x\sigma_\ell\sqrt{2\pi}}e^{-(\ln x-\mu_\ell)^2/(2\sigma_\ell^2)}$, así que $\ell=-\sum y_i-\frac n2\ln(2\pi\sigma_\ell^2)-\frac{1}{2\sigma_\ell^2}\sum(y_i-\mu_\ell)^2$. El primer sumando no depende de los parámetros: es la verosimilitud normal de los logaritmos, cuyo máximo está en la media y la varianza (dividida por $n$) de los $y_i$.
 
 ∎
 

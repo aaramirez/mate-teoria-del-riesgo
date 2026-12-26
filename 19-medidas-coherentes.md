@@ -41,7 +41,7 @@ Restar $m$ a la pérdida es lo mismo que sumar $m$ de dinero a la posición. La 
 
 **Proposición 19.3** (ida y vuelta). Si $\rho(L+c)=\rho(L)+c$ para toda constante $c$, entonces $\rho_{\mathcal A_\rho}=\rho$.
 
-**Demostración · [Proposición 19.3](https://aaramirez.github.io/mate-teoria-del-riesgo/19-medidas-coherentes.html#tr19-ida-vuelta).** $\rho_{\mathcal A_\rho}(L)=\inf\{m:\rho(L-m)\le 0\}=\inf\{m:\rho(L)-m\le0\}=\inf\{m: m\ge\rho(L)\}=\rho(L)$. $\blacksquare$
+**Demostración · [Proposición 19.3](https://aaramirez.github.io/mate-teoria-del-riesgo/19-medidas-coherentes.html#tr19-ida-vuelta).** $\rho_{\mathcal A_\rho}(L)=\inf\{m:\rho(L-m)\le 0\}=\inf\{m:\rho(L)-m\le0\}=\inf\{m: m\ge\rho(L)\}=\rho(L)$.
 
 ∎
 
@@ -87,7 +87,7 @@ El valor esperado es coherente y aun así no sirve como capital: no cobra nada p
 
 **Demostración · [Teorema 19.5](https://aaramirez.github.io/mate-teoria-del-riesgo/19-medidas-coherentes.html#tr19-conjuntos).** (1) Un **cono convexo** es un conjunto cerrado por sumas y por multiplicación por $\lambda\ge0$. Si $\rho(L_1),\rho(L_2)\le0$, S da $\rho(L_1+L_2)\le0$; y H, $\rho(\lambda L)=\lambda\rho(L)\le0$. Si $L\le0$, M da $\rho(L)\le\rho(0)=0$. Una constante $c>0$ tiene $\rho(c)=c>0$.
 
-(2) Primero, $\mathcal A$ es monótono: si $L\in\mathcal A$ y $L'\le L$, entonces $L'-L\le0$ está en $\mathcal A$ y, por la suma, $L'=L+(L'-L)\in\mathcal A$. Segundo, $\rho_{\mathcal A}$ es finita: si $m\ge\max L$, entonces $L-m\le0\in\mathcal A$; y si $L-m\in\mathcal A$ con $\min L-m=c>0$, como $c\le L-m$ la monotonía pondría la constante $c$ en $\mathcal A$, lo que no puede ser. Luego $m\ge\min L$, y como $\mathcal A$ es cerrado el ínfimo se alcanza. Ahora los axiomas. **M:** si $L_1\le L_2$ y $L_2-m\in\mathcal A$, entonces $L_1-m\le L_2-m$ está en $\mathcal A$. **T:** $L+c-m\in\mathcal A$ equivale a $L-(m-c)\in\mathcal A$. **H:** para $\lambda>0$, $L-m\in\mathcal A$ si y solo si $\lambda L-\lambda m\in\mathcal A$; para $\lambda=0$, $\rho_{\mathcal A}(0)=\inf\{m:-m\in\mathcal A\}=0$. **S:** si $L_1-m_1$ y $L_2-m_2$ están en $\mathcal A$, su suma también. $\blacksquare$
+(2) Primero, $\mathcal A$ es monótono: si $L\in\mathcal A$ y $L'\le L$, entonces $L'-L\le0$ está en $\mathcal A$ y, por la suma, $L'=L+(L'-L)\in\mathcal A$. Segundo, $\rho_{\mathcal A}$ es finita: si $m\ge\max L$, entonces $L-m\le0\in\mathcal A$; y si $L-m\in\mathcal A$ con $\min L-m=c>0$, como $c\le L-m$ la monotonía pondría la constante $c$ en $\mathcal A$, lo que no puede ser. Luego $m\ge\min L$, y como $\mathcal A$ es cerrado el ínfimo se alcanza. Ahora los axiomas. **M:** si $L_1\le L_2$ y $L_2-m\in\mathcal A$, entonces $L_1-m\le L_2-m$ está en $\mathcal A$. **T:** $L+c-m\in\mathcal A$ equivale a $L-(m-c)\in\mathcal A$. **H:** para $\lambda>0$, $L-m\in\mathcal A$ si y solo si $\lambda L-\lambda m\in\mathcal A$; para $\lambda=0$, $\rho_{\mathcal A}(0)=\inf\{m:-m\in\mathcal A\}=0$. **S:** si $L_1-m_1$ y $L_2-m_2$ están en $\mathcal A$, su suma también.
 
 ∎
 
@@ -97,13 +97,13 @@ Recordemos la definición: $\operatorname{VaR}_p(L)=\inf\{x:P(L\le x)\ge p\}$, e
 
 **Proposición 19.6** (lo que sí cumple el VaR). $\operatorname{VaR}_p$ cumple M, T y H.
 
-**Demostración · [Proposición 19.6](https://aaramirez.github.io/mate-teoria-del-riesgo/19-medidas-coherentes.html#tr19-var-mth).** Si $L_1\le L_2$, el suceso $\{L_2\le x\}$ está contenido en $\{L_1\le x\}$, así que $P(L_1\le x)\ge P(L_2\le x)$: todo $x$ que sirve para $L_2$ sirve para $L_1$. Para T, $P(L+c\le x)=P(L\le x-c)$, y el conjunto de valores admisibles se desplaza en $c$. Para H con $\lambda>0$, $P(\lambda L\le x)=P(L\le x/\lambda)$, y el conjunto se escala en $\lambda$; con $\lambda=0$ la pérdida es 0 y su VaR es 0. $\blacksquare$
+**Demostración · [Proposición 19.6](https://aaramirez.github.io/mate-teoria-del-riesgo/19-medidas-coherentes.html#tr19-var-mth).** Si $L_1\le L_2$, el suceso $\{L_2\le x\}$ está contenido en $\{L_1\le x\}$, así que $P(L_1\le x)\ge P(L_2\le x)$: todo $x$ que sirve para $L_2$ sirve para $L_1$. Para T, $P(L+c\le x)=P(L\le x-c)$, y el conjunto de valores admisibles se desplaza en $c$. Para H con $\lambda>0$, $P(\lambda L\le x)=P(L\le x/\lambda)$, y el conjunto se escala en $\lambda$; con $\lambda=0$ la pérdida es 0 y su VaR es 0.
 
 ∎
 
 **Teorema 19.7** (el VaR no es subaditivo). Existen pérdidas $L_1,L_2$ independientes e idénticamente distribuidas con $\operatorname{VaR}_{0,95}(L_1+L_2)>\operatorname{VaR}_{0,95}(L_1)+\operatorname{VaR}_{0,95}(L_2)$.
 
-**Demostración · [Teorema 19.7](https://aaramirez.github.io/mate-teoria-del-riesgo/19-medidas-coherentes.html#tr19-var-no-s).** Dos bonos de 100, cada uno con probabilidad de impago 0,04, independientes; $L_i=100$ si el bono $i$ impaga y 0 si no. Para uno solo, $P(L_i\le0)=0{,}96\ge0{,}95$, así que $\operatorname{VaR}_{0,95}(L_i)=0$. Para la suma, $P(L_1+L_2\le0)=0{,}96^2=0{,}9216<0{,}95$, mientras que $P(L_1+L_2\le100)=1-0{,}04^2=0{,}9984\ge0{,}95$. Así $\operatorname{VaR}_{0,95}(L_1+L_2)=100>0+0$. $\blacksquare$
+**Demostración · [Teorema 19.7](https://aaramirez.github.io/mate-teoria-del-riesgo/19-medidas-coherentes.html#tr19-var-no-s).** Dos bonos de 100, cada uno con probabilidad de impago 0,04, independientes; $L_i=100$ si el bono $i$ impaga y 0 si no. Para uno solo, $P(L_i\le0)=0{,}96\ge0{,}95$, así que $\operatorname{VaR}_{0,95}(L_i)=0$. Para la suma, $P(L_1+L_2\le0)=0{,}96^2=0{,}9216<0{,}95$, mientras que $P(L_1+L_2\le100)=1-0{,}04^2=0{,}9984\ge0{,}95$. Así $\operatorname{VaR}_{0,95}(L_1+L_2)=100>0+0$.
 
 ∎
 
@@ -153,8 +153,6 @@ $$
 g_L(c)\ge c+\operatorname{ES}_p(L)-c=\operatorname{ES}_p(L).
 $$
 
-$\blacksquare$
-
 ∎
 
 **Corolario 19.10** (la fórmula con átomos). Para $0<p<1$, con $q=\operatorname{VaR}_p(L)$,
@@ -165,7 +163,7 @@ $$
 
 Si $P(L=q)=0$ y $F$ es continua en $q$, es $E[L\mid L>q]$.
 
-**Demostración · [Corolario 19.10](https://aaramirez.github.io/mate-teoria-del-riesgo/19-medidas-coherentes.html#tr19-formula).** La primera igualdad es $g_L(q)$. Para la segunda, $E[(L-q)_+]=E[L\mathbf 1\{L>q\}]-qP(L>q)$, y $q+\bigl(E[L\mathbf 1\{L>q\}]-qP(L>q)\bigr)/(1-p)$ junta los términos con $q(1-p-P(L>q))=q(P(L\le q)-p)$. Si $F$ es continua en $q$, $P(L\le q)=p$ y $P(L>q)=1-p$. $\blacksquare$
+**Demostración · [Corolario 19.10](https://aaramirez.github.io/mate-teoria-del-riesgo/19-medidas-coherentes.html#tr19-formula).** La primera igualdad es $g_L(q)$. Para la segunda, $E[(L-q)_+]=E[L\mathbf 1\{L>q\}]-qP(L>q)$, y $q+\bigl(E[L\mathbf 1\{L>q\}]-qP(L>q)\bigr)/(1-p)$ junta los términos con $q(1-p-P(L>q))=q(P(L\le q)-p)$. Si $F$ es continua en $q$, $P(L\le q)=p$ y $P(L>q)=1-p$.
 
 ∎
 
@@ -181,7 +179,7 @@ $$
 
 de modo que $g_{L_1+L_2}(c_1+c_2)\le g_{L_1}(c_1)+g_{L_2}(c_2)$. El ES de la suma es el mínimo sobre todos los $c$, que no supera el valor en $c_1+c_2$: $\operatorname{ES}_p(L_1+L_2)\le\operatorname{ES}_p(L_1)+\operatorname{ES}_p(L_2)$.
 
-**M:** si $L_1\le L_2$, $(L_1-c)_+\le(L_2-c)_+$, así que $g_{L_1}\le g_{L_2}$ y también sus mínimos. **T:** $g_{L+k}(c)=g_L(c-k)+k$, y el mínimo sube en $k$. **H:** para $\lambda>0$, $g_{\lambda L}(\lambda c)=\lambda g_L(c)$; para $\lambda=0$ es evidente que ambos lados son 0. $\blacksquare$
+**M:** si $L_1\le L_2$, $(L_1-c)_+\le(L_2-c)_+$, así que $g_{L_1}\le g_{L_2}$ y también sus mínimos. **T:** $g_{L+k}(c)=g_L(c-k)+k$, y el mínimo sube en $k$. **H:** para $\lambda>0$, $g_{\lambda L}(\lambda c)=\lambda g_L(c)$; para $\lambda=0$ es evidente que ambos lados son 0.
 
 ∎
 
@@ -279,7 +277,7 @@ $$
 
 ($\Rightarrow$) Fija una pérdida $L_0$ y define sobre la recta $\{tL_0\}$ el funcional $\ell(tL_0)=t\,\rho(L_0)$. Para $t\ge0$, $\ell(tL_0)=\rho(tL_0)$ por H. Para $t<0$, S y $\rho(0)=0$ dan $0\le\rho(tL_0)+\rho(-tL_0)$, o sea $\rho(tL_0)\ge-\rho(-tL_0)=-(-t)\rho(L_0)=t\rho(L_0)$. Así $\ell\le\rho$ sobre la recta. Como $\rho$ es **sublineal** (H y S), el teorema de Hahn-Banach extiende $\ell$ a un funcional lineal sobre $\mathbb R^n$ con $\ell\le\rho$ en todas partes: $\ell(L)=\sum_iq_iL_i$, y $\ell(L_0)=\rho(L_0)$.
 
-Ahora $q$ es un vector de probabilidad. Sea $e_i$ la pérdida de 1 en el estado $i$ y 0 en los demás. Como $-e_i\le0$, M da $\rho(-e_i)\le0$, así que $-q_i=\ell(-e_i)\le0$. Además, $\sum q_i=\ell(\mathbf 1)\le\rho(1)=1$ y $-\sum q_i=\ell(-\mathbf 1)\le\rho(-1)=-1$: suman 1. Juntando los $q$ obtenidos para cada $L_0$ se forma $\mathcal Q$: cada uno cumple $E_q[L]\le\rho(L)$ para toda $L$, y para $L_0$ hay igualdad. $\blacksquare$
+Ahora $q$ es un vector de probabilidad. Sea $e_i$ la pérdida de 1 en el estado $i$ y 0 en los demás. Como $-e_i\le0$, M da $\rho(-e_i)\le0$, así que $-q_i=\ell(-e_i)\le0$. Además, $\sum q_i=\ell(\mathbf 1)\le\rho(1)=1$ y $-\sum q_i=\ell(-\mathbf 1)\le\rho(-1)=-1$: suman 1. Juntando los $q$ obtenidos para cada $L_0$ se forma $\mathcal Q$: cada uno cumple $E_q[L]\le\rho(L)$ para toda $L$, y para $L_0$ hay igualdad.
 
 ∎
 
@@ -299,7 +297,7 @@ $$
 
 Tomando el mínimo en $c$, $E[ZL]\le\operatorname{ES}_p(L)$.
 
-**Se alcanza.** Si $p=0$, $Z\le1$ y $E[Z]=1$ obligan a $Z=1$, y $E[ZL]=E[L]=\operatorname{ES}_0(L)$. Si $0<p<1$, con $q=\operatorname{VaR}_p(L)$, sea $Z=\frac{1}{1-p}$ donde $L>q$, $Z=\kappa$ donde $L=q$ y $Z=0$ donde $L<q$, con $\kappa=\frac{P(L\le q)-p}{(1-p)\,P(L=q)}$ (y $\kappa=0$ si $P(L=q)=0$, en cuyo caso $P(L\le q)=p$). Se tiene $0\le\kappa\le\frac1{1-p}$, porque $P(L<q)\le p\le P(L\le q)$. Además $E[Z]=\bigl(P(L>q)+P(L\le q)-p\bigr)/(1-p)=1$, y $E[ZL]$ es el miembro derecho de [(19.4)](https://aaramirez.github.io/mate-teoria-del-riesgo/19-medidas-coherentes.html#eq:tr19-atomo). $\blacksquare$
+**Se alcanza.** Si $p=0$, $Z\le1$ y $E[Z]=1$ obligan a $Z=1$, y $E[ZL]=E[L]=\operatorname{ES}_0(L)$. Si $0<p<1$, con $q=\operatorname{VaR}_p(L)$, sea $Z=\frac{1}{1-p}$ donde $L>q$, $Z=\kappa$ donde $L=q$ y $Z=0$ donde $L<q$, con $\kappa=\frac{P(L\le q)-p}{(1-p)\,P(L=q)}$ (y $\kappa=0$ si $P(L=q)=0$, en cuyo caso $P(L\le q)=p$). Se tiene $0\le\kappa\le\frac1{1-p}$, porque $P(L<q)\le p\le P(L\le q)$. Además $E[Z]=\bigl(P(L>q)+P(L\le q)-p\bigr)/(1-p)=1$, y $E[ZL]$ es el miembro derecho de [(19.4)](https://aaramirez.github.io/mate-teoria-del-riesgo/19-medidas-coherentes.html#eq:tr19-atomo).
 
 ∎
 
@@ -345,7 +343,7 @@ $$
 
 **$g$ lineal a trozos.** Si $g$ es cóncava con quiebres $0=t_0<t_1<\dots<t_m=1$ y pendientes $m_1\ge m_2\ge\dots\ge m_m\ge0$, entonces $g(s)=\sum_{k=1}^{m}(m_k-m_{k+1})\,t_k\,\min(s/t_k,1)$, con $m_{m+1}=0$: ambos lados valen 0 en 0, y en $(t_{j-1},t_j)$ la derivada del derecho es $\sum_{k\ge j}(m_k-m_{k+1})=m_j$. Los pesos $w_k=(m_k-m_{k+1})t_k$ son no negativos y suman $g(1)=1$. Luego $\rho_g=\sum_kw_k\operatorname{ES}_{1-t_k}$, una media de medidas coherentes, que es coherente.
 
-**$g$ general.** Las interpoladas lineales $g_j$ de $g$ en los puntos $i2^{-j}$ son cóncavas, crecen con $j$ (por la concavidad) y convergen a $g$ en todo $[0,1]$. Por convergencia monótona, $\rho_{g_j}(L)\uparrow\rho_g(L)$ y los axiomas, que son desigualdades e igualdades, pasan al límite. $\blacksquare$
+**$g$ general.** Las interpoladas lineales $g_j$ de $g$ en los puntos $i2^{-j}$ son cóncavas, crecen con $j$ (por la concavidad) y convergen a $g$ en todo $[0,1]$. Por convergencia monótona, $\rho_{g_j}(L)\uparrow\rho_g(L)$ y los axiomas, que son desigualdades e igualdades, pasan al límite.
 
 ∎
 

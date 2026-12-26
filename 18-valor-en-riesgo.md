@@ -33,7 +33,7 @@ Si $F$ es continua y estrictamente creciente, $\operatorname{VaR}_p=F^{-1}(p)$ y
 
 **Proposición 18.3** (propiedades del cuantil). Para todo nivel $p$: (a) si $L_1\le L_2$ siempre, $\operatorname{VaR}_p(L_1)\le\operatorname{VaR}_p(L_2)$; (b) para toda constante $c$, $\operatorname{VaR}_p(L+c)=\operatorname{VaR}_p(L)+c$; (c) para $\lambda>0$, $\operatorname{VaR}_p(\lambda L)=\lambda\operatorname{VaR}_p(L)$; (d) si $g$ es creciente y continua, $\operatorname{VaR}_p(g(L))=g(\operatorname{VaR}_p(L))$.
 
-**Demostración · [Proposición 18.3](https://aaramirez.github.io/mate-teoria-del-riesgo/18-valor-en-riesgo.html#tr18-propiedades).** Sea $q=\operatorname{VaR}_p(L)$; por la continuidad por la derecha de $F$, el ínfimo se alcanza y $q$ es el menor $x$ con $P(L\le x)\ge p$. (a) Si $L_1\le L_2$, $P(L_1\le x)\ge P(L_2\le x)$, así que todo $x$ que sirve para $L_2$ sirve para $L_1$, y el menor para $L_1$ no es mayor. (b) y (c) son casos de (d) con $g(x)=x+c$ y $g(x)=\lambda x$. (d) Como $g$ es creciente, $L\le q$ implica $g(L)\le g(q)$, de donde $P(g(L)\le g(q))\ge p$. Si $y<g(q)$, el conjunto $\{x:g(x)\le y\}$ está contenido en $\{x<q\}$ y, por continuidad de $g$, es un intervalo cerrado a la izquierda de $q$, con un máximo $x_y<q$; entonces $P(g(L)\le y)=P(L\le x_y)<p$. Si el conjunto es vacío, la probabilidad es 0. Luego el menor valor que sirve es $g(q)$. $\blacksquare$
+**Demostración · [Proposición 18.3](https://aaramirez.github.io/mate-teoria-del-riesgo/18-valor-en-riesgo.html#tr18-propiedades).** Sea $q=\operatorname{VaR}_p(L)$; por la continuidad por la derecha de $F$, el ínfimo se alcanza y $q$ es el menor $x$ con $P(L\le x)\ge p$. (a) Si $L_1\le L_2$, $P(L_1\le x)\ge P(L_2\le x)$, así que todo $x$ que sirve para $L_2$ sirve para $L_1$, y el menor para $L_1$ no es mayor. (b) y (c) son casos de (d) con $g(x)=x+c$ y $g(x)=\lambda x$. (d) Como $g$ es creciente, $L\le q$ implica $g(L)\le g(q)$, de donde $P(g(L)\le g(q))\ge p$. Si $y<g(q)$, el conjunto $\{x:g(x)\le y\}$ está contenido en $\{x<q\}$ y, por continuidad de $g$, es un intervalo cerrado a la izquierda de $q$, con un máximo $x_y<q$; entonces $P(g(L)\le y)=P(L\le x_y)<p$. Si el conjunto es vacío, la probabilidad es 0. Luego el menor valor que sirve es $g(q)$.
 
 ∎
 
@@ -65,7 +65,7 @@ $$
 
 donde $z_p=\Phi^{-1}(p)$.
 
-**Demostración · [Teorema 18.5](https://aaramirez.github.io/mate-teoria-del-riesgo/18-valor-en-riesgo.html#tr18-delta-normal).** Una combinación lineal de un vector normal es normal: $L\sim N(m,s^2)$ con $m=-w^\top\mu$ y $s^2=w^\top\Sigma w$. Si $s>0$, $(L-m)/s\sim N(0,1)$ y, por [Proposición 18.3](https://aaramirez.github.io/mate-teoria-del-riesgo/18-valor-en-riesgo.html#tr18-propiedades)(b) y (c), $\operatorname{VaR}_p(L)=m+s\,\operatorname{VaR}_p(Z)=m+s\,z_p$. Si $s=0$, $L=m$ y la fórmula sigue valiendo. $\blacksquare$
+**Demostración · [Teorema 18.5](https://aaramirez.github.io/mate-teoria-del-riesgo/18-valor-en-riesgo.html#tr18-delta-normal).** Una combinación lineal de un vector normal es normal: $L\sim N(m,s^2)$ con $m=-w^\top\mu$ y $s^2=w^\top\Sigma w$. Si $s>0$, $(L-m)/s\sim N(0,1)$ y, por [Proposición 18.3](https://aaramirez.github.io/mate-teoria-del-riesgo/18-valor-en-riesgo.html#tr18-propiedades)(b) y (c), $\operatorname{VaR}_p(L)=m+s\,\operatorname{VaR}_p(Z)=m+s\,z_p$. Si $s=0$, $L=m$ y la fórmula sigue valiendo.
 
 ∎
 
@@ -111,7 +111,7 @@ $$
 P\bigl(L_{(j)}\le q_p<L_{(k)}\bigr)=P(j\le B<k).\tag{18.3}
 $$
 
-**Demostración · [Proposición 18.6](https://aaramirez.github.io/mate-teoria-del-riesgo/18-valor-en-riesgo.html#tr18-orden).** El $k$-ésimo menor es $\le q_p$ exactamente cuando al menos $k$ observaciones son $\le q_p$. Cada una cae ahí con probabilidad $F(q_p)=p$, de forma independiente: su número $B$ es Binomial($n,p$). La segunda igualdad resta las dos probabilidades. $\blacksquare$
+**Demostración · [Proposición 18.6](https://aaramirez.github.io/mate-teoria-del-riesgo/18-valor-en-riesgo.html#tr18-orden).** El $k$-ésimo menor es $\le q_p$ exactamente cuando al menos $k$ observaciones son $\le q_p$. Cada una cae ahí con probabilidad $F(q_p)=p$, de forma independiente: su número $B$ es Binomial($n,p$). La segunda igualdad resta las dos probabilidades.
 
 ∎
 
@@ -247,7 +247,7 @@ $$
 \operatorname{PM}_A=c\sqrt{w^\top\Sigma w},\qquad r^\star=-\frac{c\,\Sigma w}{\sqrt{w^\top\Sigma w}}.\tag{18.4}
 $$
 
-**Demostración · [Teorema 18.8](https://aaramirez.github.io/mate-teoria-del-riesgo/18-valor-en-riesgo.html#tr18-pm-elipse).** Con $\Sigma=BB^\top$ y $r=Bz$, $z\sim N(0,I_d)$ y $r^\top\Sigma^{-1}r=z^\top z\sim\chi^2_d$, lo que da $P(r\in A)=p$. Ahora $L=-(B^\top w)^\top z$ con $\|z\|\le c$. Por Cauchy-Schwarz, $-(B^\top w)^\top z\le\|B^\top w\|\,\|z\|\le c\,\|B^\top w\|$, y $\|B^\top w\|^2=w^\top\Sigma w$. La igualdad se alcanza con $z^\star=-c\,B^\top w/\|B^\top w\|$, es decir, $r^\star=Bz^\star=-c\,\Sigma w/\sqrt{w^\top\Sigma w}$. $\blacksquare$
+**Demostración · [Teorema 18.8](https://aaramirez.github.io/mate-teoria-del-riesgo/18-valor-en-riesgo.html#tr18-pm-elipse).** Con $\Sigma=BB^\top$ y $r=Bz$, $z\sim N(0,I_d)$ y $r^\top\Sigma^{-1}r=z^\top z\sim\chi^2_d$, lo que da $P(r\in A)=p$. Ahora $L=-(B^\top w)^\top z$ con $\|z\|\le c$. Por Cauchy-Schwarz, $-(B^\top w)^\top z\le\|B^\top w\|\,\|z\|\le c\,\|B^\top w\|$, y $\|B^\top w\|^2=w^\top\Sigma w$. La igualdad se alcanza con $z^\star=-c\,B^\top w/\|B^\top w\|$, es decir, $r^\star=Bz^\star=-c\,\Sigma w/\sqrt{w^\top\Sigma w}$.
 
 ∎
 
@@ -257,7 +257,7 @@ En el caso, $d=2$ y $p=0{,}99$: $c=3{,}0349$, $\operatorname{PM}=3{,}0349\cdot1\
 
 **Corolario 18.9** (la pérdida máxima no baja del VaR). En las condiciones de [Teorema 18.8](https://aaramirez.github.io/mate-teoria-del-riesgo/18-valor-en-riesgo.html#tr18-pm-elipse) y para $p>1/2$, $c\ge z_p$: la PM es mayor o igual que el VaR delta-normal de nivel $p$, y $c$ crece con $d$.
 
-**Demostración · [Corolario 18.9](https://aaramirez.github.io/mate-teoria-del-riesgo/18-valor-en-riesgo.html#tr18-pm-var).** Sea $Z$ normal estándar en $\mathbb R^d$ y $Z_1$ su primera coordenada. La bola $\{\|Z\|\le c\}$ está contenida en $\{Z_1\le c\}$, así que $p=P(\|Z\|\le c)\le\Phi(c)$, de donde $c\ge z_p$. Además, al agregar una coordenada, $\|Z\|^2$ solo puede crecer, de modo que su cuantil $p$ no disminuye. $\blacksquare$
+**Demostración · [Corolario 18.9](https://aaramirez.github.io/mate-teoria-del-riesgo/18-valor-en-riesgo.html#tr18-pm-var).** Sea $Z$ normal estándar en $\mathbb R^d$ y $Z_1$ su primera coordenada. La bola $\{\|Z\|\le c\}$ está contenida en $\{Z_1\le c\}$, así que $p=P(\|Z\|\le c)\le\Phi(c)$, de donde $c\ge z_p$. Además, al agregar una coordenada, $\|Z\|^2$ solo puede crecer, de modo que su cuantil $p$ no disminuye.
 
 ∎
 
@@ -279,7 +279,7 @@ La cifra cambia con el **horizonte**. La regla más usada es la de la raíz cuad
 
 **Proposición 18.10** (regla de la raíz del tiempo). Si las pérdidas diarias $L_1,\dots,L_h$ son independientes, normales de media cero y varianza $\sigma^2$, entonces $\operatorname{VaR}_p(L_1+\dots+L_h)=\sqrt h\,\operatorname{VaR}_p(L_1)$.
 
-**Demostración · [Proposición 18.10](https://aaramirez.github.io/mate-teoria-del-riesgo/18-valor-en-riesgo.html#tr18-raiz).** La suma es $N(0,h\sigma^2)$, de modo que su cuantil es $z_p\sigma\sqrt h$, y $z_p\sigma=\operatorname{VaR}_p(L_1)$. $\blacksquare$
+**Demostración · [Proposición 18.10](https://aaramirez.github.io/mate-teoria-del-riesgo/18-valor-en-riesgo.html#tr18-raiz).** La suma es $N(0,h\sigma^2)$, de modo que su cuantil es $z_p\sigma\sqrt h$, y $z_p\sigma=\operatorname{VaR}_p(L_1)$.
 
 ∎
 
@@ -298,8 +298,6 @@ $$
 $$
 P(S_h\ge x)\ge\sum_{k=1}^hP(\tau=k)\,P(S_h-S_k\ge0)\ge\tfrac12P(\tau\le h).
 $$
-
-$\blacksquare$
 
 ∎
 

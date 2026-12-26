@@ -31,7 +31,7 @@ $$
 \operatorname{Var}\Bigl(\sum_{i=1}^n X_i\Bigr)=n\sigma^2\bigl[1+(n-1)\rho\bigr].\tag{17.1}
 $$
 
-**Demostración · [Proposición 17.2](https://aaramirez.github.io/mate-teoria-del-riesgo/17-modelos-de-catastrofes.html#tr17-correlacion).** La varianza de una suma es la suma de todas las covarianzas. Hay $n$ términos $\operatorname{Var}(X_i)=\sigma^2$ y $n(n-1)$ pares ordenados $i\ne j$ con $\operatorname{Cov}(X_i,X_j)=\rho\sigma^2$. Sumando, $n\sigma^2+n(n-1)\rho\sigma^2$. $\blacksquare$
+**Demostración · [Proposición 17.2](https://aaramirez.github.io/mate-teoria-del-riesgo/17-modelos-de-catastrofes.html#tr17-correlacion).** La varianza de una suma es la suma de todas las covarianzas. Hay $n$ términos $\operatorname{Var}(X_i)=\sigma^2$ y $n(n-1)$ pares ordenados $i\ne j$ con $\operatorname{Cov}(X_i,X_j)=\rho\sigma^2$. Sumando, $n\sigma^2+n(n-1)\rho\sigma^2$.
 
 ∎
 
@@ -94,7 +94,7 @@ $$
 P(M\le x)=\sum_{n=0}^\infty e^{-\lambda}\frac{\lambda^n}{n!}F(x)^n=e^{-\lambda}\sum_{n=0}^\infty\frac{(\lambda F(x))^n}{n!}=e^{-\lambda(1-F(x))}=e^{-\lambda\bar F(x)}.
 $$
 
-Y $\mathrm{OEP}(x)=1-P(M\le x)$. $\blacksquare$
+Y $\mathrm{OEP}(x)=1-P(M\le x)$.
 
 ∎
 
@@ -106,7 +106,7 @@ La AEP no tiene fórmula cerrada: es la cola de una Poisson compuesta, que se ca
 
 **Proposición 17.7** (la AEP domina a la OEP). Para todo $x\ge0$, $\mathrm{AEP}(x)\ge\mathrm{OEP}(x)$.
 
-**Demostración · [Proposición 17.7](https://aaramirez.github.io/mate-teoria-del-riesgo/17-modelos-de-catastrofes.html#tr17-aep-oep).** Las pérdidas son no negativas, de modo que la suma no es menor que ninguno de sus sumandos: $S\ge M$ en todos los escenarios (con $N=0$, ambos son 0). Entonces $\{M>x\}\subseteq\{S>x\}$, y de ahí $P(M>x)\le P(S>x)$. $\blacksquare$
+**Demostración · [Proposición 17.7](https://aaramirez.github.io/mate-teoria-del-riesgo/17-modelos-de-catastrofes.html#tr17-aep-oep).** Las pérdidas son no negativas, de modo que la suma no es menor que ninguno de sus sumandos: $S\ge M$ en todos los escenarios (con $N=0$, ambos son 0). Entonces $\{M>x\}\subseteq\{S>x\}$, y de ahí $P(M>x)\le P(S>x)$.
 
 ∎
 
@@ -208,7 +208,7 @@ $$
 x_T=\frac{\beta}{\xi}\left[\left(\frac{\lambda}{-\ln(1-1/T)}\right)^{\xi}-1\right].\tag{17.3}
 $$
 
-**Demostración · [Proposición 17.9](https://aaramirez.github.io/mate-teoria-del-riesgo/17-modelos-de-catastrofes.html#tr17-nivel).** Por [Teorema 17.6](https://aaramirez.github.io/mate-teoria-del-riesgo/17-modelos-de-catastrofes.html#tr17-oep) hay que resolver $1-e^{-\lambda\bar F(x)}=1/T$, es decir, $\bar F(x)=-\ln(1-1/T)/\lambda$. Con $\bar F(x)=(1+\xi x/\beta)^{-1/\xi}$, elevando ambos lados a $-\xi$, $1+\xi x/\beta=\bigl(\lambda/(-\ln(1-1/T))\bigr)^{\xi}$. Despejando $x$ sale la fórmula. La condición sobre $\lambda$ asegura que el lado derecho de $\bar F$ sea menor que 1; si no, la probabilidad de algún evento en el año ya es menor que $1/T$ y el nivel es 0. $\blacksquare$
+**Demostración · [Proposición 17.9](https://aaramirez.github.io/mate-teoria-del-riesgo/17-modelos-de-catastrofes.html#tr17-nivel).** Por [Teorema 17.6](https://aaramirez.github.io/mate-teoria-del-riesgo/17-modelos-de-catastrofes.html#tr17-oep) hay que resolver $1-e^{-\lambda\bar F(x)}=1/T$, es decir, $\bar F(x)=-\ln(1-1/T)/\lambda$. Con $\bar F(x)=(1+\xi x/\beta)^{-1/\xi}$, elevando ambos lados a $-\xi$, $1+\xi x/\beta=\bigl(\lambda/(-\ln(1-1/T))\bigr)^{\xi}$. Despejando $x$ sale la fórmula. La condición sobre $\lambda$ asegura que el lado derecho de $\bar F$ sea menor que 1; si no, la probabilidad de algún evento en el año ya es menor que $1/T$ y el nivel es 0.
 
 ∎
 
@@ -224,7 +224,7 @@ Las AEP salen de Panjer con malla de 1 000, por eso son múltiplos de 1 000. A $
 
 **Proposición 17.10** (el área bajo las curvas). $\displaystyle\int_0^\infty\mathrm{AEP}(x)\,dx=E[S]$ (la AAL) y $\displaystyle\int_0^\infty\mathrm{OEP}(x)\,dx=E[M]$.
 
-**Demostración · [Proposición 17.10](https://aaramirez.github.io/mate-teoria-del-riesgo/17-modelos-de-catastrofes.html#tr17-aal).** Para una variable $Y\ge0$, $Y=\int_0^\infty\mathbf 1\{x<Y\}\,dx$. Como el integrando es no negativo, se intercambian la esperanza y la integral (Tonelli): $E[Y]=\int_0^\infty P(Y>x)\,dx$. Se aplica a $Y=S$ y a $Y=M$. Además $E[S]=E[N]\,E[X]$, la identidad de Wald del [capítulo 7](https://aaramirez.github.io/mate-teoria-del-riesgo/07-modelo-colectivo.html). $\blacksquare$
+**Demostración · [Proposición 17.10](https://aaramirez.github.io/mate-teoria-del-riesgo/17-modelos-de-catastrofes.html#tr17-aal).** Para una variable $Y\ge0$, $Y=\int_0^\infty\mathbf 1\{x<Y\}\,dx$. Como el integrando es no negativo, se intercambian la esperanza y la integral (Tonelli): $E[Y]=\int_0^\infty P(Y>x)\,dx$. Se aplica a $Y=S$ y a $Y=M$. Además $E[S]=E[N]\,E[X]$, la identidad de Wald del [capítulo 7](https://aaramirez.github.io/mate-teoria-del-riesgo/07-modelo-colectivo.html).
 
 ∎
 
@@ -258,7 +258,7 @@ $$
 P=\frac{E\bigl[\min(S_L,(k+1)L)\bigr]}{1+E\bigl[\min(S_L,kL)\bigr]/L}.\tag{17.5}
 $$
 
-**Demostración · [Proposición 17.11](https://aaramirez.github.io/mate-teoria-del-riesgo/17-modelos-de-catastrofes.html#tr17-reinstalacion).** La mutual paga $P+P\min(S_L,kL)/L$ y recibe $R$. Igualando esperanzas, $P\bigl(1+E[\min(S_L,kL)]/L\bigr)=E[R]$, y se despeja $P$, porque el factor entre paréntesis es positivo. $\blacksquare$
+**Demostración · [Proposición 17.11](https://aaramirez.github.io/mate-teoria-del-riesgo/17-modelos-de-catastrofes.html#tr17-reinstalacion).** La mutual paga $P+P\min(S_L,kL)/L$ y recibe $R$. Igualando esperanzas, $P\bigl(1+E[\min(S_L,kL)]/L\bigr)=E[R]$, y se despeja $P$, porque el factor entre paréntesis es positivo.
 
 ∎
 
@@ -306,7 +306,7 @@ $$
 
 Si el disparador es todo o nada ($X>u$ pierde todo), la probabilidad anual de perder el principal es $1-e^{-\lambda\bar F(u)}$.
 
-**Demostración · [Proposición 17.12](https://aaramirez.github.io/mate-teoria-del-riesgo/17-modelos-de-catastrofes.html#tr17-el).** La fracción por evento es $\bigl[(X\wedge E)-(X\wedge A)\bigr]/(E-A)$. Como $E[X\wedge d]=\int_0^d\bar F$, la esperanza de la diferencia es $\int_A^E\bar F$. Para el segundo caso, basta [Teorema 17.6](https://aaramirez.github.io/mate-teoria-del-riesgo/17-modelos-de-catastrofes.html#tr17-oep): perder el principal es el suceso $\{M>u\}$. $\blacksquare$
+**Demostración · [Proposición 17.12](https://aaramirez.github.io/mate-teoria-del-riesgo/17-modelos-de-catastrofes.html#tr17-el).** La fracción por evento es $\bigl[(X\wedge E)-(X\wedge A)\bigr]/(E-A)$. Como $E[X\wedge d]=\int_0^d\bar F$, la esperanza de la diferencia es $\int_A^E\bar F$. Para el segundo caso, basta [Teorema 17.6](https://aaramirez.github.io/mate-teoria-del-riesgo/17-modelos-de-catastrofes.html#tr17-oep): perder el principal es el suceso $\{M>u\}$.
 
 ∎
 
